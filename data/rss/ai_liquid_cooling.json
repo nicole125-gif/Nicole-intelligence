@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-11-28T07:17:19.424634+00:00",
+  "updated_at": "2026-11-29T06:50:42.679229+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "dae751d22a",
-      "title": "机器人也有“三折叠”了！明年量产进家庭",
-      "url": "https://mp.weixin.qq.com/s/aSipU3Yx3-bpibDc_glq6Q",
-      "summary": "机器人也有“三折叠”了！明年量产进家庭",
+      "id": "443e344647",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://mp.weixin.qq.com/s/-CexkP0kdlqY0-CAyb8f1g",
+      "summary": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-28T07:17:15.268515+00:00",
-      "pub_ts": 1795850235
+      "pub_date": "2026-11-29T06:50:38.022220+00:00",
+      "pub_ts": 1795935038
     },
     {
-      "id": "05e86f8785",
-      "title": "AI巨头被曝藏着密码学「核弹」！量子计算大牛ScottAaronson博客刷屏",
-      "url": "https://mp.weixin.qq.com/s/77I42hIvyH-KlLV4w4GIDA",
-      "summary": "AI巨头被曝藏着密码学「核弹」！量子计算大牛ScottAaronson博客刷屏",
+      "id": "657377ba92",
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "url": "https://mp.weixin.qq.com/s/4dEuh7wSNQwdHOzVnm6QBQ",
+      "summary": "最新：黎曼猜想证明通过独立验证！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-28T07:17:15.268558+00:00",
-      "pub_ts": 1795850235
+      "pub_date": "2026-11-29T06:50:38.022260+00:00",
+      "pub_ts": 1795935038
     },
     {
-      "id": "3a7b3f3f74",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划...",
-      "url": "https://mp.weixin.qq.com/s/vReAnsJosf2M3vd86dR4hA",
-      "summary": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划...",
+      "id": "ed9a215ac7",
+      "title": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能...",
+      "url": "https://mp.weixin.qq.com/s/mmDeRb0UpInqUI7tkBPf0g",
+      "summary": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-28T07:17:15.268581+00:00",
-      "pub_ts": 1795850235
+      "pub_date": "2026-11-29T06:50:38.022274+00:00",
+      "pub_ts": 1795935038
     },
     {
-      "id": "bedc790b94",
-      "title": "王虹再获数学大奖！奖名背后是另一位传奇女性的故事",
-      "url": "https://mp.weixin.qq.com/s/icTW1VmBCwKPOZcbwOi3Gw",
-      "summary": "王虹再获数学大奖！奖名背后是另一位传奇女性的故事",
+      "id": "6eae956a0e",
+      "title": "谷歌Tibo亲授Gemini 4Neon 内部打开方式！第一步：删光旧规则",
+      "url": "https://mp.weixin.qq.com/s/dslia9P7HNj8rxgELvvPjw",
+      "summary": "谷歌Tibo亲授Gemini 4Neon 内部打开方式！第一步：删光旧规则",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-28T07:17:15.268601+00:00",
-      "pub_ts": 1795850235
+      "pub_date": "2026-11-29T06:50:38.022287+00:00",
+      "pub_ts": 1795935038
     },
     {
-      "id": "80ddd2d76f",
-      "title": "只改0.015%参数，问答提速10倍！NYU等新方法把大模型思考换成..",
-      "url": "https://mp.weixin.qq.com/s/qovDOdqnf-cjPNJA4P8IWg",
-      "summary": "只改0.015%参数，问答提速10倍！NYU等新方法把大模型思考换成..",
+      "id": "ff9ecec216",
+      "title": "200亿美元...史上最贵AI自媒体",
+      "url": "https://mp.weixin.qq.com/s/IV9C_BjaI2cjA32mXc1Y-Q",
+      "summary": "200亿美元...史上最贵AI自媒体",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-28T07:17:15.268620+00:00",
-      "pub_ts": 1795850235
+      "pub_date": "2026-11-29T06:50:38.022300+00:00",
+      "pub_ts": 1795935038
     }
   ],
   "source_success_count": 1,

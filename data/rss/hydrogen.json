@@ -3,8 +3,8 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-11-28T07:17:29.497151+00:00",
-  "item_count": 10,
+  "updated_at": "2026-11-29T06:50:51.964989+00:00",
+  "item_count": 5,
   "items": [
     {
       "id": "6a4d9dcbd4",
@@ -55,59 +55,9 @@
       "lang": "en",
       "pub_date": "2026-11-27T15:59:49+00:00",
       "pub_ts": 1795795189
-    },
-    {
-      "id": "387eb67546",
-      "title": "Fraunhofer confirms performance of Stiesdal electrolyser",
-      "url": "https://hydrogen-central.com/fraunhofer-confirms-performance-of-stiesdal-electrolyser/",
-      "summary": "Fraunhofer confirms performance of Stiesdal electrolyser 24 November 2026 – Independent third-party validation by the Fraunhofer IWES has verified the performance figures of Stiesdal’s 3.1 MW alkaline electrolyser.&#160; Electricity is the highest operating cost in hydrogen production. For plants ru…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-11-27T04:28:36+00:00",
-      "pub_ts": 1795753716
-    },
-    {
-      "id": "b577b239be",
-      "title": "Hydrogen storage innovation enters deployment phase – full report",
-      "url": "https://hydrogen-central.com/hydrogen-storage-innovation-enters-deployment-phase-full-report/",
-      "summary": "Hydrogen storage innovation enters deployment phase – full report The latest figures for innovation in hydrogen storage, a key enabler for green hydrogen, reveal a continued slowing – though they remain about double the 2018 level – according to the latest patent data* reported by Appleyard Lees. Pa…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-11-27T04:28:33+00:00",
-      "pub_ts": 1795753713
-    },
-    {
-      "id": "0d7b6fbf25",
-      "title": "Envision Energy and IATA Launch Strategic Collaboration on eSAF",
-      "url": "https://hydrogen-central.com/envision-energy-and-iata-launch-strategic-collaboration-on-esaf/",
-      "summary": "Envision Energy and IATA Launch Strategic Collaboration on eSAF GUANGZHOU, China, Nov. 24, 2026 /PRNewswire/ &#8212; Envision, a global leader in green technology, and the International Air Transport Association (IATA) signed a memorandum of understanding (MoU) at the IATA Aviation Energy Forum in G…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-11-27T04:21:39+00:00",
-      "pub_ts": 1795753299
-    },
-    {
-      "id": "ec270fe5d1",
-      "title": "ULEMCo Powers First Hydrogen-Converted Fendt Tractor",
-      "url": "https://hydrogen-central.com/ulemco-powers-first-hydrogen-converted-fendt-tractor/",
-      "summary": "ULEMCo Powers First Hydrogen-Converted Fendt Tractor ULEMCo has completed the conversion of a Fendt agricultural tractor to operate on hydrogen dual-fuel, marking the first time such technology has been applied to a Fendt tractor, and a significant milestone in the company’s expansion into European …",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-11-27T04:21:27+00:00",
-      "pub_ts": 1795753287
-    },
-    {
-      "id": "cf79534a39",
-      "title": "Envision Energy Partners with Greensteel Australia on 400 MW Green Hydrogen System for Low-Carbon Steelmaking",
-      "url": "https://hydrogen-central.com/envision-energy-partners-with-greensteel-australia-on-400-mw-green-hydrogen-system-for-low-carbon-steelmaking/",
-      "summary": "Envision Energy Partners with Greensteel Australia on 400 MW Green Hydrogen System for Low-Carbon Steelmaking SYDNEY, Nov. 25, 2026 /PRNewswire/ &#8212; Envision Energy, a global leader in green technology, today announced a strategic partnership with Greensteel Australia, the Australian-owned compa…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-11-27T04:17:32+00:00",
-      "pub_ts": 1795753052
     }
   ],
-  "source_success_count": 2,
+  "source_success_count": 1,
   "source_total_count": 5,
   "fetch_status": "fresh"
 }
