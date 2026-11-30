@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-11-29T06:50:42.679229+00:00",
+  "updated_at": "2026-11-30T07:33:33.967627+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "443e344647",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://mp.weixin.qq.com/s/-CexkP0kdlqY0-CAyb8f1g",
-      "summary": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "id": "5c17f309e8",
+      "title": "无需Agent！Manifold Al流形空间登顶RoboDojo主榜，物理Al开始...",
+      "url": "https://mp.weixin.qq.com/s/63lRmo23ETW3EKDzuP8E7g",
+      "summary": "无需Agent！Manifold Al流形空间登顶RoboDojo主榜，物理Al开始...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-29T06:50:38.022220+00:00",
-      "pub_ts": 1795935038
+      "pub_date": "2026-11-30T07:33:29.840078+00:00",
+      "pub_ts": 1796024009
     },
     {
-      "id": "657377ba92",
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "url": "https://mp.weixin.qq.com/s/4dEuh7wSNQwdHOzVnm6QBQ",
-      "summary": "最新：黎曼猜想证明通过独立验证！",
+      "id": "025e370964",
+      "title": "01之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！",
+      "url": "https://mp.weixin.qq.com/s/ENrCjkiQ76CX7FguoCn_gg",
+      "summary": "01之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-29T06:50:38.022260+00:00",
-      "pub_ts": 1795935038
+      "pub_date": "2026-11-30T07:33:29.840119+00:00",
+      "pub_ts": 1796024009
     },
     {
-      "id": "ed9a215ac7",
-      "title": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能...",
-      "url": "https://mp.weixin.qq.com/s/mmDeRb0UpInqUI7tkBPf0g",
-      "summary": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能...",
+      "id": "2c9791af87",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://mp.weixin.qq.com/s/vstVFZSsmX_16HSeMp1tBg",
+      "summary": "“AI股神”167页内部信曝光：A社之外，皆为输家",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-29T06:50:38.022274+00:00",
-      "pub_ts": 1795935038
+      "pub_date": "2026-11-30T07:33:29.840132+00:00",
+      "pub_ts": 1796024009
     },
     {
-      "id": "6eae956a0e",
-      "title": "谷歌Tibo亲授Gemini 4Neon 内部打开方式！第一步：删光旧规则",
-      "url": "https://mp.weixin.qq.com/s/dslia9P7HNj8rxgELvvPjw",
-      "summary": "谷歌Tibo亲授Gemini 4Neon 内部打开方式！第一步：删光旧规则",
+      "id": "e30cea1d85",
+      "title": "腾讯Al赛马：WorkBuddy已立",
+      "url": "https://mp.weixin.qq.com/s/2buQEA7vxSr2Zn1DD5bRoQ",
+      "summary": "腾讯Al赛马：WorkBuddy已立",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-29T06:50:38.022287+00:00",
-      "pub_ts": 1795935038
+      "pub_date": "2026-11-30T07:33:29.840145+00:00",
+      "pub_ts": 1796024009
     },
     {
-      "id": "ff9ecec216",
-      "title": "200亿美元...史上最贵AI自媒体",
-      "url": "https://mp.weixin.qq.com/s/IV9C_BjaI2cjA32mXc1Y-Q",
-      "summary": "200亿美元...史上最贵AI自媒体",
+      "id": "cb6843f3a0",
+      "title": "刚刚，A社否认「投毒AI研究」：恩..Claude会犯错",
+      "url": "https://mp.weixin.qq.com/s/w4bwqE7ET2qYrzwCTpdmyA",
+      "summary": "刚刚，A社否认「投毒AI研究」：恩..Claude会犯错",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-11-29T06:50:38.022300+00:00",
-      "pub_ts": 1795935038
+      "pub_date": "2026-11-30T07:33:29.840157+00:00",
+      "pub_ts": 1796024009
     }
   ],
   "source_success_count": 1,
