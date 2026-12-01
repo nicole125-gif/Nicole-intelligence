@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-11-30T07:33:57.134184+00:00",
+  "updated_at": "2026-12-01T15:27:11.680113+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "ebdff8b675",
-      "title": "EU’s new pharma package an “opportunity missed” industry says",
-      "url": "https://www.pharmaceutical-technology.com/news/eus-new-pharma-package-an-opportunity-missed-industry-says/",
-      "summary": "The European Commission’s range of competitiveness-boosting measures aim to close the biopharma innovation and funding gap to global rivals.",
+      "id": "84aeb34be2",
+      "title": "MAHA ally Sara Brenner returns as FDA acting commissioner",
+      "url": "https://www.pharmaceutical-technology.com/news/maha-ally-sara-brenner-returns-as-fda-acting-commissioner/",
+      "summary": "Brenner has held several senior positions across the FDA, while also previously serving as an advisor to RFK Jr.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-11-27T16:01:10+00:00",
-      "pub_ts": 1795795270
+      "pub_date": "2026-12-01T12:06:19+00:00",
+      "pub_ts": 1796126779
     },
     {
-      "id": "c7d019896e",
-      "title": "MASH market expected to reach $17.7bn across the 7MM by 2035",
-      "url": "https://www.pharmaceutical-technology.com/analyst-comment/mash-market-7mm-2035/",
-      "summary": "The MASH market across the 7MM is set to grow from $1.5bn in 2025 to $17.7bn in 2035, at a compound annual growth rate (CAGR) of 28%.",
+      "id": "910bd8aa7f",
+      "title": "Shionogi expands horizons to antifungals on $800m F2G takeover",
+      "url": "https://www.pharmaceutical-technology.com/news/shionogi-800m-f2g-takeover-antifundal-olorofim/",
+      "summary": "If approved, olorofim would become the first antifungal to join Shionogi’s antibiotic- and antiviral-rich infectious disease portfolio.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-11-27T15:47:07+00:00",
-      "pub_ts": 1795794427
+      "pub_date": "2026-12-01T11:38:03+00:00",
+      "pub_ts": 1796125083
     },
     {
-      "id": "3df6275ff4",
-      "title": "German PEI approves two Stallergenes’ allergy therapies for paediatric use",
-      "url": "https://www.pharmaceutical-technology.com/news/german-pei-two-stallergenes-allergy-paediatric-use/",
-      "summary": "Germany’s PEI has approved paediatric indication extensions for Stallergenes Greer’s Staloral 3 Trees and Staloral Birch SLIT treatments.",
+      "id": "6ddfb21ee4",
+      "title": "AllinkBio secures $70m to advance clinical ADC pipeline",
+      "url": "https://www.pharmaceutical-technology.com/news/allinkbio-70m-advance-clinical-adc-pipeline/",
+      "summary": "Allink Biotherapeutics has secured more than $70m in a Series B financing round to fund the clinical development of its lead ADC programmes and advance its technology platforms.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-11-27T11:06:41+00:00",
-      "pub_ts": 1795777601
+      "pub_date": "2026-12-01T10:23:00+00:00",
+      "pub_ts": 1796120580
     },
     {
-      "id": "bda4f6c3a1",
-      "title": "CGT: Bottlenecks slowing development",
-      "url": "https://www.pharmaceutical-technology.com/features/cgt-bottlenecks-slowing-development/",
-      "summary": "Safety concerns and complex manufacturing bottlenecks have curtailed funding across CGT, forcing several developers to wind down operations.",
+      "id": "8ea86dca77",
+      "title": "Zydus Pharmaceuticals agrees to purchase Swiss firm Sintetica",
+      "url": "https://www.pharmaceutical-technology.com/news/zydus-pharmaceuticals-to-purchase-sintetica/",
+      "summary": "Zydus Lifesciences’ subsidiary Zydus Pharmaceuticals UK has entered into an agreement to acquire full equity and control of Sintetica.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-11-27T11:00:15+00:00",
-      "pub_ts": 1795777215
+      "pub_date": "2026-12-01T09:33:27+00:00",
+      "pub_ts": 1796117607
     },
     {
-      "id": "e18978e3d5",
-      "title": "Hetero starts lenacapavir rollout for HIV prevention in Africa",
-      "url": "https://www.pharmaceutical-technology.com/news/hetero-generic-lenacapavir-rollout-hiv-africa/",
-      "summary": "Hetero has commenced phased shipments of generic injectable lenacapavir for HIV prevention to Africa, dispatching an initial batch of 300,000 vials across Uganda, Zambia, and Zimbabwe.",
+      "id": "6afbeaa2c5",
+      "title": "World AIDS Day 2026: bridging the gap between innovation and access",
+      "url": "https://www.pharmaceutical-technology.com/analyst-comment/world-aids-day-2026-access/",
+      "summary": "Despite significant advances in HIV therapies in recent years, World AIDS Day serves as a reminder of the barriers in access to healthcare.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-11-27T09:46:05+00:00",
-      "pub_ts": 1795772765
+      "pub_date": "2026-11-30T15:40:08+00:00",
+      "pub_ts": 1796053208
     }
   ],
   "source_success_count": 1,
