@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-01T15:26:48.709374+00:00",
+  "updated_at": "2026-12-02T21:04:45.671416+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "8a899ed4c2",
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-      "url": "https://mp.weixin.qq.com/s/T8l0dJcjoE9vc3YcM3EtKQ",
-      "summary": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "id": "6165c1b5c2",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步?",
+      "url": "https://mp.weixin.qq.com/s/S-sD9YRwPlwuJv7j5MyBMg",
+      "summary": "让怪兽在游戏中跳“闪身步”，总共分几步?",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-01T15:26:44.181089+00:00",
-      "pub_ts": 1796138804
+      "pub_date": "2026-12-02T21:04:40.817154+00:00",
+      "pub_ts": 1796245480
     },
     {
-      "id": "82584559b3",
-      "title": "达特茅斯学院突然停招数学博士！曾经的AI发源地，迎来70年巨变",
-      "url": "https://mp.weixin.qq.com/s/4NyqGffoIfw9m0b1ighBpw",
-      "summary": "达特茅斯学院突然停招数学博士！曾经的AI发源地，迎来70年巨变",
+      "id": "075cbccff5",
+      "title": "刚刚，DeepSeek开源华为昇腾生产级推理代码！已跑起DeepSeekV4.1",
+      "url": "https://mp.weixin.qq.com/s/4-OAgyiYYP4WzS2h5ZRAxw",
+      "summary": "刚刚，DeepSeek开源华为昇腾生产级推理代码！已跑起DeepSeekV4.1",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-01T15:26:44.181132+00:00",
-      "pub_ts": 1796138804
+      "pub_date": "2026-12-02T21:04:40.817193+00:00",
+      "pub_ts": 1796245480
     },
     {
-      "id": "4b38dd9859",
-      "title": "报名从速Ⅰ来MEET2027！听AI前沿实践者交出“判断”",
-      "url": "https://mp.weixin.qq.com/s/jA5Lq6TCKu4tWBesMuBzwQ",
-      "summary": "报名从速Ⅰ来MEET2027！听AI前沿实践者交出“判断”",
+      "id": "885b18dd0a",
+      "title": "MEET2027最新嘉宾阵容及议程公布！",
+      "url": "https://mp.weixin.qq.com/s/xuiw1UoYiQyFl_SZr3JaXw",
+      "summary": "MEET2027最新嘉宾阵容及议程公布！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-01T15:26:44.181155+00:00",
-      "pub_ts": 1796138804
+      "pub_date": "2026-12-02T21:04:40.817222+00:00",
+      "pub_ts": 1796245480
     },
     {
-      "id": "2df77dd7f2",
-      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前....",
-      "url": "https://mp.weixin.qq.com/s/6AaBtM8N2FUu3tslg4PuHw",
-      "summary": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前....",
+      "id": "467fb4a270",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://mp.weixin.qq.com/s/jZy7QMg3P52mARO6TBxmsQ",
+      "summary": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-01T15:26:44.181176+00:00",
-      "pub_ts": 1796138804
+      "pub_date": "2026-12-02T21:04:40.817237+00:00",
+      "pub_ts": 1796245480
     },
     {
-      "id": "5e56e10b34",
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "url": "https://mp.weixin.qq.com/s/rSnFgqXNqFq6FHvujLZZag",
-      "summary": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "id": "be5842aedf",
+      "title": "刚刚，Meta爆改升级 Scaling Law",
+      "url": "https://mp.weixin.qq.com/s/GOzQYGxMyrOKyt2fPyPHbQ",
+      "summary": "刚刚，Meta爆改升级 Scaling Law",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-01T15:26:44.181197+00:00",
-      "pub_ts": 1796138804
+      "pub_date": "2026-12-02T21:04:40.817251+00:00",
+      "pub_ts": 1796245480
     }
   ],
   "source_success_count": 1,

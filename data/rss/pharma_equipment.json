@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-01T15:27:11.680113+00:00",
+  "updated_at": "2026-12-02T21:05:08.967652+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "84aeb34be2",
-      "title": "MAHA ally Sara Brenner returns as FDA acting commissioner",
-      "url": "https://www.pharmaceutical-technology.com/news/maha-ally-sara-brenner-returns-as-fda-acting-commissioner/",
-      "summary": "Brenner has held several senior positions across the FDA, while also previously serving as an advisor to RFK Jr.",
+      "id": "56ff0c978c",
+      "title": "Boehringer Ingelheim joins research consortium unlocking disease links",
+      "url": "https://www.pharmaceutical-technology.com/news/boehringer-ingelheim-joins-research-consortium-unlocking-disease-links/",
+      "summary": "TRANSFORM is being coordinated by the University of Groningen, with Boehringer coming on board as industry partner.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-01T12:06:19+00:00",
-      "pub_ts": 1796126779
+      "pub_date": "2026-12-02T16:05:32+00:00",
+      "pub_ts": 1796227532
     },
     {
-      "id": "910bd8aa7f",
-      "title": "Shionogi expands horizons to antifungals on $800m F2G takeover",
-      "url": "https://www.pharmaceutical-technology.com/news/shionogi-800m-f2g-takeover-antifundal-olorofim/",
-      "summary": "If approved, olorofim would become the first antifungal to join Shionogi’s antibiotic- and antiviral-rich infectious disease portfolio.",
+      "id": "6ee48dd452",
+      "title": "Neuland set to prioritise ‘meaningful geographic expansion’",
+      "url": "https://www.pharmaceutical-technology.com/analyst-comment/neuland-geographic-expansion/",
+      "summary": "CDMO Neuland Laboratories has marked several expansion milestones in 2026 as it plots an ambitious long-term growth course.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-01T11:38:03+00:00",
-      "pub_ts": 1796125083
+      "pub_date": "2026-12-02T11:19:29+00:00",
+      "pub_ts": 1796210369
     },
     {
-      "id": "6ddfb21ee4",
-      "title": "AllinkBio secures $70m to advance clinical ADC pipeline",
-      "url": "https://www.pharmaceutical-technology.com/news/allinkbio-70m-advance-clinical-adc-pipeline/",
-      "summary": "Allink Biotherapeutics has secured more than $70m in a Series B financing round to fund the clinical development of its lead ADC programmes and advance its technology platforms.",
+      "id": "d23c981157",
+      "title": "Saguaro, bit.bio join forces to create live-cell dataset in neurons",
+      "url": "https://www.pharmaceutical-technology.com/news/saguaro-bit-bio-to-create-live-cell-dataset-neurons/",
+      "summary": "Saguaro Biosciences and bit.bio have agreed a research partnership to create a large-scale, live-cell drug-response dataset generated in human iPSC-derived neurons, with completion targeted for 2027.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-01T10:23:00+00:00",
-      "pub_ts": 1796120580
+      "pub_date": "2026-12-02T10:23:07+00:00",
+      "pub_ts": 1796206987
     },
     {
-      "id": "8ea86dca77",
-      "title": "Zydus Pharmaceuticals agrees to purchase Swiss firm Sintetica",
-      "url": "https://www.pharmaceutical-technology.com/news/zydus-pharmaceuticals-to-purchase-sintetica/",
-      "summary": "Zydus Lifesciences’ subsidiary Zydus Pharmaceuticals UK has entered into an agreement to acquire full equity and control of Sintetica.",
+      "id": "fdafaed9b3",
+      "title": "FDA grants fast track status to Basking’s stroke therapy BB-031",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-fast-track-baskings-bb-031/",
+      "summary": "The US FDA has granted fast track designation to Basking Biosciences’ BB-031 Injection for adult patients with acute ischaemic stroke.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-01T09:33:27+00:00",
-      "pub_ts": 1796117607
+      "pub_date": "2026-12-02T09:38:01+00:00",
+      "pub_ts": 1796204281
     },
     {
-      "id": "6afbeaa2c5",
-      "title": "World AIDS Day 2026: bridging the gap between innovation and access",
-      "url": "https://www.pharmaceutical-technology.com/analyst-comment/world-aids-day-2026-access/",
-      "summary": "Despite significant advances in HIV therapies in recent years, World AIDS Day serves as a reminder of the barriers in access to healthcare.",
+      "id": "5459ef1427",
+      "title": "Industry experts warn of growing threats to innovative drug access in Europe",
+      "url": "https://www.pharmaceutical-technology.com/features/industry-experts-warn-of-growing-threats-to-innovative-drug-access-in-europe/",
+      "summary": "MFN pricing and the EU's JCA process can create barriers for drug launches, with special nuances for orphan therapies in Europe.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-11-30T15:40:08+00:00",
-      "pub_ts": 1796053208
+      "pub_date": "2026-12-02T08:30:00+00:00",
+      "pub_ts": 1796200200
     }
   ],
   "source_success_count": 1,

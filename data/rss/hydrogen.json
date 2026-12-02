@@ -3,38 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-01T15:26:59.336453+00:00",
+  "updated_at": "2026-12-02T21:04:56.562919+00:00",
   "item_count": 10,
   "items": [
     {
-      "id": "33f63e646b",
-      "title": "German Consortium Plans Offshore Green Hydrogen Facility at Global Tech I Wind Farm",
-      "url": "https://fuelcellsworks.com/2026/11/30/h2/german-consortium-plans-offshore-green-hydrogen-facility-at-global-tech-i-wind-farm",
+      "id": "5f29acddb5",
+      "title": "Massey Ferguson MF 6S Tractor Engine Passes Bench Tests After Hydrogen Conversion",
+      "url": "https://fuelcellsworks.com/2026/11/28/h2/massey-ferguson-mf-6s-tractor-engine-passes-bench-tests-after-hydrogen-conversion",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-11-30T16:34:03+00:00",
-      "pub_ts": 1796056443
+      "pub_date": "2026-12-02T17:06:34+00:00",
+      "pub_ts": 1796231194
     },
     {
-      "id": "d8f6b2079b",
-      "title": "Bavaria’s New Economy Minister Takes On Aiwanger’s Hydrogen Agenda at Bierwang Gas Storage Site",
-      "url": "https://fuelcellsworks.com/2026/11/29/h2/bavaria-s-new-economy-minister-takes-on-aiwanger-s-hydrogen-agenda-at-bierwang-gas-storage-site",
+      "id": "33eeb4e7d7",
+      "title": "China's Hydrogen Push Lifts Hyundai Motor's Guangzhou R&D and Production Base",
+      "url": "https://fuelcellsworks.com/2026/11/30/fuel-cells/china-s-hydrogen-push-lifts-hyundai-motor-s-guangzhou-r-and-d-and-production-base",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-11-30T15:56:24+00:00",
-      "pub_ts": 1796054184
+      "pub_date": "2026-12-02T16:57:30+00:00",
+      "pub_ts": 1796230650
     },
     {
-      "id": "bf0bd66efd",
-      "title": "Hydrogen Trucks in a Twin Test: HyCET and H2Haul Are Together on the Road for the First Time",
-      "url": "https://fuelcellsworks.com/2026/11/30/fuel-cells/hydrogen-trucks-in-a-twin-test-hycet-and-h2haul-are-together-on-the-road-for-the-first-time",
+      "id": "9f756bd8b2",
+      "title": "South Korea's Hydrogen Vehicle Fleet Nears 50,000",
+      "url": "https://fuelcellsworks.com/2026/12/02/fuel-cells/south-korea-s-hydrogen-vehicle-fleet-nears-50-000",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-11-30T15:42:32+00:00",
-      "pub_ts": 1796053352
+      "pub_date": "2026-12-02T16:42:26+00:00",
+      "pub_ts": 1796229746
+    },
+    {
+      "id": "2fdb4970c6",
+      "title": "BMW CEO Keeps Combustion Engines in Play Beyond 2035 as Hydrogen iX5 Launch Nears",
+      "url": "https://fuelcellsworks.com/2026/12/01/fuel-cells/bmw-ceo-keeps-combustion-engines-in-play-beyond-2035-as-hydrogen-ix5-launch-nears",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-02T16:28:39+00:00",
+      "pub_ts": 1796228919
+    },
+    {
+      "id": "0a3285cf10",
+      "title": "Amey and National Highways Trial Hydrogen-Powered Site Energy Solution",
+      "url": "https://fuelcellsworks.com/2026/11/29/electrolyzer/amey-and-national-highways-trial-hydrogen-powered-site-energy-solution",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-02T16:03:32+00:00",
+      "pub_ts": 1796227412
     },
     {
       "id": "ee8601585e",
@@ -45,16 +65,6 @@
       "lang": "en",
       "pub_date": "2026-11-30T15:35:50+00:00",
       "pub_ts": 1796052950
-    },
-    {
-      "id": "a3f7a9ffb3",
-      "title": "Germany: State Backing Needed to Start Building Large-Scale Hydrogen Storage Against 'Dunkelflaute' – Researchers",
-      "url": "https://fuelcellsworks.com/2026/11/30/h2/germany-state-backing-needed-to-start-building-large-scale-hydrogen-storage-against-dunkelflaute-researchers",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-11-30T15:34:56+00:00",
-      "pub_ts": 1796052896
     },
     {
       "id": "eae4316283",
@@ -95,16 +105,6 @@
       "lang": "en",
       "pub_date": "2026-11-30T15:27:44+00:00",
       "pub_ts": 1796052464
-    },
-    {
-      "id": "6b625277bc",
-      "title": "ANALYSIS | Could a Right-Wing Government Put Spain’s Green Hydrogen Plans at Risk?",
-      "url": "https://fuelcellsworks.com/2026/11/30/h2/analysis-could-a-right-wing-government-put-spain-s-green-hydrogen-plans-at-risk",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-11-30T14:58:39+00:00",
-      "pub_ts": 1796050719
     }
   ],
   "source_success_count": 2,
