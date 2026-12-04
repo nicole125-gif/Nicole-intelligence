@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-02T21:04:45.671416+00:00",
+  "updated_at": "2026-12-04T00:42:49.853735+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "6165c1b5c2",
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步?",
-      "url": "https://mp.weixin.qq.com/s/S-sD9YRwPlwuJv7j5MyBMg",
-      "summary": "让怪兽在游戏中跳“闪身步”，总共分几步?",
+      "id": "a171d55b70",
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成...",
+      "url": "https://mp.weixin.qq.com/s/9IRi4DBDjbGExeH_OBVJZw",
+      "summary": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-02T21:04:40.817154+00:00",
-      "pub_ts": 1796245480
+      "pub_date": "2026-12-04T00:42:45.010875+00:00",
+      "pub_ts": 1796344965
     },
     {
-      "id": "075cbccff5",
-      "title": "刚刚，DeepSeek开源华为昇腾生产级推理代码！已跑起DeepSeekV4.1",
-      "url": "https://mp.weixin.qq.com/s/4-OAgyiYYP4WzS2h5ZRAxw",
-      "summary": "刚刚，DeepSeek开源华为昇腾生产级推理代码！已跑起DeepSeekV4.1",
+      "id": "8cd4257a23",
+      "title": "坏了，现在连OpenAl也融不到钱了。。。",
+      "url": "https://mp.weixin.qq.com/s/3XNkDlu8EbtExJQ-eL-F6Q",
+      "summary": "坏了，现在连OpenAl也融不到钱了。。。",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-02T21:04:40.817193+00:00",
-      "pub_ts": 1796245480
+      "pub_date": "2026-12-04T00:42:45.010920+00:00",
+      "pub_ts": 1796344965
     },
     {
-      "id": "885b18dd0a",
-      "title": "MEET2027最新嘉宾阵容及议程公布！",
-      "url": "https://mp.weixin.qq.com/s/xuiw1UoYiQyFl_SZr3JaXw",
-      "summary": "MEET2027最新嘉宾阵容及议程公布！",
+      "id": "064cc60a78",
+      "title": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
+      "url": "https://mp.weixin.qq.com/s/9t83YZbOGwzPT5vF-51oOw",
+      "summary": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-02T21:04:40.817222+00:00",
-      "pub_ts": 1796245480
+      "pub_date": "2026-12-04T00:42:45.010945+00:00",
+      "pub_ts": 1796344965
     },
     {
-      "id": "467fb4a270",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "url": "https://mp.weixin.qq.com/s/jZy7QMg3P52mARO6TBxmsQ",
-      "summary": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "id": "b40876d814",
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "url": "https://mp.weixin.qq.com/s/TNB4gOsoLGCpzY5_U-SYGA",
+      "summary": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-02T21:04:40.817237+00:00",
-      "pub_ts": 1796245480
+      "pub_date": "2026-12-04T00:42:45.010967+00:00",
+      "pub_ts": 1796344965
     },
     {
-      "id": "be5842aedf",
-      "title": "刚刚，Meta爆改升级 Scaling Law",
-      "url": "https://mp.weixin.qq.com/s/GOzQYGxMyrOKyt2fPyPHbQ",
-      "summary": "刚刚，Meta爆改升级 Scaling Law",
+      "id": "a9a18a2201",
+      "title": "亏贼！GeminiNeon“破解”英伟达闭源驱动，9年老卡V100带宽多榨26%",
+      "url": "https://mp.weixin.qq.com/s/k3qXNr5iQCnQiJaQFis2Dg",
+      "summary": "亏贼！GeminiNeon“破解”英伟达闭源驱动，9年老卡V100带宽多榨26%",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-02T21:04:40.817251+00:00",
-      "pub_ts": 1796245480
+      "pub_date": "2026-12-04T00:42:45.010988+00:00",
+      "pub_ts": 1796344965
     }
   ],
   "source_success_count": 1,

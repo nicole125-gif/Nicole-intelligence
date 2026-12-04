@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-02T21:04:56.562919+00:00",
+  "updated_at": "2026-12-04T00:43:00.182346+00:00",
   "item_count": 10,
   "items": [
     {
-      "id": "5f29acddb5",
-      "title": "Massey Ferguson MF 6S Tractor Engine Passes Bench Tests After Hydrogen Conversion",
-      "url": "https://fuelcellsworks.com/2026/11/28/h2/massey-ferguson-mf-6s-tractor-engine-passes-bench-tests-after-hydrogen-conversion",
+      "id": "dfca4d9113",
+      "title": "Italy's Simplifhy Ships 120kW AEM Electrolyser Equipment to Asia",
+      "url": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-s-simplifhy-ships-120kw-aem-electrolyser-equipment-to-asia-after-four-month-build",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-02T17:06:34+00:00",
-      "pub_ts": 1796231194
+      "pub_date": "2026-12-03T16:57:13+00:00",
+      "pub_ts": 1796317033
     },
     {
-      "id": "33eeb4e7d7",
-      "title": "China's Hydrogen Push Lifts Hyundai Motor's Guangzhou R&D and Production Base",
-      "url": "https://fuelcellsworks.com/2026/11/30/fuel-cells/china-s-hydrogen-push-lifts-hyundai-motor-s-guangzhou-r-and-d-and-production-base",
+      "id": "15265a8563",
+      "title": "Tokyo Lays Out Pipeline Plans as Japan’s Hydrogen Artery Concept Moves to Its Core",
+      "url": "https://fuelcellsworks.com/2026/11/30/h2/tokyo-lays-out-pipeline-plans-as-japan-s-hydrogen-artery-concept-moves-to-its-core",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-02T16:57:30+00:00",
-      "pub_ts": 1796230650
+      "pub_date": "2026-12-03T16:45:27+00:00",
+      "pub_ts": 1796316327
     },
     {
-      "id": "9f756bd8b2",
-      "title": "South Korea's Hydrogen Vehicle Fleet Nears 50,000",
-      "url": "https://fuelcellsworks.com/2026/12/02/fuel-cells/south-korea-s-hydrogen-vehicle-fleet-nears-50-000",
+      "id": "6cd19ab463",
+      "title": "VIVIFY Technology Names DNV and Airborne Labs International to Independently Validate Pulsar™ Hydrogen Technology",
+      "url": "https://fuelcellsworks.com/2026/12/03/h2/vivify-technology-names-dnv-and-airborne-labs-international-to-independently-validate-pulsar-hydrogen-technology",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-02T16:42:26+00:00",
-      "pub_ts": 1796229746
+      "pub_date": "2026-12-03T16:40:35+00:00",
+      "pub_ts": 1796316035
     },
     {
-      "id": "2fdb4970c6",
-      "title": "BMW CEO Keeps Combustion Engines in Play Beyond 2035 as Hydrogen iX5 Launch Nears",
-      "url": "https://fuelcellsworks.com/2026/12/01/fuel-cells/bmw-ceo-keeps-combustion-engines-in-play-beyond-2035-as-hydrogen-ix5-launch-nears",
+      "id": "91026cc54a",
+      "title": "Hyundai Steel Signs MOU with KHNP for CCUS and Clean Hydrogen Technology Cooperation",
+      "url": "https://fuelcellsworks.com/2026/12/02/h2/hyundai-steel-signs-mou-with-khnp-for-ccus-and-clean-hydrogen-technology-cooperation",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-02T16:28:39+00:00",
-      "pub_ts": 1796228919
+      "pub_date": "2026-12-03T16:34:11+00:00",
+      "pub_ts": 1796315651
     },
     {
-      "id": "0a3285cf10",
-      "title": "Amey and National Highways Trial Hydrogen-Powered Site Energy Solution",
-      "url": "https://fuelcellsworks.com/2026/11/29/electrolyzer/amey-and-national-highways-trial-hydrogen-powered-site-energy-solution",
+      "id": "ed4413dc1c",
+      "title": "Germany to Open Two Hydrogen Refuelling Stations on December 9 to Support 35 Fuel-Cell Buses",
+      "url": "https://fuelcellsworks.com/2026/12/01/electrolyzer/germany-to-open-two-hydrogen-refuelling-stations-on-december-9-to-support-35-fuel-cell-buses",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-02T16:03:32+00:00",
-      "pub_ts": 1796227412
+      "pub_date": "2026-12-03T16:26:51+00:00",
+      "pub_ts": 1796315211
     },
     {
       "id": "ee8601585e",

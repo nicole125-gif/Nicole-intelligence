@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-02T21:05:08.967652+00:00",
+  "updated_at": "2026-12-04T00:43:12.738661+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "56ff0c978c",
-      "title": "Boehringer Ingelheim joins research consortium unlocking disease links",
-      "url": "https://www.pharmaceutical-technology.com/news/boehringer-ingelheim-joins-research-consortium-unlocking-disease-links/",
-      "summary": "TRANSFORM is being coordinated by the University of Groningen, with Boehringer coming on board as industry partner.",
+      "id": "fa0f8bd6f9",
+      "title": "The evolving clinical trial landscape: Five key areas of oncology research",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/the-evolving-clinical-trial-landscape-five-key-areas-of-oncology-research/",
+      "summary": "Oncology dominates global clinical trials, driven by advances in precision medicine, cell therapies and AI-enabled screening.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-02T16:05:32+00:00",
-      "pub_ts": 1796227532
+      "pub_date": "2026-12-03T14:25:01+00:00",
+      "pub_ts": 1796307901
     },
     {
-      "id": "6ee48dd452",
-      "title": "Neuland set to prioritise ‘meaningful geographic expansion’",
-      "url": "https://www.pharmaceutical-technology.com/analyst-comment/neuland-geographic-expansion/",
-      "summary": "CDMO Neuland Laboratories has marked several expansion milestones in 2026 as it plots an ambitious long-term growth course.",
+      "id": "a38bc67fd1",
+      "title": "Novo nabs FDA approval for higher-dose Ozempic pill, opens R&D lab",
+      "url": "https://www.pharmaceutical-technology.com/news/novo-ozempic-pill-fda-approval-massachusetts-randd-lab/",
+      "summary": "Novo plans to roll out the newly approved 25mg dose of the Ozempic pill in January 2027. It has also opened an R&amp;D centre in Massachusetts.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-02T11:19:29+00:00",
-      "pub_ts": 1796210369
+      "pub_date": "2026-12-03T11:29:53+00:00",
+      "pub_ts": 1796297393
     },
     {
-      "id": "d23c981157",
-      "title": "Saguaro, bit.bio join forces to create live-cell dataset in neurons",
-      "url": "https://www.pharmaceutical-technology.com/news/saguaro-bit-bio-to-create-live-cell-dataset-neurons/",
-      "summary": "Saguaro Biosciences and bit.bio have agreed a research partnership to create a large-scale, live-cell drug-response dataset generated in human iPSC-derived neurons, with completion targeted for 2027.",
+      "id": "db5e951823",
+      "title": "Podcast: What’s next for the obesity sector in 2027?",
+      "url": "https://www.pharmaceutical-technology.com/features/podcast-whats-next-for-the-obesity-sector-in-2027/",
+      "summary": "The editorial team welcomes on analysts and cardiometabolic executives, who share their forecast for the obesity space in 2027.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-02T10:23:07+00:00",
-      "pub_ts": 1796206987
+      "pub_date": "2026-12-03T10:36:56+00:00",
+      "pub_ts": 1796294216
     },
     {
-      "id": "fdafaed9b3",
-      "title": "FDA grants fast track status to Basking’s stroke therapy BB-031",
-      "url": "https://www.pharmaceutical-technology.com/news/fda-fast-track-baskings-bb-031/",
-      "summary": "The US FDA has granted fast track designation to Basking Biosciences’ BB-031 Injection for adult patients with acute ischaemic stroke.",
+      "id": "0b8baa8e4b",
+      "title": "CatalYm closes $153m Series E round to advance visugromab",
+      "url": "https://www.pharmaceutical-technology.com/news/catalym-153m-series-e-round-visugromab/",
+      "summary": "CatalYm has raised $153m in a Series E financing round to support the late-stage clinical evaluation of its monoclonal antibody, visugromab.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-02T09:38:01+00:00",
-      "pub_ts": 1796204281
+      "pub_date": "2026-12-03T10:35:04+00:00",
+      "pub_ts": 1796294104
     },
     {
-      "id": "5459ef1427",
-      "title": "Industry experts warn of growing threats to innovative drug access in Europe",
-      "url": "https://www.pharmaceutical-technology.com/features/industry-experts-warn-of-growing-threats-to-innovative-drug-access-in-europe/",
-      "summary": "MFN pricing and the EU's JCA process can create barriers for drug launches, with special nuances for orphan therapies in Europe.",
+      "id": "577d90854c",
+      "title": "Alterome gains $140m for clinical development of ALTA3263",
+      "url": "https://www.pharmaceutical-technology.com/news/alterome-140m-clinical-development-alta3263/",
+      "summary": "Alterome Therapeutics has secured up to $140m in an oversubscribed Series C financing round to progress the clinical development of its lead oncology asset, ALTA3263, alongside its earlier-stage research programmes.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-02T08:30:00+00:00",
-      "pub_ts": 1796200200
+      "pub_date": "2026-12-03T09:25:16+00:00",
+      "pub_ts": 1796289916
     }
   ],
   "source_success_count": 1,
