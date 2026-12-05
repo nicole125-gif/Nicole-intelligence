@@ -3,108 +3,128 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2026-12-04T00:42:35.534614+00:00",
+  "updated_at": "2026-12-05T07:05:31.376065+00:00",
   "item_count": 15,
   "items": [
     {
-      "id": "ab1f46373e",
-      "title": "三星、SK海力士、美光密集信号，存储未来走向大不相同",
-      "url": "https://mp.weixin.qq.com/s/7afVCDtiqPXNbSrjO4U6vQ",
-      "summary": "三星、SK海力士、美光密集信号，存储未来走向大不相同",
+      "id": "ba64fae625",
+      "title": "铠侠递交美股IPO草案，同日宣布回购25%已发行股份",
+      "url": "https://mp.weixin.qq.com/s/S1FfQBL3VToZEXlysQpLWw",
+      "summary": "铠侠递交美股IPO草案，同日宣布回购25%已发行股份",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:31.201908+00:00",
-      "pub_ts": 1796344951
+      "pub_date": "2026-12-05T07:05:26.804087+00:00",
+      "pub_ts": 1796454326
     },
     {
-      "id": "0943b75adf",
-      "title": "Q3，长江存储NAND闪存出货量排名第三",
-      "url": "https://mp.weixin.qq.com/s/7OZTONOa0NZOiPd64z10LA",
-      "summary": "Q3，长江存储NAND闪存出货量排名第三",
+      "id": "78929c7e6c",
+      "title": "豪威宣布拟大手笔收购，瞄准光芯片",
+      "url": "https://mp.weixin.qq.com/s/jCFheY0nGgvOr8USp-zHeg",
+      "summary": "豪威宣布拟大手笔收购，瞄准光芯片",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:31.201952+00:00",
-      "pub_ts": 1796344951
+      "pub_date": "2026-12-05T07:05:26.804127+00:00",
+      "pub_ts": 1796454326
     },
     {
-      "id": "a0c8fd25f3",
-      "title": "意法半导体收购光子技术企业，加码AI硅光互联布局",
-      "url": "https://mp.weixin.qq.com/s/0pLVPqn0d8OJgMm6plKnjA",
-      "summary": "意法半导体收购光子技术企业，加码AI硅光互联布局",
+      "id": "8b4c6f6f1d",
+      "title": "国产半导体设备，还差哪些细分赛道?",
+      "url": "https://mp.weixin.qq.com/s/6AVz_OWaTCVwMmwDUX4imA",
+      "summary": "国产半导体设备，还差哪些细分赛道?",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:31.201979+00:00",
-      "pub_ts": 1796344951
+      "pub_date": "2026-12-05T07:05:26.804147+00:00",
+      "pub_ts": 1796454326
     },
     {
-      "id": "cfb8b686e9",
-      "title": "FOPLP仍I旧紧缺，TGV决定高端AI封装上限",
-      "url": "https://mp.weixin.qq.com/s/EqYX66qXSkx8MzRl_Anz5g",
-      "summary": "FOPLP仍I旧紧缺，TGV决定高端AI封装上限",
+      "id": "755426ff07",
+      "title": "唯捷创芯：射频芯片，2027年1月1日涨价",
+      "url": "https://mp.weixin.qq.com/s/AKBj404vSt0lFbI8CP7pVw",
+      "summary": "唯捷创芯：射频芯片，2027年1月1日涨价",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:31.202002+00:00",
-      "pub_ts": 1796344951
+      "pub_date": "2026-12-05T07:05:26.804165+00:00",
+      "pub_ts": 1796454326
     },
     {
-      "id": "7329ad7fb3",
-      "title": "IMEC：氮化镓，下一代功率赛道的黑马",
-      "url": "https://mp.weixin.qq.com/s/RX6fdSUUr_7ZUNIkh5XCtw",
-      "summary": "IMEC：氮化镓，下一代功率赛道的黑马",
+      "id": "dd96084107",
+      "title": "日月光CPO营收，将冲上5亿美元",
+      "url": "https://mp.weixin.qq.com/s/6UUUjihdOMOC5Qj4OzM6yg",
+      "summary": "日月光CPO营收，将冲上5亿美元",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:31.202022+00:00",
-      "pub_ts": 1796344951
+      "pub_date": "2026-12-05T07:05:26.804180+00:00",
+      "pub_ts": 1796454326
     },
     {
-      "id": "44f21fe3fd",
-      "title": "刚刚，ST宣布收购，发力硅光",
-      "url": "https://mp.weixin.qq.com/s/GhNgO-aeFczBwE7jYBEVXQ",
-      "summary": "刚刚，ST宣布收购，发力硅光",
+      "id": "6050e92a0f",
+      "title": "豪威宣布，84亿收购，布局光芯片！",
+      "url": "https://mp.weixin.qq.com/s/AwxP16zJnxYSG4H0ZpoWJw",
+      "summary": "豪威宣布，84亿收购，布局光芯片！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:23.723518+00:00",
-      "pub_ts": 1796344943
+      "pub_date": "2026-12-05T07:05:17.080189+00:00",
+      "pub_ts": 1796454317
     },
     {
-      "id": "cac21ef09f",
-      "title": "英伟达芯片被运到中国？中方回应?",
-      "url": "https://mp.weixin.qq.com/s/DjCDuU5rPF2WvYDShzyvqA",
-      "summary": "英伟达芯片被运到中国？中方回应?",
+      "id": "17ab049824",
+      "title": "抢购100台EUV光刻机？马斯克晶圆厂，公布新进展！",
+      "url": "https://mp.weixin.qq.com/s/Ky4ShJF7-d2x-Mng-rdISA",
+      "summary": "抢购100台EUV光刻机？马斯克晶圆厂，公布新进展！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:23.723570+00:00",
-      "pub_ts": 1796344943
+      "pub_date": "2026-12-05T07:05:17.080247+00:00",
+      "pub_ts": 1796454317
     },
     {
-      "id": "784bef37f1",
-      "title": "五巨头，罕见联手，剑指千层NAND",
-      "url": "https://mp.weixin.qq.com/s/45BXY5iunndve12zf__xyQ",
-      "summary": "五巨头，罕见联手，剑指千层NAND",
+      "id": "4f606f0e45",
+      "title": "八英寸，俞发紧俏！",
+      "url": "https://mp.weixin.qq.com/s/hVvvc1bPNWbLuVDp35S1kQ",
+      "summary": "八英寸，俞发紧俏！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:23.723595+00:00",
-      "pub_ts": 1796344943
+      "pub_date": "2026-12-05T07:05:17.080266+00:00",
+      "pub_ts": 1796454317
     },
     {
-      "id": "ea9169153a",
-      "title": "事关光刻机，荷兰首相怒批美国：极其不明智！",
-      "url": "https://mp.weixin.qq.com/s/Byq3sJYNpZwqwIsX0ErJZw",
-      "summary": "事关光刻机，荷兰首相怒批美国：极其不明智！",
+      "id": "afbdaf1c85",
+      "title": "超纯阀门洁净产线，投产！",
+      "url": "https://mp.weixin.qq.com/s/ELdeDWC6w9M5hXsHi-vjNw",
+      "summary": "超纯阀门洁净产线，投产！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:23.723617+00:00",
-      "pub_ts": 1796344943
+      "pub_date": "2026-12-05T07:05:17.080282+00:00",
+      "pub_ts": 1796454317
     },
     {
-      "id": "f4b2190016",
-      "title": "台积电光芯片，关键节点",
-      "url": "https://mp.weixin.qq.com/s/ygbtsFoeMhFsf7-6K76qAw",
-      "summary": "台积电光芯片，关键节点",
+      "id": "55d3aa0dad",
+      "title": "股价暴跌后，英伟达发股票奖励",
+      "url": "https://mp.weixin.qq.com/s/t5uuutkkIJ09kAhriH34lQ",
+      "summary": "股价暴跌后，英伟达发股票奖励",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:23.723639+00:00",
-      "pub_ts": 1796344943
+      "pub_date": "2026-12-05T07:05:17.080299+00:00",
+      "pub_ts": 1796454317
+    },
+    {
+      "id": "629cdf30ce",
+      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+      "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration.\nThe post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-04T08:01:51+00:00",
+      "pub_ts": 1796371311
+    },
+    {
+      "id": "7c1dfd8a81",
+      "title": "Chip Industry Week In Review",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
+      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip …",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-04T08:01:46+00:00",
+      "pub_ts": 1796371306
     },
     {
       "id": "c07db6a026",
@@ -135,26 +155,6 @@
       "lang": "en",
       "pub_date": "2026-12-03T08:04:06+00:00",
       "pub_ts": 1796285046
-    },
-    {
-      "id": "13a03c1151",
-      "title": "The Peripheral Challenge Of Physical AI",
-      "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-      "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.\nThe post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering.",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-03T08:03:36+00:00",
-      "pub_ts": 1796285016
-    },
-    {
-      "id": "f8c9a6179a",
-      "title": "Data Center Power Systems Become A Cybersecurity Battleground",
-      "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
-      "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid.\nThe post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering.",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-03T08:02:58+00:00",
-      "pub_ts": 1796284978
     }
   ],
   "source_success_count": 3,

@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-04T00:42:49.853735+00:00",
+  "updated_at": "2026-12-05T07:05:44.894287+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "a171d55b70",
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成...",
-      "url": "https://mp.weixin.qq.com/s/9IRi4DBDjbGExeH_OBVJZw",
-      "summary": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成...",
+      "id": "44840690a1",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://mp.weixin.qq.com/s/OQYRDurgyzO_fuUNUcTVfg",
+      "summary": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:45.010875+00:00",
-      "pub_ts": 1796344965
+      "pub_date": "2026-12-05T07:05:40.747073+00:00",
+      "pub_ts": 1796454340
     },
     {
-      "id": "8cd4257a23",
-      "title": "坏了，现在连OpenAl也融不到钱了。。。",
-      "url": "https://mp.weixin.qq.com/s/3XNkDlu8EbtExJQ-eL-F6Q",
-      "summary": "坏了，现在连OpenAl也融不到钱了。。。",
+      "id": "bb2b3eea7c",
+      "title": "Rust完蛋了？Claude5行纯安全代码捅穿编译器，作者元老紧急下场辟谣",
+      "url": "https://mp.weixin.qq.com/s/frs-Qdr1KNHQYNEYej_eQw",
+      "summary": "Rust完蛋了？Claude5行纯安全代码捅穿编译器，作者元老紧急下场辟谣",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:45.010920+00:00",
-      "pub_ts": 1796344965
+      "pub_date": "2026-12-05T07:05:40.747112+00:00",
+      "pub_ts": 1796454340
     },
     {
-      "id": "064cc60a78",
-      "title": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
-      "url": "https://mp.weixin.qq.com/s/9t83YZbOGwzPT5vF-51oOw",
-      "summary": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
+      "id": "799719f6ff",
+      "title": "报名从速Ⅰ来MEET2027！与AI前沿实践者一起驭见未来",
+      "url": "https://mp.weixin.qq.com/s/iHtv7nizLC97ao8_MycayA",
+      "summary": "报名从速Ⅰ来MEET2027！与AI前沿实践者一起驭见未来",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:45.010945+00:00",
-      "pub_ts": 1796344965
+      "pub_date": "2026-12-05T07:05:40.747129+00:00",
+      "pub_ts": 1796454340
     },
     {
-      "id": "b40876d814",
-      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
-      "url": "https://mp.weixin.qq.com/s/TNB4gOsoLGCpzY5_U-SYGA",
-      "summary": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "id": "a5339a2709",
+      "title": "撕碎算力封锁！深度实测MiniMaxM4：3T开源旗舰硬刚硅谷",
+      "url": "https://mp.weixin.qq.com/s/FZxwblXWFTQKRK0y7wAZqA",
+      "summary": "撕碎算力封锁！深度实测MiniMaxM4：3T开源旗舰硬刚硅谷",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:45.010967+00:00",
-      "pub_ts": 1796344965
+      "pub_date": "2026-12-05T07:05:40.747145+00:00",
+      "pub_ts": 1796454340
     },
     {
-      "id": "a9a18a2201",
-      "title": "亏贼！GeminiNeon“破解”英伟达闭源驱动，9年老卡V100带宽多榨26%",
-      "url": "https://mp.weixin.qq.com/s/k3qXNr5iQCnQiJaQFis2Dg",
-      "summary": "亏贼！GeminiNeon“破解”英伟达闭源驱动，9年老卡V100带宽多榨26%",
+      "id": "697c46641a",
+      "title": "25位导师集结！港科大（广州）全奖AI博士招生ing，覆盖AI多个前沿方向",
+      "url": "https://mp.weixin.qq.com/s/Dc98T0pb3MHDMCmGu-55wQ",
+      "summary": "25位导师集结！港科大（广州）全奖AI博士招生ing，覆盖AI多个前沿方向",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-04T00:42:45.010988+00:00",
-      "pub_ts": 1796344965
+      "pub_date": "2026-12-05T07:05:40.747160+00:00",
+      "pub_ts": 1796454340
     }
   ],
   "source_success_count": 1,
