@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-05T07:05:44.894287+00:00",
+  "updated_at": "2026-12-06T06:55:26.616322+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "44840690a1",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "url": "https://mp.weixin.qq.com/s/OQYRDurgyzO_fuUNUcTVfg",
-      "summary": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "id": "00cc254db6",
+      "title": "刚刚，OpenAl宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://mp.weixin.qq.com/s/n5u9UBbTQ5a2OMBlAmeTCg",
+      "summary": "刚刚，OpenAl宣称证伪四维光滑庞加莱猜想！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-05T07:05:40.747073+00:00",
-      "pub_ts": 1796454340
+      "pub_date": "2026-12-06T06:55:22.423563+00:00",
+      "pub_ts": 1796540122
     },
     {
-      "id": "bb2b3eea7c",
-      "title": "Rust完蛋了？Claude5行纯安全代码捅穿编译器，作者元老紧急下场辟谣",
-      "url": "https://mp.weixin.qq.com/s/frs-Qdr1KNHQYNEYej_eQw",
-      "summary": "Rust完蛋了？Claude5行纯安全代码捅穿编译器，作者元老紧急下场辟谣",
+      "id": "bfbfe8796a",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://mp.weixin.qq.com/s/gGjl3YhpoQH4NE3oiedYYQ",
+      "summary": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-05T07:05:40.747112+00:00",
-      "pub_ts": 1796454340
+      "pub_date": "2026-12-06T06:55:22.423604+00:00",
+      "pub_ts": 1796540122
     },
     {
-      "id": "799719f6ff",
-      "title": "报名从速Ⅰ来MEET2027！与AI前沿实践者一起驭见未来",
-      "url": "https://mp.weixin.qq.com/s/iHtv7nizLC97ao8_MycayA",
-      "summary": "报名从速Ⅰ来MEET2027！与AI前沿实践者一起驭见未来",
+      "id": "ea7c33de65",
+      "title": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
+      "url": "https://mp.weixin.qq.com/s/c_wts5YxwT1vvXQsoyVHUw",
+      "summary": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-05T07:05:40.747129+00:00",
-      "pub_ts": 1796454340
+      "pub_date": "2026-12-06T06:55:22.423618+00:00",
+      "pub_ts": 1796540122
     },
     {
-      "id": "a5339a2709",
-      "title": "撕碎算力封锁！深度实测MiniMaxM4：3T开源旗舰硬刚硅谷",
-      "url": "https://mp.weixin.qq.com/s/FZxwblXWFTQKRK0y7wAZqA",
-      "summary": "撕碎算力封锁！深度实测MiniMaxM4：3T开源旗舰硬刚硅谷",
+      "id": "b9a27620a2",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://mp.weixin.qq.com/s/Drpoinh5SKrjs4GnzgvyeQ",
+      "summary": "Claude预训练loss曲线公开！烧掉的算力远低预期",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-05T07:05:40.747145+00:00",
-      "pub_ts": 1796454340
+      "pub_date": "2026-12-06T06:55:22.423631+00:00",
+      "pub_ts": 1796540122
     },
     {
-      "id": "697c46641a",
-      "title": "25位导师集结！港科大（广州）全奖AI博士招生ing，覆盖AI多个前沿方向",
-      "url": "https://mp.weixin.qq.com/s/Dc98T0pb3MHDMCmGu-55wQ",
-      "summary": "25位导师集结！港科大（广州）全奖AI博士招生ing，覆盖AI多个前沿方向",
+      "id": "ab4a7e846a",
+      "title": "DeepSeek爆改成循环Transformer!4张GPU就能循环8轮",
+      "url": "https://mp.weixin.qq.com/s/4RMKpGLabfqsr8raRU-ymg",
+      "summary": "DeepSeek爆改成循环Transformer!4张GPU就能循环8轮",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-05T07:05:40.747160+00:00",
-      "pub_ts": 1796454340
+      "pub_date": "2026-12-06T06:55:22.423643+00:00",
+      "pub_ts": 1796540122
     }
   ],
   "source_success_count": 1,
