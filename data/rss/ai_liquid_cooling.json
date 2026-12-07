@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-06T06:55:26.616322+00:00",
+  "updated_at": "2026-12-07T07:28:57.675371+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "00cc254db6",
-      "title": "刚刚，OpenAl宣称证伪四维光滑庞加莱猜想！",
-      "url": "https://mp.weixin.qq.com/s/n5u9UBbTQ5a2OMBlAmeTCg",
-      "summary": "刚刚，OpenAl宣称证伪四维光滑庞加莱猜想！",
+      "id": "d8c48711b6",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "url": "https://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w",
+      "summary": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-06T06:55:22.423563+00:00",
-      "pub_ts": 1796540122
+      "pub_date": "2026-12-07T07:28:53.484547+00:00",
+      "pub_ts": 1796628533
     },
     {
-      "id": "bfbfe8796a",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "url": "https://mp.weixin.qq.com/s/gGjl3YhpoQH4NE3oiedYYQ",
-      "summary": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "id": "cbefec6cdb",
+      "title": "MiniMax闫俊杰复盘：内部给M4打分不及格，模型RL仅用两成算力",
+      "url": "https://mp.weixin.qq.com/s/XkAF6Iyng2FGFvOsA_diMQ",
+      "summary": "MiniMax闫俊杰复盘：内部给M4打分不及格，模型RL仅用两成算力",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-06T06:55:22.423604+00:00",
-      "pub_ts": 1796540122
+      "pub_date": "2026-12-07T07:28:53.484586+00:00",
+      "pub_ts": 1796628533
     },
     {
-      "id": "ea7c33de65",
-      "title": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
-      "url": "https://mp.weixin.qq.com/s/c_wts5YxwT1vvXQsoyVHUw",
-      "summary": "来MEET2027！与前沿代表一起直击「智行合一」落地现场",
+      "id": "52c2f59c79",
+      "title": "配个“错题本”，Agent越学越聪明！南理工等让补丁经验跨漏洞复用..",
+      "url": "https://mp.weixin.qq.com/s/9nw3idrzRmUhLBpbAqAmAA",
+      "summary": "配个“错题本”，Agent越学越聪明！南理工等让补丁经验跨漏洞复用..",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-06T06:55:22.423618+00:00",
-      "pub_ts": 1796540122
+      "pub_date": "2026-12-07T07:28:53.484603+00:00",
+      "pub_ts": 1796628533
     },
     {
-      "id": "b9a27620a2",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "url": "https://mp.weixin.qq.com/s/Drpoinh5SKrjs4GnzgvyeQ",
-      "summary": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "id": "b9f975a1d6",
+      "title": "倒计时3天|硬核嘉宾阵容！MEET2027带你抢先一步看懂明..",
+      "url": "https://mp.weixin.qq.com/s/TesdrbZTZK4WjKKMlPSNGQ",
+      "summary": "倒计时3天|硬核嘉宾阵容！MEET2027带你抢先一步看懂明..",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-06T06:55:22.423631+00:00",
-      "pub_ts": 1796540122
+      "pub_date": "2026-12-07T07:28:53.484619+00:00",
+      "pub_ts": 1796628533
     },
     {
-      "id": "ab4a7e846a",
-      "title": "DeepSeek爆改成循环Transformer!4张GPU就能循环8轮",
-      "url": "https://mp.weixin.qq.com/s/4RMKpGLabfqsr8raRU-ymg",
-      "summary": "DeepSeek爆改成循环Transformer!4张GPU就能循环8轮",
+      "id": "c243f7e01e",
+      "title": "只剩3天！AI圈一年一度的年终聚会等你来！",
+      "url": "https://mp.weixin.qq.com/s/OWIv7ctP7rgxwTKbdWhpqA",
+      "summary": "只剩3天！AI圈一年一度的年终聚会等你来！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-06T06:55:22.423643+00:00",
-      "pub_ts": 1796540122
+      "pub_date": "2026-12-07T07:28:53.484634+00:00",
+      "pub_ts": 1796628533
     }
   ],
   "source_success_count": 1,
