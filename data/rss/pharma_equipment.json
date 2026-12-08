@@ -3,9 +3,49 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-07T07:29:21.077137+00:00",
+  "updated_at": "2026-12-08T10:36:03.160869+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "e89808b598",
+      "title": "FDA revamps mRNA policies ahead of Moderna’s cancer vaccine filing",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-revamps-mrna-policies-ahead-of-modernas-cancer-vaccine-filing/",
+      "summary": "The FDA’s CBER is reviewing its safety frameworks and quality control standards to ensure it keeps pace with emerging technologies.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-07T11:53:54+00:00",
+      "pub_ts": 1796644434
+    },
+    {
+      "id": "079a257361",
+      "title": "Roche broadens Gazyva’s horizons in lupus on newfound FDA approval",
+      "url": "https://www.pharmaceutical-technology.com/news/roche-gazyva-gazyvaro-sle-lupus-fda-approval/",
+      "summary": "This notches another autoimmune approval onto Gazyva’s belt as Roche looks to expand the drug’s label acrossnephrology and rheumatology.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-07T11:43:37+00:00",
+      "pub_ts": 1796643817
+    },
+    {
+      "id": "cdfc7ea0b3",
+      "title": "Insilico and Hansa partner to design therapeutic enzymes",
+      "url": "https://www.pharmaceutical-technology.com/news/insilico-hansa-design-therapeutic-enzymes/",
+      "summary": "Insilico Medicine and Hansa Biopharma have entered into a research partnership for AI-driven therapeutic enzymes discovery and design.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-07T10:02:05+00:00",
+      "pub_ts": 1796637725
+    },
+    {
+      "id": "287124f26b",
+      "title": "US FDA clears Dr. Reddy’s denosumab biosimilars",
+      "url": "https://www.pharmaceutical-technology.com/news/us-fda-dr-reddys-denosumab/",
+      "summary": "Dr. Reddy’s Laboratories has secured approval from the US FDA for two denosumab biosimilars, Fidoncy and Sybdensi.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-07T09:39:13+00:00",
+      "pub_ts": 1796636353
+    },
     {
       "id": "b0eb46a081",
       "title": "Ono’s $2.4bn Deciphera bet delivers on Velexbru FDA brain cancer approval",
@@ -15,46 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-04T12:10:11+00:00",
       "pub_ts": 1796386211
-    },
-    {
-      "id": "4b44f720bc",
-      "title": "WuXi Biologics buys Hangzhou plant to unlock high-potency therapies",
-      "url": "https://www.pharmaceutical-technology.com/news/wuxi-biologics-buys-hangzhou-plant-to-unlock-high-potency-therapies/",
-      "summary": "Adding the facility to its roster of sites will bring WuXi Biologics' total planned manufacturing capacity to more than 600,000 litres.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-04T11:53:58+00:00",
-      "pub_ts": 1796385238
-    },
-    {
-      "id": "f7ff2f391d",
-      "title": "BMS unveils $530m R&D facility in San Diego, US",
-      "url": "https://www.pharmaceutical-technology.com/news/bms-530m-rd-facility-san-diego/",
-      "summary": "BMS has opened a new $530m research and development (R&amp;D) centre at 4135 Campus Point Court in San Diego, US.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-04T11:11:31+00:00",
-      "pub_ts": 1796382691
-    },
-    {
-      "id": "a59db46dd3",
-      "title": "Apotex and Tenpoint sign licensing deal for presbyopia therapy",
-      "url": "https://www.pharmaceutical-technology.com/news/apotex-tenpoint-deal-presbyopia-therapy/",
-      "summary": "Apotex Health has entered into a licensing agreement with Tenpoint Therapeutics to commercialise adult presbyopia therapy, Yuvezzi 2.75%/0.1%.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-04T09:44:55+00:00",
-      "pub_ts": 1796377495
-    },
-    {
-      "id": "fa0f8bd6f9",
-      "title": "The evolving clinical trial landscape: Five key areas of oncology research",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/the-evolving-clinical-trial-landscape-five-key-areas-of-oncology-research/",
-      "summary": "Oncology dominates global clinical trials, driven by advances in precision medicine, cell therapies and AI-enabled screening.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-03T14:25:01+00:00",
-      "pub_ts": 1796307901
     }
   ],
   "source_success_count": 1,

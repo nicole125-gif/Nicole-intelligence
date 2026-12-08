@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-07T07:28:57.675371+00:00",
+  "updated_at": "2026-12-08T10:35:40.297096+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "d8c48711b6",
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "url": "https://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w",
-      "summary": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "id": "83e3b3e6ec",
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "url": "https://mp.weixin.qq.com/s/vMWyYHleNwmXx9E9MPlv8g",
+      "summary": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-07T07:28:53.484547+00:00",
-      "pub_ts": 1796628533
+      "pub_date": "2026-12-08T10:35:35.060685+00:00",
+      "pub_ts": 1796726135
     },
     {
-      "id": "cbefec6cdb",
-      "title": "MiniMax闫俊杰复盘：内部给M4打分不及格，模型RL仅用两成算力",
-      "url": "https://mp.weixin.qq.com/s/XkAF6Iyng2FGFvOsA_diMQ",
-      "summary": "MiniMax闫俊杰复盘：内部给M4打分不及格，模型RL仅用两成算力",
+      "id": "6cf0fbab79",
+      "title": "高考志愿填报进入AI助理时代：从选大学到找工作，一个AI如何串起...",
+      "url": "https://mp.weixin.qq.com/s/BwVwwCDqkK9qZXnhASorKQ",
+      "summary": "高考志愿填报进入AI助理时代：从选大学到找工作，一个AI如何串起...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-07T07:28:53.484586+00:00",
-      "pub_ts": 1796628533
+      "pub_date": "2026-12-08T10:35:35.060732+00:00",
+      "pub_ts": 1796726135
     },
     {
-      "id": "52c2f59c79",
-      "title": "配个“错题本”，Agent越学越聪明！南理工等让补丁经验跨漏洞复用..",
-      "url": "https://mp.weixin.qq.com/s/9nw3idrzRmUhLBpbAqAmAA",
-      "summary": "配个“错题本”，Agent越学越聪明！南理工等让补丁经验跨漏洞复用..",
+      "id": "3d13d7264c",
+      "title": "倒计时2天|来MEET2027！与AI前沿实践者一起驭见未来",
+      "url": "https://mp.weixin.qq.com/s/7NPfFLme_xY2P9pDxE7IUA",
+      "summary": "倒计时2天|来MEET2027！与AI前沿实践者一起驭见未来",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-07T07:28:53.484603+00:00",
-      "pub_ts": 1796628533
+      "pub_date": "2026-12-08T10:35:35.060746+00:00",
+      "pub_ts": 1796726135
     },
     {
-      "id": "b9f975a1d6",
-      "title": "倒计时3天|硬核嘉宾阵容！MEET2027带你抢先一步看懂明..",
-      "url": "https://mp.weixin.qq.com/s/TesdrbZTZK4WjKKMlPSNGQ",
-      "summary": "倒计时3天|硬核嘉宾阵容！MEET2027带你抢先一步看懂明..",
+      "id": "d63310719e",
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了...",
+      "url": "https://mp.weixin.qq.com/s/CTInjBQCjMHB8YynZ25u-A",
+      "summary": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-07T07:28:53.484619+00:00",
-      "pub_ts": 1796628533
+      "pub_date": "2026-12-08T10:35:35.060758+00:00",
+      "pub_ts": 1796726135
     },
     {
-      "id": "c243f7e01e",
-      "title": "只剩3天！AI圈一年一度的年终聚会等你来！",
-      "url": "https://mp.weixin.qq.com/s/OWIv7ctP7rgxwTKbdWhpqA",
-      "summary": "只剩3天！AI圈一年一度的年终聚会等你来！",
+      "id": "7641b29f99",
+      "title": "GPT-6.3和Sonnet5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://mp.weixin.qq.com/s/AxYK5zMPymtTlIsO7IFuWQ",
+      "summary": "GPT-6.3和Sonnet5.6双双偷跑！基模狂卷停不下来了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-07T07:28:53.484634+00:00",
-      "pub_ts": 1796628533
+      "pub_date": "2026-12-08T10:35:35.060769+00:00",
+      "pub_ts": 1796726135
     }
   ],
   "source_success_count": 1,

@@ -3,58 +3,78 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-07T07:29:08.651513+00:00",
+  "updated_at": "2026-12-08T10:35:50.711937+00:00",
   "item_count": 10,
   "items": [
     {
-      "id": "91ea5aee22",
-      "title": "A Suitcase-Sized Solution to Hydrogen Production",
-      "url": "https://fuelcellsworks.com/2026/12/04/green-hydrogen/a-suitcase-sized-solution-to-hydrogen-production-e41069012",
-      "summary": "",
-      "source": "Fuel Cells Works",
+      "id": "120af98acb",
+      "title": "HydroXpand opens orders for its 46-cell, 30 kW-class AEM water electrolysis stack HXS-30",
+      "url": "https://hydrogen-central.com/hydroxpand-opens-orders-for-its-46-cell-30-kw-class-aem-water-electrolysis-stack-hxs-30/",
+      "summary": "HydroXpand opens orders for its 46-cell, 30 kW-class AEM water electrolysis stack HXS-30 HydroXpand&#8217;s HXS-30 anion exchange membrane (AEM) water electrolysis stack is available to order in its full 46-cell, 30 kW-class configuration. Design output is 6,900 NL/h, about 15 kg of hydrogen per day…",
+      "source": "Hydrogen Central",
       "lang": "en",
-      "pub_date": "2026-12-04T17:28:34+00:00",
-      "pub_ts": 1796405314
+      "pub_date": "2026-12-07T20:33:19+00:00",
+      "pub_ts": 1796675599
     },
     {
-      "id": "03c1e299e9",
-      "title": "Lower Thames Crossing Deploys First Volvo A40 Electric Haulers with Hydrogen-Powered Charging",
-      "url": "https://fuelcellsworks.com/2026/11/29/h2/lower-thames-crossing-deploys-first-volvo-a40-electric-haulers-with-hydrogen-powered-charging",
-      "summary": "",
-      "source": "Fuel Cells Works",
+      "id": "0711ba99a7",
+      "title": "Invisible hydrogen fire raging in Rotterdam port area – Emergency services at the scene",
+      "url": "https://hydrogen-central.com/invisible-hydrogen-fire-raging-in-rotterdam-port-area-emergency-services-at-the-scene/",
+      "summary": "Invisible hydrogen fire raging in Rotterdam port area; Emergency services at the scene A large fire broke out on the Maasvlakte in Rotterdam after a hydrogen pipeline leak. Emergency services have cordoned off the industrial and port area and are on site in large numbers. As far as is known, no one …",
+      "source": "Hydrogen Central",
       "lang": "en",
-      "pub_date": "2026-12-04T16:56:15+00:00",
-      "pub_ts": 1796403375
+      "pub_date": "2026-12-07T20:27:10+00:00",
+      "pub_ts": 1796675230
     },
     {
-      "id": "f92135981e",
-      "title": "Iljin Hysolus Secures KRW3.56 Billion (US$2.69 Million) Order for 420-Bar Hydrogen Tube Trailers",
-      "url": "https://fuelcellsworks.com/2026/12/04/h2/iljin-hysolus-secures-krw3-56-billion-us-2-69-million-order-for-420-bar-hydrogen-tube-trailers",
+      "id": "cb18d3795c",
+      "title": "Port Tarragona Warns Hydrogen Market Will Stall Without Clear Rules, Infrastructure and Firm Demand",
+      "url": "https://fuelcellsworks.com/2026/12/02/h2/port-tarragona-warns-hydrogen-market-will-stall-without-clear-rules-infrastructure-and-firm-demand",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-04T16:46:42+00:00",
-      "pub_ts": 1796402802
+      "pub_date": "2026-12-07T17:10:57+00:00",
+      "pub_ts": 1796663457
     },
     {
-      "id": "f225f8f8f5",
-      "title": "Emmerich Companies Sign Agreements for Hydrogen Core Network Connections",
-      "url": "https://fuelcellsworks.com/2026/11/29/h2/emmerich-companies-sign-agreements-for-hydrogen-core-network-connections",
+      "id": "696168b744",
+      "title": "Latvian-Built Kit to Convert Vietnam Railways Freight Locomotive to 100% Hydrogen",
+      "url": "https://fuelcellsworks.com/2026/12/07/h2/latvian-built-kit-to-convert-vietnam-railways-freight-locomotive-to-100-percent-hydrogen",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-04T16:42:24+00:00",
-      "pub_ts": 1796402544
+      "pub_date": "2026-12-07T16:56:10+00:00",
+      "pub_ts": 1796662570
     },
     {
-      "id": "c52529b180",
-      "title": "Italy Begins Construction of Hydrogen Refuelling Station for Mountain Bus Routes in Abruzzo",
-      "url": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-begins-construction-of-hydrogen-refuelling-station-for-mountain-bus-routes-in-abruzzo",
+      "id": "a28e64c5db",
+      "title": "Fuel Cell and Hydrogen News Highlights From China: Nov. 30-Dec.4, 2026",
+      "url": "https://fuelcellsworks.com/2026/12/06/electrolyzer/fuel-cell-and-hydrogen-news-highlights-from-china-nov-30-dec-4-2026",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-04T16:40:34+00:00",
-      "pub_ts": 1796402434
+      "pub_date": "2026-12-07T16:31:02+00:00",
+      "pub_ts": 1796661062
+    },
+    {
+      "id": "a136eb4bde",
+      "title": "PowerCell Secures SEK 15 Million Engineering Contract Within Hydrogen-Electric Aviation",
+      "url": "https://fuelcellsworks.com/2026/12/07/electrolyzer/powercell-sweden-secures-sek-15-million-engineering-contract-within-hydrogen-electric-aviation",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-07T16:21:24+00:00",
+      "pub_ts": 1796660484
+    },
+    {
+      "id": "b24e0d1a85",
+      "title": "Record-Setting Hydrogen Race Car Headlines UCLA Sustainable Energy Forum",
+      "url": "https://fuelcellsworks.com/2026/11/24/h2/record-setting-hydrogen-race-car-headlines-ucla-sustainable-energy-forum",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-07T16:11:25+00:00",
+      "pub_ts": 1796659885
     },
     {
       "id": "1d439d7804",
@@ -85,26 +105,6 @@
       "lang": "en",
       "pub_date": "2026-12-04T06:15:58+00:00",
       "pub_ts": 1796364958
-    },
-    {
-      "id": "776c2666fd",
-      "title": "Electrolysers after the hype: Key market trends and the changing economics of green hydrogen",
-      "url": "https://hydrogen-central.com/electrolysers-after-the-hype-key-market-trends-and-the-changing-economics-of-green-hydrogen/",
-      "summary": "Electrolysers after the hype: Key market trends and the changing economics of green hydrogen A new OIES presentation, ‘Electrolysers after the hype: Key market trends and the changing economics of green hydrogen’, examines how the global electrolyser industry is evolving as the hydrogen market moves…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-12-04T06:14:26+00:00",
-      "pub_ts": 1796364866
-    },
-    {
-      "id": "7cda254ced",
-      "title": "BMW – Hydrogen iX5 60H xDrive Allegedly Gets A Production Date: August 2028",
-      "url": "https://hydrogen-central.com/bmw-hydrogen-ix5-60h-xdrive-allegedly-gets-a-production-date-august-2028/",
-      "summary": "BMW &#8211; Hydrogen iX5 60H xDrive Allegedly Gets A Production Date: August 2028 The G65 X5 fuel cell model pairs a Toyota-developed Gen3 stack with 7 kg of hydrogen and a 466-mile WLTP range target. Allegedly, BMW’s first series-production hydrogen car now has a start date. Insider ynguldyn report…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-12-04T06:12:00+00:00",
-      "pub_ts": 1796364720
     }
   ],
   "source_success_count": 2,
