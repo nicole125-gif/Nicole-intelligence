@@ -3,9 +3,59 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-08T10:35:50.711937+00:00",
+  "updated_at": "2026-12-09T10:47:18.899653+00:00",
   "item_count": 10,
   "items": [
+    {
+      "id": "514b288526",
+      "title": "Strasbourg Hydrogen Station Clears Metering Approval and Opens Bank-Card Payments",
+      "url": "https://fuelcellsworks.com/2026/12/07/h2/strasbourg-hydrogen-station-clears-metering-approval-and-opens-bank-card-payments",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-08T17:09:59+00:00",
+      "pub_ts": 1796749799
+    },
+    {
+      "id": "6f4aa3fd08",
+      "title": "Vivakor Advances Its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport",
+      "url": "https://fuelcellsworks.com/2026/12/08/h2/vivakor-advances-its-plans-for-renewable-natural-gas-and-clean-hydrogen-project-at-major-texas-airport",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-08T17:04:29+00:00",
+      "pub_ts": 1796749469
+    },
+    {
+      "id": "44ad6aa31e",
+      "title": "German Engineers Retrofit 75kW Motor Glider With Hydrogen Fuel Cell as First Flight Awaits Approval",
+      "url": "https://fuelcellsworks.com/2026/12/07/fuel-cells/german-engineers-retrofit-75kw-motor-glider-with-hydrogen-fuel-cell-as-first-flight-awaits-approval",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-08T16:47:53+00:00",
+      "pub_ts": 1796748473
+    },
+    {
+      "id": "47e3fd2313",
+      "title": "H-Power Awarded £2M in Government Funding to Lead MARS Project",
+      "url": "https://fuelcellsworks.com/2026/12/08/h2/h-power-awarded-2m-in-government-funding-to-lead-mars-project",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-08T16:37:29+00:00",
+      "pub_ts": 1796747849
+    },
+    {
+      "id": "90c314f7f1",
+      "title": "Greece Demolishes Amyntaio Coal Plant Cooling Towers to Make Way for Green Hydrogen Project",
+      "url": "https://fuelcellsworks.com/2026/12/07/h2/greece-demolishes-amyntaio-coal-plant-cooling-towers-to-make-way-for-green-hydrogen-project",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-08T16:29:01+00:00",
+      "pub_ts": 1796747341
+    },
     {
       "id": "120af98acb",
       "title": "HydroXpand opens orders for its 46-cell, 30 kW-class AEM water electrolysis stack HXS-30",
@@ -25,56 +75,6 @@
       "lang": "en",
       "pub_date": "2026-12-07T20:27:10+00:00",
       "pub_ts": 1796675230
-    },
-    {
-      "id": "cb18d3795c",
-      "title": "Port Tarragona Warns Hydrogen Market Will Stall Without Clear Rules, Infrastructure and Firm Demand",
-      "url": "https://fuelcellsworks.com/2026/12/02/h2/port-tarragona-warns-hydrogen-market-will-stall-without-clear-rules-infrastructure-and-firm-demand",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-07T17:10:57+00:00",
-      "pub_ts": 1796663457
-    },
-    {
-      "id": "696168b744",
-      "title": "Latvian-Built Kit to Convert Vietnam Railways Freight Locomotive to 100% Hydrogen",
-      "url": "https://fuelcellsworks.com/2026/12/07/h2/latvian-built-kit-to-convert-vietnam-railways-freight-locomotive-to-100-percent-hydrogen",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-07T16:56:10+00:00",
-      "pub_ts": 1796662570
-    },
-    {
-      "id": "a28e64c5db",
-      "title": "Fuel Cell and Hydrogen News Highlights From China: Nov. 30-Dec.4, 2026",
-      "url": "https://fuelcellsworks.com/2026/12/06/electrolyzer/fuel-cell-and-hydrogen-news-highlights-from-china-nov-30-dec-4-2026",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-07T16:31:02+00:00",
-      "pub_ts": 1796661062
-    },
-    {
-      "id": "a136eb4bde",
-      "title": "PowerCell Secures SEK 15 Million Engineering Contract Within Hydrogen-Electric Aviation",
-      "url": "https://fuelcellsworks.com/2026/12/07/electrolyzer/powercell-sweden-secures-sek-15-million-engineering-contract-within-hydrogen-electric-aviation",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-07T16:21:24+00:00",
-      "pub_ts": 1796660484
-    },
-    {
-      "id": "b24e0d1a85",
-      "title": "Record-Setting Hydrogen Race Car Headlines UCLA Sustainable Energy Forum",
-      "url": "https://fuelcellsworks.com/2026/11/24/h2/record-setting-hydrogen-race-car-headlines-ucla-sustainable-energy-forum",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-07T16:11:25+00:00",
-      "pub_ts": 1796659885
     },
     {
       "id": "1d439d7804",
