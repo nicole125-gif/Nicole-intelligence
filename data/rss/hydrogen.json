@@ -3,59 +3,9 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-09T10:47:18.899653+00:00",
-  "item_count": 10,
+  "updated_at": "2026-12-10T14:00:04.612429+00:00",
+  "item_count": 5,
   "items": [
-    {
-      "id": "514b288526",
-      "title": "Strasbourg Hydrogen Station Clears Metering Approval and Opens Bank-Card Payments",
-      "url": "https://fuelcellsworks.com/2026/12/07/h2/strasbourg-hydrogen-station-clears-metering-approval-and-opens-bank-card-payments",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-08T17:09:59+00:00",
-      "pub_ts": 1796749799
-    },
-    {
-      "id": "6f4aa3fd08",
-      "title": "Vivakor Advances Its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport",
-      "url": "https://fuelcellsworks.com/2026/12/08/h2/vivakor-advances-its-plans-for-renewable-natural-gas-and-clean-hydrogen-project-at-major-texas-airport",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-08T17:04:29+00:00",
-      "pub_ts": 1796749469
-    },
-    {
-      "id": "44ad6aa31e",
-      "title": "German Engineers Retrofit 75kW Motor Glider With Hydrogen Fuel Cell as First Flight Awaits Approval",
-      "url": "https://fuelcellsworks.com/2026/12/07/fuel-cells/german-engineers-retrofit-75kw-motor-glider-with-hydrogen-fuel-cell-as-first-flight-awaits-approval",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-08T16:47:53+00:00",
-      "pub_ts": 1796748473
-    },
-    {
-      "id": "47e3fd2313",
-      "title": "H-Power Awarded £2M in Government Funding to Lead MARS Project",
-      "url": "https://fuelcellsworks.com/2026/12/08/h2/h-power-awarded-2m-in-government-funding-to-lead-mars-project",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-08T16:37:29+00:00",
-      "pub_ts": 1796747849
-    },
-    {
-      "id": "90c314f7f1",
-      "title": "Greece Demolishes Amyntaio Coal Plant Cooling Towers to Make Way for Green Hydrogen Project",
-      "url": "https://fuelcellsworks.com/2026/12/07/h2/greece-demolishes-amyntaio-coal-plant-cooling-towers-to-make-way-for-green-hydrogen-project",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "lang": "en",
-      "pub_date": "2026-12-08T16:29:01+00:00",
-      "pub_ts": 1796747341
-    },
     {
       "id": "120af98acb",
       "title": "HydroXpand opens orders for its 46-cell, 30 kW-class AEM water electrolysis stack HXS-30",
@@ -107,7 +57,7 @@
       "pub_ts": 1796364958
     }
   ],
-  "source_success_count": 2,
+  "source_success_count": 1,
   "source_total_count": 5,
   "fetch_status": "fresh"
 }

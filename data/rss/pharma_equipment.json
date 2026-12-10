@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-09T10:47:31.350650+00:00",
+  "updated_at": "2026-12-10T14:00:17.166085+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "10861d3255",
-      "title": "When the Modality Changes the Trial: Operational Implications of ADCs, Multispecifics, and Cell & Gene Therapies",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/when-the-modality-changes-the-trial-operational-implications-of-adcs-multispecifics-and-cell-gene-therapies/",
-      "summary": "With oncology innovation increasingly driven by advanced modalities like cell and gene therapies and ADCs, how are operational and safety monitoring requirements changing?",
+      "id": "851164db07",
+      "title": "FDA cracks down on telehealth companies selling compounded weight loss drugs",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-warns-telehealth-companies-selling-compounded-weight-loss-drugs/",
+      "summary": "These warning letters are the FDA’s latest efforts to curb the trade of compounded weight loss drugs by telehealth sellers.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-09T10:20:28+00:00",
-      "pub_ts": 1796811628
+      "pub_date": "2026-12-10T11:28:41+00:00",
+      "pub_ts": 1796902121
     },
     {
-      "id": "f3df093c7a",
-      "title": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
-      "url": "https://www.pharmaceutical-technology.com/news/epana-118m-develop-autoimmune-disease/",
-      "summary": "Epana has emerged from stealth after securing $118m in an oversubscribed financing round to advance precision medicines for autoimmune and chronic inflammatory conditions.",
+      "id": "29cce24952",
+      "title": "Valkai secures over $250m to expedite research and product development",
+      "url": "https://www.pharmaceutical-technology.com/news/valkai-250m-research-product-development/",
+      "summary": "Valkai has secured over $250m in financing to expedite research and product development, with the investment rounds led by Andreessen Horowitz, Index Ventures, and Sequoia Capital.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-09T09:52:34+00:00",
-      "pub_ts": 1796809954
+      "pub_date": "2026-12-10T10:34:13+00:00",
+      "pub_ts": 1796898853
     },
     {
-      "id": "88d1fc4d96",
-      "title": "J&J seeks mega-blockbuster-heavy future for pharma business’s north star",
-      "url": "https://www.pharmaceutical-technology.com/news/jj-seeks-mega-blockbuster-heavy-future-for-pharma-businesss-north-star/",
-      "summary": "J&amp;J expects four assets to sail past $15bn in peak year sales by 2032 as it vies for future growth in pharma and medtech.",
+      "id": "2f59596580",
+      "title": "Rare Disease Has Become Global. Has Your Trial Strategy?",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/rare-disease-has-become-global-has-your-trial-strategy/",
+      "summary": "With orphan drug development now recognised as a global matter of urgency, international collaborations and cross-border research incorporating China are key to accelerating trials.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-08T15:16:11+00:00",
-      "pub_ts": 1796742971
+      "pub_date": "2026-12-10T10:29:54+00:00",
+      "pub_ts": 1796898594
     },
     {
-      "id": "8f828d8ecf",
-      "title": "Podcast: Benchmark with confidence for real-world data",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/podcast-benchmark-with-confidence-for-real-world-data/",
-      "summary": "",
+      "id": "8cc2f92194",
+      "title": "Sobi signs $4.4bn siRNA licensing pact with Suzhou Ribo",
+      "url": "https://www.pharmaceutical-technology.com/news/sobi-4bn-licensing-pact-suzhou-ribo/",
+      "summary": "Sobi has entered into an exclusive option and licence agreement with Ribo to develop and commercialise siRNA therapies, in a deal valued at up to around $4.4bn.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-08T14:43:52+00:00",
-      "pub_ts": 1796741032
+      "pub_date": "2026-12-10T09:51:16+00:00",
+      "pub_ts": 1796896276
     },
     {
-      "id": "34069d95a5",
-      "title": "UK regulators issue warning on brain tumour link to synthetic hormone therapies",
-      "url": "https://www.pharmaceutical-technology.com/news/mhra-guidance-hormone-therapy-brain-cancer-link/",
-      "summary": "Though studies have outlined an increased risk of meningiomas with certain hormone therapies, the MHRA notes this risk remains low.",
+      "id": "c82f842e3e",
+      "title": "Roche looks to broaden MS legacy on $1.45bn Progentos takeover",
+      "url": "https://www.pharmaceutical-technology.com/news/roche-1-45bn-progentos-takeover-ms-pro-1562/",
+      "summary": "Progentos is developing a drug, currently in Phase I trials, that it says could rebuild myelin – something no MS therapy has achieved before.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-08T12:03:24+00:00",
-      "pub_ts": 1796731404
+      "pub_date": "2026-12-09T16:32:09+00:00",
+      "pub_ts": 1796833929
     }
   ],
   "source_success_count": 1,
