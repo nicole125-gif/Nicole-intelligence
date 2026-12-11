@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-10T14:00:17.166085+00:00",
+  "updated_at": "2026-12-11T14:35:35.570386+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "851164db07",
-      "title": "FDA cracks down on telehealth companies selling compounded weight loss drugs",
-      "url": "https://www.pharmaceutical-technology.com/news/fda-warns-telehealth-companies-selling-compounded-weight-loss-drugs/",
-      "summary": "These warning letters are the FDA’s latest efforts to curb the trade of compounded weight loss drugs by telehealth sellers.",
+      "id": "3b9873d3ab",
+      "title": "Enara Bio snags $117m to take its novel BiTE to the clinic",
+      "url": "https://www.pharmaceutical-technology.com/news/enara-bio-117m-series-c-take-novel-bite-ena101-to-clinic/",
+      "summary": "Enara’s lead drug ENA101 targets a polypeptide associated with the dark genome, which has traditionally been overlooked in drug development.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-10T11:28:41+00:00",
-      "pub_ts": 1796902121
+      "pub_date": "2026-12-11T11:36:47+00:00",
+      "pub_ts": 1796989007
     },
     {
-      "id": "29cce24952",
-      "title": "Valkai secures over $250m to expedite research and product development",
-      "url": "https://www.pharmaceutical-technology.com/news/valkai-250m-research-product-development/",
-      "summary": "Valkai has secured over $250m in financing to expedite research and product development, with the investment rounds led by Andreessen Horowitz, Index Ventures, and Sequoia Capital.",
+      "id": "d8cc9e7af3",
+      "title": "AliveGen gains EC’s orphan drug status for PAH therapy",
+      "url": "https://www.pharmaceutical-technology.com/news/alivegen-ec-orphan-drug-pah-therapy/",
+      "summary": "The EC has granted ODD to AliveGen’s ALG-801, an activin and myostatin-signalling inhibitor, to treat pulmonary arterial hypertension (PAH).",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-10T10:34:13+00:00",
-      "pub_ts": 1796898853
+      "pub_date": "2026-12-11T10:18:43+00:00",
+      "pub_ts": 1796984323
     },
     {
-      "id": "2f59596580",
-      "title": "Rare Disease Has Become Global. Has Your Trial Strategy?",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/rare-disease-has-become-global-has-your-trial-strategy/",
-      "summary": "With orphan drug development now recognised as a global matter of urgency, international collaborations and cross-border research incorporating China are key to accelerating trials.",
+      "id": "b7b6e5dfe7",
+      "title": "Novo and NIH band together to test semaglutide in long Covid",
+      "url": "https://www.pharmaceutical-technology.com/news/novo-nih-semaglutide-long-covid-phase-iib-trial-2/",
+      "summary": "Weight loss drugmakers and researchers are exploring the potential of GLP-1RAs in everything from asthma to sleep apnoea and breast cancer.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-10T10:29:54+00:00",
-      "pub_ts": 1796898594
+      "pub_date": "2026-12-11T09:50:08+00:00",
+      "pub_ts": 1796982608
     },
     {
-      "id": "8cc2f92194",
-      "title": "Sobi signs $4.4bn siRNA licensing pact with Suzhou Ribo",
-      "url": "https://www.pharmaceutical-technology.com/news/sobi-4bn-licensing-pact-suzhou-ribo/",
-      "summary": "Sobi has entered into an exclusive option and licence agreement with Ribo to develop and commercialise siRNA therapies, in a deal valued at up to around $4.4bn.",
+      "id": "8b1a23ce07",
+      "title": "Latent Labs introduces Latent-X3 to solve drug design hurdles",
+      "url": "https://www.pharmaceutical-technology.com/news/latent-labs-latent-x3-drug/",
+      "summary": "Latent Labs has launched Latent-X3, a zero-shot AI model developed to address molecular design challenges that frequently impede drug development programmes.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-10T09:51:16+00:00",
-      "pub_ts": 1796896276
+      "pub_date": "2026-12-11T09:42:00+00:00",
+      "pub_ts": 1796982120
     },
     {
-      "id": "c82f842e3e",
-      "title": "Roche looks to broaden MS legacy on $1.45bn Progentos takeover",
-      "url": "https://www.pharmaceutical-technology.com/news/roche-1-45bn-progentos-takeover-ms-pro-1562/",
-      "summary": "Progentos is developing a drug, currently in Phase I trials, that it says could rebuild myelin – something no MS therapy has achieved before.",
+      "id": "d8a1e4a424",
+      "title": "The revival of cardiovascular disease treatments is here",
+      "url": "https://www.pharmaceutical-technology.com/features/the-revival-of-cardiovascular-disease-treatments-is-here/",
+      "summary": "A resurgence in innovation and deals for cardiovascular disease therapies emerges after years of slow progress.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-09T16:32:09+00:00",
-      "pub_ts": 1796833929
+      "pub_date": "2026-12-10T18:58:07+00:00",
+      "pub_ts": 1796929087
     }
   ],
   "source_success_count": 1,

@@ -3,9 +3,59 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-10T14:00:04.612429+00:00",
-  "item_count": 5,
+  "updated_at": "2026-12-11T14:35:22.431941+00:00",
+  "item_count": 7,
   "items": [
+    {
+      "id": "79cc6706d1",
+      "title": "More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Bloom Energy Survey Finds",
+      "url": "https://fuelcellsworks.com/2026/12/10/energy-innovation/more-than-half-of-u-s-commercial-and-industrial-businesses-are-pursuing-onsite-power-as-grid-constraints-intensify-bloom-energy-survey-finds",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-10T18:02:36+00:00",
+      "pub_ts": 1796925756
+    },
+    {
+      "id": "f0cbd8c988",
+      "title": "Germany Completes Hydrogen Refuelling Stations for 35 Fuel Cell Buses",
+      "url": "https://fuelcellsworks.com/2026/12/09/electrolyzer/germany-completes-hydrogen-refuelling-stations-for-35-fuel-cell-buses-but-final-approvals-still-pending",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-10T17:43:04+00:00",
+      "pub_ts": 1796924584
+    },
+    {
+      "id": "03f2272b9e",
+      "title": "CPKC to Add Five Hydrogen Locomotives in 2027 as Alberta Manufacturing Expands and C$16.3 Million Refuelling Hub Advances",
+      "url": "https://fuelcellsworks.com/2026/12/07/fuel-cells/canadian-pacific-kansas-city-cpkc",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-10T17:25:09+00:00",
+      "pub_ts": 1796923509
+    },
+    {
+      "id": "e98aba9715",
+      "title": "Quebec Extends TESMauricie Green Hydrogen Project Review by Two Months",
+      "url": "https://fuelcellsworks.com/2026/12/07/h2/quebec-extends-tesmauricie-green-hydrogen-project-review-by-two-months",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-10T17:11:39+00:00",
+      "pub_ts": 1796922699
+    },
+    {
+      "id": "c9ba322e90",
+      "title": "€25 Million Project: Construction Begins on Styria's Largest Industrial Hydrogen Plant",
+      "url": "https://fuelcellsworks.com/2026/12/09/h2/25-million-project-construction-begins-on-styria-s-largest-industrial-hydrogen-plant",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "lang": "en",
+      "pub_date": "2026-12-10T17:04:34+00:00",
+      "pub_ts": 1796922274
+    },
     {
       "id": "120af98acb",
       "title": "HydroXpand opens orders for its 46-cell, 30 kW-class AEM water electrolysis stack HXS-30",
@@ -25,39 +75,9 @@
       "lang": "en",
       "pub_date": "2026-12-07T20:27:10+00:00",
       "pub_ts": 1796675230
-    },
-    {
-      "id": "1d439d7804",
-      "title": "Assignee/Trustee Sale of Intellectual Property, Hydrogen Technology Platform and Related Assets of Advanced Ionics, Inc.",
-      "url": "https://hydrogen-central.com/assignee-trustee-sale-of-intellectual-property-hydrogen-technology-platform-and-related-assets-of-advanced-ionics-inc/",
-      "summary": "Assignee/Trustee Sale of Intellectual Property, Hydrogen Technology Platform and Related Assets of Advanced Ionics, Inc. CHICAGO&#8211;(BUSINESS WIRE)&#8211;Advanced Ionics ABC, the assignee for the benefit of creditors (the &#8220;Assignee&#8221;) of Advanced Ionics, Inc. (&#8220;Advanced Ionics&#8…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-12-04T06:17:48+00:00",
-      "pub_ts": 1796365068
-    },
-    {
-      "id": "80154b34e0",
-      "title": "HydrogenPro ASA: Board resolves to file for bankruptcy",
-      "url": "https://hydrogen-central.com/hydrogenpro-asa-board-resolves-to-file-for-bankruptcy/",
-      "summary": "HydrogenPro ASA: Board resolves to file for bankruptcy Porsgrunn, 30 November 2026 – HydrogenPro ASA (OSE: HYPRO) The board of directors of HydrogenPro ASA (the “Company”) has today resolved to file a bankruptcy petition on behalf of the Company with Nedre Telemark District Court. Strategic review a…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-12-04T06:16:10+00:00",
-      "pub_ts": 1796364970
-    },
-    {
-      "id": "4e8707c8b4",
-      "title": "Korea – Hydrogen vehicles surpass 50,000 – ecosystem on the brink of collapse",
-      "url": "https://hydrogen-central.com/korea-hydrogen-vehicles-surpass-50000-ecosystem-on-the-brink-of-collapse/",
-      "summary": "Korea &#8211; Hydrogen vehicles surpass 50,000 &#8211; ecosystem on the brink of collapse Hyundai Motor Company’s hydrogen fuel-cell electric vehicle (FCEV), the Hyundai Nexo, has reached cumulative domestic sales of 50,000 units. It is the first time hydrogen electric vehicle sales have reached 50,…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-12-04T06:15:58+00:00",
-      "pub_ts": 1796364958
     }
   ],
-  "source_success_count": 1,
+  "source_success_count": 2,
   "source_total_count": 5,
   "fetch_status": "fresh"
 }

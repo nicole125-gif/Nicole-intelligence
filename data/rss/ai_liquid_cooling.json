@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-10T13:59:50.518945+00:00",
+  "updated_at": "2026-12-11T14:35:10.925240+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "30c6e68fb9",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://mp.weixin.qq.com/s/7mk5MqVY8pjl4sZD6zqhQg",
-      "summary": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "id": "d844f70522",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "url": "https://mp.weixin.qq.com/s/KHzbmDisfQ_6tuToypQdrQ",
+      "summary": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-10T13:59:46.263814+00:00",
-      "pub_ts": 1796911186
+      "pub_date": "2026-12-11T14:35:06.390886+00:00",
+      "pub_ts": 1796999706
     },
     {
-      "id": "3820c519c2",
-      "title": "薅导师400刀买AI会员，博士生3周完成4年科研任务",
-      "url": "https://mp.weixin.qq.com/s/WIeBFOhM3Uvm7S3ViBu1Bw",
-      "summary": "薅导师400刀买AI会员，博士生3周完成4年科研任务",
+      "id": "2e391578e7",
+      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重...",
+      "url": "https://mp.weixin.qq.com/s/RgX-3cFrDg-0CVn_aaiLxQ",
+      "summary": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-10T13:59:46.263851+00:00",
-      "pub_ts": 1796911186
+      "pub_date": "2026-12-11T14:35:06.390925+00:00",
+      "pub_ts": 1796999706
     },
     {
-      "id": "959ca211f1",
-      "title": "刚开源的世界动作模型：一套权重登顶五榜，机器人看一遍就会干活了",
-      "url": "https://mp.weixin.qq.com/s/BYDRSlMgwCR8fnObfJmnEQ",
-      "summary": "刚开源的世界动作模型：一套权重登顶五榜，机器人看一遍就会干活了",
+      "id": "c0601780d1",
+      "title": "南开博导提出的数学猜想，被谷歌用Gemini4证出来了！",
+      "url": "https://mp.weixin.qq.com/s/y2h1_dhpBV_w6jFpfXpivw",
+      "summary": "南开博导提出的数学猜想，被谷歌用Gemini4证出来了！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-10T13:59:46.263875+00:00",
-      "pub_ts": 1796911186
+      "pub_date": "2026-12-11T14:35:06.390939+00:00",
+      "pub_ts": 1796999706
     },
     {
-      "id": "5972ef10cb",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "url": "https://mp.weixin.qq.com/s/ZBqDVXjbYFgRLbGZicJjtA",
-      "summary": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "id": "70ff561c42",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6Astra...",
+      "url": "https://mp.weixin.qq.com/s/s2PwCbUg5Smy5hqxtxDizg",
+      "summary": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6Astra...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-10T13:59:46.263897+00:00",
-      "pub_ts": 1796911186
+      "pub_date": "2026-12-11T14:35:06.390951+00:00",
+      "pub_ts": 1796999706
     },
     {
-      "id": "5c4ef24e7a",
-      "title": "AI4S升温，传统超算与智算需要深度融合|太初元碁@MEET2027",
-      "url": "https://mp.weixin.qq.com/s/fnhoyJt-rGkLw1rffL0_kg",
-      "summary": "AI4S升温，传统超算与智算需要深度融合|太初元碁@MEET2027",
+      "id": "3467342799",
+      "title": "刚刚，OpenAl被曝解散了数学团队",
+      "url": "https://mp.weixin.qq.com/s/Bs1AUsbbFIeFu0WfT9gKKw",
+      "summary": "刚刚，OpenAl被曝解散了数学团队",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-10T13:59:46.263918+00:00",
-      "pub_ts": 1796911186
+      "pub_date": "2026-12-11T14:35:06.390963+00:00",
+      "pub_ts": 1796999706
     }
   ],
   "source_success_count": 1,
