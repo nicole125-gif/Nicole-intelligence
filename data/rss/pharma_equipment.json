@@ -3,9 +3,39 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-11T14:35:35.570386+00:00",
+  "updated_at": "2026-12-12T14:25:06.494698+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "9f8b6497a5",
+      "title": "Kiniksa licenses AC Immune’s NLRP3 inflammasome portfolio in $818m deal",
+      "url": "https://www.pharmaceutical-technology.com/news/kiniksa-licenses-ac-immunes-nlrp3-inflammasome-portfolio-in-818m-deal/",
+      "summary": "Kiniksa already has Phase II plans for the lead asset in the deal, targeting an undisclosed cardiovascular indication.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-11T17:04:17+00:00",
+      "pub_ts": 1797008657
+    },
+    {
+      "id": "63fca12f8c",
+      "title": "Magazine: Pharma’s AI moment",
+      "url": "https://www.pharmaceutical-technology.com/features/magazine-pharmas-ai-moment/",
+      "summary": "In this issue: AI's advancing role in the pharma industry, advanced therapies key to pharma's 2027 strategy, and more.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-11T12:21:21+00:00",
+      "pub_ts": 1796991681
+    },
+    {
+      "id": "a1ae064f0e",
+      "title": "Vanda rejects Bausch Health’s takeover ultimatum, deploys ‘poison pill’ defence",
+      "url": "https://www.pharmaceutical-technology.com/news/vanda-rejects-bausch-healths-takeover-ultimatum-deploys-poison-pill-defence/",
+      "summary": "Vanda pushed back against a Bausch Health takeover proposal that has “substantial undervaluation”.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-11T11:39:29+00:00",
+      "pub_ts": 1796989169
+    },
     {
       "id": "3b9873d3ab",
       "title": "Enara Bio snags $117m to take its novel BiTE to the clinic",
@@ -25,36 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-11T10:18:43+00:00",
       "pub_ts": 1796984323
-    },
-    {
-      "id": "b7b6e5dfe7",
-      "title": "Novo and NIH band together to test semaglutide in long Covid",
-      "url": "https://www.pharmaceutical-technology.com/news/novo-nih-semaglutide-long-covid-phase-iib-trial-2/",
-      "summary": "Weight loss drugmakers and researchers are exploring the potential of GLP-1RAs in everything from asthma to sleep apnoea and breast cancer.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-11T09:50:08+00:00",
-      "pub_ts": 1796982608
-    },
-    {
-      "id": "8b1a23ce07",
-      "title": "Latent Labs introduces Latent-X3 to solve drug design hurdles",
-      "url": "https://www.pharmaceutical-technology.com/news/latent-labs-latent-x3-drug/",
-      "summary": "Latent Labs has launched Latent-X3, a zero-shot AI model developed to address molecular design challenges that frequently impede drug development programmes.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-11T09:42:00+00:00",
-      "pub_ts": 1796982120
-    },
-    {
-      "id": "d8a1e4a424",
-      "title": "The revival of cardiovascular disease treatments is here",
-      "url": "https://www.pharmaceutical-technology.com/features/the-revival-of-cardiovascular-disease-treatments-is-here/",
-      "summary": "A resurgence in innovation and deals for cardiovascular disease therapies emerges after years of slow progress.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-10T18:58:07+00:00",
-      "pub_ts": 1796929087
     }
   ],
   "source_success_count": 1,

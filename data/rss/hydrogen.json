@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-11T14:35:22.431941+00:00",
+  "updated_at": "2026-12-12T14:24:54.177278+00:00",
   "item_count": 7,
   "items": [
     {
-      "id": "79cc6706d1",
-      "title": "More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Bloom Energy Survey Finds",
-      "url": "https://fuelcellsworks.com/2026/12/10/energy-innovation/more-than-half-of-u-s-commercial-and-industrial-businesses-are-pursuing-onsite-power-as-grid-constraints-intensify-bloom-energy-survey-finds",
+      "id": "c42ba20207",
+      "title": "Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module",
+      "url": "https://fuelcellsworks.com/2026/12/11/clean-energy/amogy-earns-korea-gas-safety-corporation-certification-for-ammonia-cracking-module",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-10T18:02:36+00:00",
-      "pub_ts": 1796925756
+      "pub_date": "2026-12-11T17:46:27+00:00",
+      "pub_ts": 1797011187
     },
     {
-      "id": "f0cbd8c988",
-      "title": "Germany Completes Hydrogen Refuelling Stations for 35 Fuel Cell Buses",
-      "url": "https://fuelcellsworks.com/2026/12/09/electrolyzer/germany-completes-hydrogen-refuelling-stations-for-35-fuel-cell-buses-but-final-approvals-still-pending",
+      "id": "dd1d74edb0",
+      "title": "Abu Dhabi Partners with Singapore’s ST Engineering to Explore Green Hydrogen for Buses and Taxis",
+      "url": "https://fuelcellsworks.com/2026/12/11/fuel-cells/abu-dhabi-partners-with-singapore-s-st-engineering-to-explore-green-hydrogen-for-buses-and-taxis",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-10T17:43:04+00:00",
-      "pub_ts": 1796924584
+      "pub_date": "2026-12-11T17:36:54+00:00",
+      "pub_ts": 1797010614
     },
     {
-      "id": "03f2272b9e",
-      "title": "CPKC to Add Five Hydrogen Locomotives in 2027 as Alberta Manufacturing Expands and C$16.3 Million Refuelling Hub Advances",
-      "url": "https://fuelcellsworks.com/2026/12/07/fuel-cells/canadian-pacific-kansas-city-cpkc",
+      "id": "ea2f904930",
+      "title": "Hazer Eyes 2028 Investment Decision for Commercial-Scale Turquoise Hydrogen Plant in Australia",
+      "url": "https://fuelcellsworks.com/2026/12/11/h2/hazer-eyes-2028-investment-decision-for-commercial-scale-turquoise-hydrogen-plant-in-australia",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-10T17:25:09+00:00",
-      "pub_ts": 1796923509
+      "pub_date": "2026-12-11T16:56:52+00:00",
+      "pub_ts": 1797008212
     },
     {
-      "id": "e98aba9715",
-      "title": "Quebec Extends TESMauricie Green Hydrogen Project Review by Two Months",
-      "url": "https://fuelcellsworks.com/2026/12/07/h2/quebec-extends-tesmauricie-green-hydrogen-project-review-by-two-months",
+      "id": "d8183225db",
+      "title": "Doosan Fuel Cell Plans New Hydrogen Power Plant in South Korea's Yangju Hydrogen City",
+      "url": "https://fuelcellsworks.com/2026/12/10/clean-energy/doosan-fuel-cell-plans-new-hydrogen-power-plant-in-south-korea-s-yangju-hydrogen-city",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-10T17:11:39+00:00",
-      "pub_ts": 1796922699
+      "pub_date": "2026-12-11T16:54:44+00:00",
+      "pub_ts": 1797008084
     },
     {
-      "id": "c9ba322e90",
-      "title": "€25 Million Project: Construction Begins on Styria's Largest Industrial Hydrogen Plant",
-      "url": "https://fuelcellsworks.com/2026/12/09/h2/25-million-project-construction-begins-on-styria-s-largest-industrial-hydrogen-plant",
+      "id": "6f0ce6b92d",
+      "title": "India's NTPC Seeks Suppliers of Hydrogen Fuel Cells and Ammonia-Fired Engines for Stationary Power",
+      "url": "https://fuelcellsworks.com/2026/12/10/fuel-cells/india-s-ntpc-seeks-suppliers-of-hydrogen-fuel-cells-and-ammonia-fired-engines-for-stationary-power",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-10T17:04:34+00:00",
-      "pub_ts": 1796922274
+      "pub_date": "2026-12-11T16:44:46+00:00",
+      "pub_ts": 1797007486
     },
     {
       "id": "120af98acb",

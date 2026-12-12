@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-11T14:35:10.925240+00:00",
+  "updated_at": "2026-12-12T14:24:44.143913+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "d844f70522",
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "url": "https://mp.weixin.qq.com/s/KHzbmDisfQ_6tuToypQdrQ",
-      "summary": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "id": "b472c3ac96",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA",
+      "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-11T14:35:06.390886+00:00",
-      "pub_ts": 1796999706
+      "pub_date": "2026-12-12T14:24:39.921403+00:00",
+      "pub_ts": 1797085479
     },
     {
-      "id": "2e391578e7",
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重...",
-      "url": "https://mp.weixin.qq.com/s/RgX-3cFrDg-0CVn_aaiLxQ",
-      "summary": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重...",
+      "id": "957f450c7a",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://mp.weixin.qq.com/s/DCeq-plGHZus0mernuFUpA",
+      "summary": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-11T14:35:06.390925+00:00",
-      "pub_ts": 1796999706
+      "pub_date": "2026-12-12T14:24:39.921446+00:00",
+      "pub_ts": 1797085479
     },
     {
-      "id": "c0601780d1",
-      "title": "南开博导提出的数学猜想，被谷歌用Gemini4证出来了！",
-      "url": "https://mp.weixin.qq.com/s/y2h1_dhpBV_w6jFpfXpivw",
-      "summary": "南开博导提出的数学猜想，被谷歌用Gemini4证出来了！",
+      "id": "8324550d0a",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://mp.weixin.qq.com/s/iW4UfvCR0f7E7jGXWxKeGw",
+      "summary": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-11T14:35:06.390939+00:00",
-      "pub_ts": 1796999706
+      "pub_date": "2026-12-12T14:24:39.921468+00:00",
+      "pub_ts": 1797085479
     },
     {
-      "id": "70ff561c42",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6Astra...",
-      "url": "https://mp.weixin.qq.com/s/s2PwCbUg5Smy5hqxtxDizg",
-      "summary": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6Astra...",
+      "id": "3bcfdd8cd2",
+      "title": "Anthropic 又来了：训练中的Mythos5.2把人类当阻碍，还自创了加密语言",
+      "url": "https://mp.weixin.qq.com/s/CqwPNl7XBEriF8rBgOwd7w",
+      "summary": "Anthropic 又来了：训练中的Mythos5.2把人类当阻碍，还自创了加密语言",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-11T14:35:06.390951+00:00",
-      "pub_ts": 1796999706
+      "pub_date": "2026-12-12T14:24:39.921489+00:00",
+      "pub_ts": 1797085479
     },
     {
-      "id": "3467342799",
-      "title": "刚刚，OpenAl被曝解散了数学团队",
-      "url": "https://mp.weixin.qq.com/s/Bs1AUsbbFIeFu0WfT9gKKw",
-      "summary": "刚刚，OpenAl被曝解散了数学团队",
+      "id": "d23906c9a4",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://mp.weixin.qq.com/s/i_Aay28_WOHp0T0UdXr-xA",
+      "summary": "Qwen-SVG离大谱，连声音都能Coding了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-11T14:35:06.390963+00:00",
-      "pub_ts": 1796999706
+      "pub_date": "2026-12-12T14:24:39.921509+00:00",
+      "pub_ts": 1797085479
     }
   ],
   "source_success_count": 1,
