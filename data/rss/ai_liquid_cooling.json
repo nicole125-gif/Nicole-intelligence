@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-12T14:24:44.143913+00:00",
+  "updated_at": "2026-12-13T12:51:55.630406+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "b472c3ac96",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA",
-      "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "id": "28b71fb3ed",
+      "title": "2026年度A十大趋势发布|量子位智库",
+      "url": "https://mp.weixin.qq.com/s/JOAsksvwxw6FRyHsMGOTqw",
+      "summary": "2026年度A十大趋势发布|量子位智库",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:39.921403+00:00",
-      "pub_ts": 1797085479
+      "pub_date": "2026-12-13T12:51:50.206727+00:00",
+      "pub_ts": 1797166310
     },
     {
-      "id": "957f450c7a",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "url": "https://mp.weixin.qq.com/s/DCeq-plGHZus0mernuFUpA",
-      "summary": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "id": "98cb5a908d",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层|相干...",
+      "url": "https://mp.weixin.qq.com/s/BfffFuVpsW6I0eDm-K6ehg",
+      "summary": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层|相干...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:39.921446+00:00",
-      "pub_ts": 1797085479
+      "pub_date": "2026-12-13T12:51:50.206773+00:00",
+      "pub_ts": 1797166310
     },
     {
-      "id": "8324550d0a",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "url": "https://mp.weixin.qq.com/s/iW4UfvCR0f7E7jGXWxKeGw",
-      "summary": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "id": "5f0102840f",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉|酷哇科技MEET2027",
+      "url": "https://mp.weixin.qq.com/s/OYWU3L7ytqRtuUjdVrJC3w",
+      "summary": "通用大模型之外，机器人还需“养成”物理直觉|酷哇科技MEET2027",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:39.921468+00:00",
-      "pub_ts": 1797085479
+      "pub_date": "2026-12-13T12:51:50.206797+00:00",
+      "pub_ts": 1797166310
     },
     {
-      "id": "3bcfdd8cd2",
-      "title": "Anthropic 又来了：训练中的Mythos5.2把人类当阻碍，还自创了加密语言",
-      "url": "https://mp.weixin.qq.com/s/CqwPNl7XBEriF8rBgOwd7w",
-      "summary": "Anthropic 又来了：训练中的Mythos5.2把人类当阻碍，还自创了加密语言",
+      "id": "5b6bea7c11",
+      "title": "GPT-6.3Astra最新玩法刷屏！C++直出电影，鹈鹏骑车学会隐身",
+      "url": "https://mp.weixin.qq.com/s/iHlVyqVsRNjtOfJ3iPyTnA",
+      "summary": "GPT-6.3Astra最新玩法刷屏！C++直出电影，鹈鹏骑车学会隐身",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:39.921489+00:00",
-      "pub_ts": 1797085479
+      "pub_date": "2026-12-13T12:51:50.206820+00:00",
+      "pub_ts": 1797166310
     },
     {
-      "id": "d23906c9a4",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://mp.weixin.qq.com/s/i_Aay28_WOHp0T0UdXr-xA",
-      "summary": "Qwen-SVG离大谱，连声音都能Coding了",
+      "id": "e1d37baab4",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://mp.weixin.qq.com/s/U_TLhrufMwk9wqvdi7MydQ",
+      "summary": "京东这个Personal Agent，已经进化到替我尽孝了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:39.921509+00:00",
-      "pub_ts": 1797085479
+      "pub_date": "2026-12-13T12:51:50.206843+00:00",
+      "pub_ts": 1797166310
     }
   ],
   "source_success_count": 1,

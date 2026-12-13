@@ -3,108 +3,68 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2026-12-12T14:24:30.561602+00:00",
-  "item_count": 15,
+  "updated_at": "2026-12-13T12:51:40.930236+00:00",
+  "item_count": 11,
   "items": [
     {
-      "id": "ea50f03c1e",
-      "title": "万字长文！VLSI 2026，芯片巨头亮出2nm之后的路线图",
-      "url": "https://mp.weixin.qq.com/s/EgOtgO74ky_neer4_EDWlw",
-      "summary": "万字长文！VLSI 2026，芯片巨头亮出2nm之后的路线图",
+      "id": "bf022dba61",
+      "title": "存储市场高涨之下存隐忧",
+      "url": "https://mp.weixin.qq.com/s/1mUvdMVYed7vSXvunO9QhA",
+      "summary": "存储市场高涨之下存隐忧",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:26.470054+00:00",
-      "pub_ts": 1797085466
+      "pub_date": "2026-12-13T12:51:35.922619+00:00",
+      "pub_ts": 1797166295
     },
     {
-      "id": "5cc0716844",
-      "title": "人民日报：国产算力，撑起中国AI下一程",
-      "url": "https://mp.weixin.qq.com/s/zhp80ktBajE-LUd4d8iRjQ",
-      "summary": "人民日报：国产算力，撑起中国AI下一程",
+      "id": "412390be47",
+      "title": "事关AI算力，华为最新发声！",
+      "url": "https://mp.weixin.qq.com/s/_kzM2jhGfKRw6ZzcUVKFgg",
+      "summary": "事关AI算力，华为最新发声！",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:26.470098+00:00",
-      "pub_ts": 1797085466
+      "pub_date": "2026-12-13T12:51:35.922669+00:00",
+      "pub_ts": 1797166295
     },
     {
-      "id": "61ebecf473",
-      "title": "内存不够了，芯片该如何设计？",
-      "url": "https://mp.weixin.qq.com/s/RGWpHAeh0mh0dHocvVFK5A",
-      "summary": "内存不够了，芯片该如何设计？",
+      "id": "768880b0de",
+      "title": "大众官宣自研芯片：命名Lambda51°",
+      "url": "https://mp.weixin.qq.com/s/czwyto7ZCGdXE2zQ1tSzBA",
+      "summary": "大众官宣自研芯片：命名Lambda51°",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:26.470125+00:00",
-      "pub_ts": 1797085466
+      "pub_date": "2026-12-13T12:51:35.922694+00:00",
+      "pub_ts": 1797166295
     },
     {
-      "id": "f4950ce559",
-      "title": "Q3全球蜂窝物联网模组，营收增长25%",
-      "url": "https://mp.weixin.qq.com/s/h4daqVWQF0GEHNh2l15ASg",
-      "summary": "Q3全球蜂窝物联网模组，营收增长25%",
+      "id": "1d6041e31f",
+      "title": "是时候重估中芯国际了",
+      "url": "https://mp.weixin.qq.com/s/dQOAgTPbwXQ0KYCiVKVzjQ",
+      "summary": "是时候重估中芯国际了",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:26.470165+00:00",
-      "pub_ts": 1797085466
+      "pub_date": "2026-12-13T12:51:35.922718+00:00",
+      "pub_ts": 1797166295
     },
     {
-      "id": "88641ddd2e",
-      "title": "数据中心规模扩大暴露了互连差距",
-      "url": "https://mp.weixin.qq.com/s/rQA6wv_Q4mserSF8OI2Kpg",
-      "summary": "数据中心规模扩大暴露了互连差距",
+      "id": "59a0872207",
+      "title": "中国集成电路先进制程突围：穿越周期的三层递进逻辑",
+      "url": "https://mp.weixin.qq.com/s/j2AW0h7SuWyBfuLMQf1AsA",
+      "summary": "中国集成电路先进制程突围：穿越周期的三层递进逻辑",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:26.470187+00:00",
-      "pub_ts": 1797085466
+      "pub_date": "2026-12-13T12:51:35.922743+00:00",
+      "pub_ts": 1797166295
     },
     {
-      "id": "c608caa611",
-      "title": "芯片巨头，疯抢光互连资产",
-      "url": "https://mp.weixin.qq.com/s/-U2skabmwl0icrgjEfV0Tw",
-      "summary": "芯片巨头，疯抢光互连资产",
+      "id": "65ec004eaa",
+      "title": "华为徐直军，最新致辞，信息量巨大！",
+      "url": "https://mp.weixin.qq.com/s/zcUPHwrKgLyiBhsPNQXeFg",
+      "summary": "华为徐直军，最新致辞，信息量巨大！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-12T14:24:16.690932+00:00",
-      "pub_ts": 1797085456
-    },
-    {
-      "id": "37788d4172",
-      "title": "4万字深度长文！读透代工巨头先进制程最新进展",
-      "url": "https://mp.weixin.qq.com/s/E8syBSY4JAakPKtw8LbdwA",
-      "summary": "4万字深度长文！读透代工巨头先进制程最新进展",
-      "source": "半导体行业观察",
-      "lang": "zh",
-      "pub_date": "2026-12-12T14:24:16.690987+00:00",
-      "pub_ts": 1797085456
-    },
-    {
-      "id": "970ac2c58e",
-      "title": "半导体产业，迎来一场大考",
-      "url": "https://mp.weixin.qq.com/s/akkXHdkPH9aYbAca9AXNPw",
-      "summary": "半导体产业，迎来一场大考",
-      "source": "半导体行业观察",
-      "lang": "zh",
-      "pub_date": "2026-12-12T14:24:16.691012+00:00",
-      "pub_ts": 1797085456
-    },
-    {
-      "id": "509d6973f9",
-      "title": "数据中心互连挑战，加剧",
-      "url": "https://mp.weixin.qq.com/s/_-WEOJ2AfffkcsMvoFuczw",
-      "summary": "数据中心互连挑战，加剧",
-      "source": "半导体行业观察",
-      "lang": "zh",
-      "pub_date": "2026-12-12T14:24:16.691034+00:00",
-      "pub_ts": 1797085456
-    },
-    {
-      "id": "ace693a2f4",
-      "title": "英伟达：对海外数据中心GPU“保留所有权”",
-      "url": "https://mp.weixin.qq.com/s/gVfdjNAeba9s2sYXhQT3Qw",
-      "summary": "英伟达：对海外数据中心GPU“保留所有权”",
-      "source": "半导体行业观察",
-      "lang": "zh",
-      "pub_date": "2026-12-12T14:24:16.691055+00:00",
-      "pub_ts": 1797085456
+      "pub_date": "2026-12-13T12:51:26.986574+00:00",
+      "pub_ts": 1797166286
     },
     {
       "id": "3bf8d4947f",
