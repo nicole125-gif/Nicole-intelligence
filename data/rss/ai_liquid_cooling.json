@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-13T12:51:55.630406+00:00",
+  "updated_at": "2026-12-14T13:30:17.354169+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "28b71fb3ed",
-      "title": "2026年度A十大趋势发布|量子位智库",
-      "url": "https://mp.weixin.qq.com/s/JOAsksvwxw6FRyHsMGOTqw",
-      "summary": "2026年度A十大趋势发布|量子位智库",
+      "id": "0ca3259104",
+      "title": "OpenAI好大的瓜，奥特曼又要失位CEO了...",
+      "url": "https://mp.weixin.qq.com/s/PyZEfu3haydxDZz5tFhtbw",
+      "summary": "OpenAI好大的瓜，奥特曼又要失位CEO了...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-13T12:51:50.206727+00:00",
-      "pub_ts": 1797166310
+      "pub_date": "2026-12-14T13:30:11.912472+00:00",
+      "pub_ts": 1797255011
     },
     {
-      "id": "98cb5a908d",
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层|相干...",
-      "url": "https://mp.weixin.qq.com/s/BfffFuVpsW6I0eDm-K6ehg",
-      "summary": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层|相干...",
+      "id": "16141c099a",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单MEET2027",
+      "url": "https://mp.weixin.qq.com/s/JUjGF_Vweh3xtRJwG990Fw",
+      "summary": "蚂蚁顾进杰：医疗模型的真正考场不在榜单MEET2027",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-13T12:51:50.206773+00:00",
-      "pub_ts": 1797166310
+      "pub_date": "2026-12-14T13:30:11.912512+00:00",
+      "pub_ts": 1797255011
     },
     {
-      "id": "5f0102840f",
-      "title": "通用大模型之外，机器人还需“养成”物理直觉|酷哇科技MEET2027",
-      "url": "https://mp.weixin.qq.com/s/OYWU3L7ytqRtuUjdVrJC3w",
-      "summary": "通用大模型之外，机器人还需“养成”物理直觉|酷哇科技MEET2027",
+      "id": "9f1743367b",
+      "title": "顶级浪漫：老黄把她名字写进英伟达GPU",
+      "url": "https://mp.weixin.qq.com/s/MrSAm5dpHYGP-rUf0GxqvA",
+      "summary": "顶级浪漫：老黄把她名字写进英伟达GPU",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-13T12:51:50.206797+00:00",
-      "pub_ts": 1797166310
+      "pub_date": "2026-12-14T13:30:11.912529+00:00",
+      "pub_ts": 1797255011
     },
     {
-      "id": "5b6bea7c11",
-      "title": "GPT-6.3Astra最新玩法刷屏！C++直出电影，鹈鹏骑车学会隐身",
-      "url": "https://mp.weixin.qq.com/s/iHlVyqVsRNjtOfJ3iPyTnA",
-      "summary": "GPT-6.3Astra最新玩法刷屏！C++直出电影，鹈鹏骑车学会隐身",
+      "id": "9dd8adfa05",
+      "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能|MEET2027",
+      "url": "https://mp.weixin.qq.com/s/uBbQmspT3ScgMk-o26KFxw",
+      "summary": "百度集团副总裁王颖：从个人到组织，迈向超级智能|MEET2027",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-13T12:51:50.206820+00:00",
-      "pub_ts": 1797166310
+      "pub_date": "2026-12-14T13:30:11.912544+00:00",
+      "pub_ts": 1797255011
     },
     {
-      "id": "e1d37baab4",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "url": "https://mp.weixin.qq.com/s/U_TLhrufMwk9wqvdi7MydQ",
-      "summary": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "id": "847385538c",
+      "title": "OpenAl证明π与e代数独立，只用21页",
+      "url": "https://mp.weixin.qq.com/s/drBDihRtw3UM63TMWh8kIA",
+      "summary": "OpenAl证明π与e代数独立，只用21页",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-13T12:51:50.206843+00:00",
-      "pub_ts": 1797166310
+      "pub_date": "2026-12-14T13:30:11.912559+00:00",
+      "pub_ts": 1797255011
     }
   ],
   "source_success_count": 1,

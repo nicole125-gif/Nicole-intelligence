@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-13T12:52:18.763147+00:00",
+  "updated_at": "2026-12-14T13:30:40.759495+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "76ca58c148",
-      "title": "ASH 2026: Chemo-free regimens advance in lymphoma and CLL, but key trade-offs emerge",
-      "url": "https://www.pharmaceutical-technology.com/news/ash-2026-chemo-free-regimens-advance-in-lymphoma-and-cll-but-key-trade-offs-emerge/",
-      "summary": "Chemo-free regimens demonstrated superior disease control across lymphoma and CLL at ASH 2026, but fatal infection risks and multi-year dosing burdens complicate real-world adoption.",
+      "id": "50dedb698e",
+      "title": "Oxford Biomedica advances global quality transformation with Veeva Quality Cloud",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/oxford-biomedica-advances-global-quality-transformation-with-veeva-quality-cloud/",
+      "summary": "Leading CDMO unifies quality operations across the UK, France and the US, with Veeva",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-12T19:53:44+00:00",
-      "pub_ts": 1797105224
+      "pub_date": "2026-12-14T11:32:13+00:00",
+      "pub_ts": 1797247933
     },
     {
-      "id": "9f8b6497a5",
-      "title": "Kiniksa licenses AC Immune’s NLRP3 inflammasome portfolio in $818m deal",
-      "url": "https://www.pharmaceutical-technology.com/news/kiniksa-licenses-ac-immunes-nlrp3-inflammasome-portfolio-in-818m-deal/",
-      "summary": "Kiniksa already has Phase II plans for the lead asset in the deal, targeting an undisclosed cardiovascular indication.",
+      "id": "41e8031d82",
+      "title": "Trial designs adapted for early-intervention settings revitalise MASLD therapeutic development",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/trial-designs-adapted-for-early-intervention-settings-revitalise-masld-therapeutic-development/",
+      "summary": "Noninvasive screening, risk prediction and outcomes assessment are invigorating development of MASLD therapies.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-11T17:04:17+00:00",
-      "pub_ts": 1797008657
+      "pub_date": "2026-12-14T11:29:53+00:00",
+      "pub_ts": 1797247793
     },
     {
-      "id": "63fca12f8c",
-      "title": "Magazine: Pharma’s AI moment",
-      "url": "https://www.pharmaceutical-technology.com/features/magazine-pharmas-ai-moment/",
-      "summary": "In this issue: AI's advancing role in the pharma industry, advanced therapies key to pharma's 2027 strategy, and more.",
+      "id": "2d02753f39",
+      "title": "Lilly bolsters oral GLP-1RA market standing on Foundayo diabetes approval",
+      "url": "https://www.pharmaceutical-technology.com/news/eli-lilly-foundayo-type-2-diabetes-fda-approval/",
+      "summary": "Foundayo is now available to American patients with obesity and type 2 diabetes, closing the lead previously held by Novo’s oral semaglutide.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-11T12:21:21+00:00",
-      "pub_ts": 1796991681
+      "pub_date": "2026-12-14T11:09:47+00:00",
+      "pub_ts": 1797246587
     },
     {
-      "id": "a1ae064f0e",
-      "title": "Vanda rejects Bausch Health’s takeover ultimatum, deploys ‘poison pill’ defence",
-      "url": "https://www.pharmaceutical-technology.com/news/vanda-rejects-bausch-healths-takeover-ultimatum-deploys-poison-pill-defence/",
-      "summary": "Vanda pushed back against a Bausch Health takeover proposal that has “substantial undervaluation”.",
+      "id": "1b0230e3d0",
+      "title": "US FDA clears BioMarin’s Pompe disease therapy for adolescents",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-biomarins-pompe-disease-therapy-adolescents/",
+      "summary": "BioMarin has received approval from the US FDA to expand the use of its two-component therapy comprising Opfolda and Pombiliti.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-11T11:39:29+00:00",
-      "pub_ts": 1796989169
+      "pub_date": "2026-12-14T10:15:06+00:00",
+      "pub_ts": 1797243306
     },
     {
-      "id": "3b9873d3ab",
-      "title": "Enara Bio snags $117m to take its novel BiTE to the clinic",
-      "url": "https://www.pharmaceutical-technology.com/news/enara-bio-117m-series-c-take-novel-bite-ena101-to-clinic/",
-      "summary": "Enara’s lead drug ENA101 targets a polypeptide associated with the dark genome, which has traditionally been overlooked in drug development.",
+      "id": "b893a72587",
+      "title": "Paediatric epilepsy market to reach $3.4bn across 7MM by 2035",
+      "url": "https://www.pharmaceutical-technology.com/analyst-comment/paediatric-epilepsy-market-7mm-2035/",
+      "summary": "The paediatric epilepsy market across 7MM is poised to grow at a CAGR of 5.9% from $1.9bn in 2025 to $3.4bn in 2035.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-11T11:36:47+00:00",
-      "pub_ts": 1796989007
+      "pub_date": "2026-12-14T09:48:06+00:00",
+      "pub_ts": 1797241686
     }
   ],
   "source_success_count": 1,
