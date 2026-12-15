@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-14T13:30:40.759495+00:00",
+  "updated_at": "2026-12-15T19:12:19.649262+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "50dedb698e",
-      "title": "Oxford Biomedica advances global quality transformation with Veeva Quality Cloud",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/oxford-biomedica-advances-global-quality-transformation-with-veeva-quality-cloud/",
-      "summary": "Leading CDMO unifies quality operations across the UK, France and the US, with Veeva",
+      "id": "5e55ab7ab9",
+      "title": "The Changing Face of Pharmaceutical Delivery: Is Packaging Keeping Pace?",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/the-changing-face-of-pharmaceutical-delivery-is-packaging-keeping-pace/",
+      "summary": "",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-14T11:32:13+00:00",
-      "pub_ts": 1797247933
+      "pub_date": "2026-12-15T15:29:58+00:00",
+      "pub_ts": 1797348598
     },
     {
-      "id": "41e8031d82",
-      "title": "Trial designs adapted for early-intervention settings revitalise MASLD therapeutic development",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/trial-designs-adapted-for-early-intervention-settings-revitalise-masld-therapeutic-development/",
-      "summary": "Noninvasive screening, risk prediction and outcomes assessment are invigorating development of MASLD therapies.",
+      "id": "5b2eef814e",
+      "title": "AstraZeneca bolsters rare obesity portfolio with $11.2bn Rhythm acquisition",
+      "url": "https://www.pharmaceutical-technology.com/news/astrazeneca-bolsters-rare-obesity-portfolio-with-11-2bn-rhythm-acquisition/",
+      "summary": "In one of its largest ever deals, AstraZeneca will gain a marketed product and two clinical assets across a range of rare obesity diseases.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-14T11:29:53+00:00",
-      "pub_ts": 1797247793
+      "pub_date": "2026-12-15T11:41:37+00:00",
+      "pub_ts": 1797334897
     },
     {
-      "id": "2d02753f39",
-      "title": "Lilly bolsters oral GLP-1RA market standing on Foundayo diabetes approval",
-      "url": "https://www.pharmaceutical-technology.com/news/eli-lilly-foundayo-type-2-diabetes-fda-approval/",
-      "summary": "Foundayo is now available to American patients with obesity and type 2 diabetes, closing the lead previously held by Novo’s oral semaglutide.",
+      "id": "b8ab4259a0",
+      "title": "Saol’s Kindosys receives FDA approval for paediatric and adult PDCD",
+      "url": "https://www.pharmaceutical-technology.com/news/saols-kindosys-fda-pdcd/",
+      "summary": "The US FDA has approved Saol Therapeutics’ Kindosys oral solution to treat adult and paediatric patients with primary PDCD.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-14T11:09:47+00:00",
-      "pub_ts": 1797246587
+      "pub_date": "2026-12-15T10:15:26+00:00",
+      "pub_ts": 1797329726
     },
     {
-      "id": "1b0230e3d0",
-      "title": "US FDA clears BioMarin’s Pompe disease therapy for adolescents",
-      "url": "https://www.pharmaceutical-technology.com/news/fda-biomarins-pompe-disease-therapy-adolescents/",
-      "summary": "BioMarin has received approval from the US FDA to expand the use of its two-component therapy comprising Opfolda and Pombiliti.",
+      "id": "d5531443be",
+      "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
+      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "summary": "Chugai Pharmaceutical has signed a licensing deal worth up to $1.046bn in potential milestones with Frontier Medicines to discover and develop small-molecule drug candidates for cancer.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-14T10:15:06+00:00",
-      "pub_ts": 1797243306
+      "pub_date": "2026-12-15T09:46:35+00:00",
+      "pub_ts": 1797327995
     },
     {
-      "id": "b893a72587",
-      "title": "Paediatric epilepsy market to reach $3.4bn across 7MM by 2035",
-      "url": "https://www.pharmaceutical-technology.com/analyst-comment/paediatric-epilepsy-market-7mm-2035/",
-      "summary": "The paediatric epilepsy market across 7MM is poised to grow at a CAGR of 5.9% from $1.9bn in 2025 to $3.4bn in 2035.",
+      "id": "f5f42f37b6",
+      "title": "ASH 2026: Moderna brings its mRNA platform to heavily pretreated multiple myeloma",
+      "url": "https://www.pharmaceutical-technology.com/analyst-comment/ash-2026-moderna-brings-its-mrna-platform-to-heavily-pretreated-multiple-myeloma/",
+      "summary": "In its debut results, mRNA-2808 led to an objective response rate of 45% in heavily pretreated relapsed/refractory multiple myeloma.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-14T09:48:06+00:00",
-      "pub_ts": 1797241686
+      "pub_date": "2026-12-14T17:12:27+00:00",
+      "pub_ts": 1797268347
     }
   ],
   "source_success_count": 1,

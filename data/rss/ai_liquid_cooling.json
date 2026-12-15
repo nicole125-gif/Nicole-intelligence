@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-14T13:30:17.354169+00:00",
+  "updated_at": "2026-12-15T19:11:54.407961+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "0ca3259104",
-      "title": "OpenAI好大的瓜，奥特曼又要失位CEO了...",
-      "url": "https://mp.weixin.qq.com/s/PyZEfu3haydxDZz5tFhtbw",
-      "summary": "OpenAI好大的瓜，奥特曼又要失位CEO了...",
+      "id": "954f624289",
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "url": "https://mp.weixin.qq.com/s/9AJFn_fa_sKwQ316YSPs2Q",
+      "summary": "刚刚，TRAE上线Agent Team：打工人的三省六部",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-14T13:30:11.912472+00:00",
-      "pub_ts": 1797255011
+      "pub_date": "2026-12-15T19:11:47.919633+00:00",
+      "pub_ts": 1797361907
     },
     {
-      "id": "16141c099a",
-      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单MEET2027",
-      "url": "https://mp.weixin.qq.com/s/JUjGF_Vweh3xtRJwG990Fw",
-      "summary": "蚂蚁顾进杰：医疗模型的真正考场不在榜单MEET2027",
+      "id": "40cf329787",
+      "title": "RSI不止在模型层：算力底座也要从人优化系统”走向“系统优化系统”..",
+      "url": "https://mp.weixin.qq.com/s/u1h_erKJAn2b9dIgkODK_Q",
+      "summary": "RSI不止在模型层：算力底座也要从人优化系统”走向“系统优化系统”..",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-14T13:30:11.912512+00:00",
-      "pub_ts": 1797255011
+      "pub_date": "2026-12-15T19:11:47.919671+00:00",
+      "pub_ts": 1797361907
     },
     {
-      "id": "9f1743367b",
-      "title": "顶级浪漫：老黄把她名字写进英伟达GPU",
-      "url": "https://mp.weixin.qq.com/s/MrSAm5dpHYGP-rUf0GxqvA",
-      "summary": "顶级浪漫：老黄把她名字写进英伟达GPU",
+      "id": "7395685a38",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "url": "https://mp.weixin.qq.com/s/2j_qc1ibp_tR9go-23MtKQ",
+      "summary": "2万+大学生涌入CANN开源社区搞开发",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-14T13:30:11.912529+00:00",
-      "pub_ts": 1797255011
+      "pub_date": "2026-12-15T19:11:47.919695+00:00",
+      "pub_ts": 1797361907
     },
     {
-      "id": "9dd8adfa05",
-      "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能|MEET2027",
-      "url": "https://mp.weixin.qq.com/s/uBbQmspT3ScgMk-o26KFxw",
-      "summary": "百度集团副总裁王颖：从个人到组织，迈向超级智能|MEET2027",
+      "id": "9e0ee6037f",
+      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来...",
+      "url": "https://mp.weixin.qq.com/s/jiDh8Mo1BqvT0jRi6ChVOg",
+      "summary": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-14T13:30:11.912544+00:00",
-      "pub_ts": 1797255011
+      "pub_date": "2026-12-15T19:11:47.919717+00:00",
+      "pub_ts": 1797361907
     },
     {
-      "id": "847385538c",
-      "title": "OpenAl证明π与e代数独立，只用21页",
-      "url": "https://mp.weixin.qq.com/s/drBDihRtw3UM63TMWh8kIA",
-      "summary": "OpenAl证明π与e代数独立，只用21页",
+      "id": "879e318204",
+      "title": "用能力保留91%以上，微调后依...",
+      "url": "https://mp.weixin.qq.com/s/DjlHASLDUjyMYiYrT4nP6Q",
+      "summary": "用能力保留91%以上，微调后依...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-14T13:30:11.912559+00:00",
-      "pub_ts": 1797255011
+      "pub_date": "2026-12-15T19:11:47.919738+00:00",
+      "pub_ts": 1797361907
     }
   ],
   "source_success_count": 1,
