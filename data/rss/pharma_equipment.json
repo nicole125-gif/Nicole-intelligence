@@ -3,9 +3,39 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-15T19:12:19.649262+00:00",
+  "updated_at": "2026-12-16T11:32:13.693667+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "035ed1712c",
+      "title": "NorthStar, Ironfist collaborate to advance solid tumour theranostics",
+      "url": "https://www.pharmaceutical-technology.com/news/northstar-ironfist-solid-tumour-theranostics/",
+      "summary": "NorthStar Medical Technologies and Ironfist Therapeutics have agreed a development and manufacturing collaboration to advance first-in-human development of Tamrada, an investigational theranostic radiopharmaceutical programme for solid tumours.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-16T10:33:09+00:00",
+      "pub_ts": 1797417189
+    },
+    {
+      "id": "3a930d4724",
+      "title": "Blau signs Turkish supply deal for pembrolizumab biosimilar",
+      "url": "https://www.pharmaceutical-technology.com/news/blau-turkish-supply-pembrolizumab/",
+      "summary": "Blau Farmacêutica has signed an international out-licensing agreement with Ankara-based Pharminal to commercialise its pembrolizumab biosimilar in the Turkish region.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-16T09:37:18+00:00",
+      "pub_ts": 1797413838
+    },
+    {
+      "id": "429322b3d1",
+      "title": "Pfizer leans on oncology, metabolic pipeline to offset $5bn+ revenue headwinds",
+      "url": "https://www.pharmaceutical-technology.com/news/pfizer-5bn-2027-revenue-headwinds-oncology-metabolic-pipeline/",
+      "summary": "Pfizer is continuing to home in on R&amp;D in 2027 as several patent expiries cast a shadow over the company’s revenue predictions.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-15T17:32:03+00:00",
+      "pub_ts": 1797355923
+    },
     {
       "id": "5e55ab7ab9",
       "title": "The Changing Face of Pharmaceutical Delivery: Is Packaging Keeping Pace?",
@@ -25,36 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-15T11:41:37+00:00",
       "pub_ts": 1797334897
-    },
-    {
-      "id": "b8ab4259a0",
-      "title": "Saol’s Kindosys receives FDA approval for paediatric and adult PDCD",
-      "url": "https://www.pharmaceutical-technology.com/news/saols-kindosys-fda-pdcd/",
-      "summary": "The US FDA has approved Saol Therapeutics’ Kindosys oral solution to treat adult and paediatric patients with primary PDCD.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-15T10:15:26+00:00",
-      "pub_ts": 1797329726
-    },
-    {
-      "id": "d5531443be",
-      "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
-      "summary": "Chugai Pharmaceutical has signed a licensing deal worth up to $1.046bn in potential milestones with Frontier Medicines to discover and develop small-molecule drug candidates for cancer.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-15T09:46:35+00:00",
-      "pub_ts": 1797327995
-    },
-    {
-      "id": "f5f42f37b6",
-      "title": "ASH 2026: Moderna brings its mRNA platform to heavily pretreated multiple myeloma",
-      "url": "https://www.pharmaceutical-technology.com/analyst-comment/ash-2026-moderna-brings-its-mrna-platform-to-heavily-pretreated-multiple-myeloma/",
-      "summary": "In its debut results, mRNA-2808 led to an objective response rate of 45% in heavily pretreated relapsed/refractory multiple myeloma.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-14T17:12:27+00:00",
-      "pub_ts": 1797268347
     }
   ],
   "source_success_count": 1,

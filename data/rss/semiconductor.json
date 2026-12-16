@@ -3,108 +3,128 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2026-12-15T19:11:37.350959+00:00",
+  "updated_at": "2026-12-16T11:31:36.228433+00:00",
   "item_count": 15,
   "items": [
     {
-      "id": "21c1edeb00",
-      "title": "海光：发布新一代DCU“深算四号”及配套超节点方案",
-      "url": "https://mp.weixin.qq.com/s/BsT65EkpVrb99iol1Nc6-A",
-      "summary": "海光：发布新一代DCU“深算四号”及配套超节点方案",
+      "id": "bab12c1db4",
+      "title": "RISC-V走到哪一步了？2026中国芯片产业的一次真实盘点",
+      "url": "https://mp.weixin.qq.com/s/a04hvnIqMY1oZlomGm6hKw",
+      "summary": "RISC-V走到哪一步了？2026中国芯片产业的一次真实盘点",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:32.542494+00:00",
-      "pub_ts": 1797361892
+      "pub_date": "2026-12-16T11:31:32.046211+00:00",
+      "pub_ts": 1797420692
     },
     {
-      "id": "b4d80cc848",
-      "title": "英伟达要让AI统治物理世界，但存储率先扛不住，这家企业有解法",
-      "url": "https://mp.weixin.qq.com/s/6-Dit9fq9VOr2jF9NkSPiA",
-      "summary": "英伟达要让AI统治物理世界，但存储率先扛不住，这家企业有解法",
+      "id": "f8bbeacc36",
+      "title": "美国对背面供电EDA工具实施出口限制，今日生效",
+      "url": "https://mp.weixin.qq.com/s/II4mNPT1rS_OEYM46JlXVg",
+      "summary": "美国对背面供电EDA工具实施出口限制，今日生效",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:32.542535+00:00",
-      "pub_ts": 1797361892
+      "pub_date": "2026-12-16T11:31:32.046254+00:00",
+      "pub_ts": 1797420692
     },
     {
-      "id": "70b9a851f3",
-      "title": "刘明院士获2026年度伊贝尔斯奖，中国大陆首位",
-      "url": "https://mp.weixin.qq.com/s/2gob2xp0Kh8RGFNWq6xwRQ",
-      "summary": "刘明院士获2026年度伊贝尔斯奖，中国大陆首位",
+      "id": "6df9f8c213",
+      "title": "IEEE 批准1.6Tb 以太网标准，AI数据中心要起飞",
+      "url": "https://mp.weixin.qq.com/s/0PpYUyWz09o1yNx6fIvung",
+      "summary": "IEEE 批准1.6Tb 以太网标准，AI数据中心要起飞",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:32.542562+00:00",
-      "pub_ts": 1797361892
+      "pub_date": "2026-12-16T11:31:32.046281+00:00",
+      "pub_ts": 1797420692
     },
     {
-      "id": "71941e7cb0",
-      "title": "明年一季度起，成熟制程再涨价",
-      "url": "https://mp.weixin.qq.com/s/usUjQigQHJ0905WxK4kohQ",
-      "summary": "明年一季度起，成熟制程再涨价",
+      "id": "578595a7e1",
+      "title": "2500亿！北京亦庄集成电路产业新目标",
+      "url": "https://mp.weixin.qq.com/s/0OBSMDsnxOQ7Ir8WqUG5oQ",
+      "summary": "2500亿！北京亦庄集成电路产业新目标",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:32.542586+00:00",
-      "pub_ts": 1797361892
+      "pub_date": "2026-12-16T11:31:32.046304+00:00",
+      "pub_ts": 1797420692
     },
     {
-      "id": "29c6c86e97",
-      "title": "3DDRAM，不断涌现",
-      "url": "https://mp.weixin.qq.com/s/u1S0jB9HxmiJCrR4-Zx9Dw",
-      "summary": "3DDRAM，不断涌现",
+      "id": "04ccdf08ca",
+      "title": "硅片价格，预计2027年1-3月上调",
+      "url": "https://mp.weixin.qq.com/s/XNDv1RI2sXkPBte4kB6M8g",
+      "summary": "硅片价格，预计2027年1-3月上调",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:32.542624+00:00",
-      "pub_ts": 1797361892
+      "pub_date": "2026-12-16T11:31:32.046325+00:00",
+      "pub_ts": 1797420692
     },
     {
-      "id": "3f69db3672",
-      "title": "台积电，如何成为一台印钞机？",
-      "url": "https://mp.weixin.qq.com/s/Rle6k56HbkV3Iobj95rtSQ",
-      "summary": "台积电，如何成为一台印钞机？",
+      "id": "848ecbb989",
+      "title": "存储芯片，正式预警！",
+      "url": "https://mp.weixin.qq.com/s/9e_Ic54Ju8WZZcYM-aXoag",
+      "summary": "存储芯片，正式预警！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:22.386660+00:00",
-      "pub_ts": 1797361882
+      "pub_date": "2026-12-16T11:31:22.331674+00:00",
+      "pub_ts": 1797420682
     },
     {
-      "id": "26879bd316",
-      "title": "存储价格，或暴跌50%！",
-      "url": "https://mp.weixin.qq.com/s/uxWkD4alBwmrFgBviyIHfw",
-      "summary": "存储价格，或暴跌50%！",
+      "id": "b89e0db260",
+      "title": "三星3D DRAM，来了！",
+      "url": "https://mp.weixin.qq.com/s/uIXoVIvmpOaqo179VvTU9Q",
+      "summary": "三星3D DRAM，来了！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:22.386709+00:00",
-      "pub_ts": 1797361882
+      "pub_date": "2026-12-16T11:31:22.331744+00:00",
+      "pub_ts": 1797420682
     },
     {
-      "id": "4c04862e0e",
-      "title": "成熟制程，2027年继续涨价",
-      "url": "https://mp.weixin.qq.com/s/ii-CZZHoa-E1owgGBs4KkA",
-      "summary": "成熟制程，2027年继续涨价",
+      "id": "0574d9d0ff",
+      "title": "台积电披露3DSRAM，更新CoWOS路线图",
+      "url": "https://mp.weixin.qq.com/s/i70yn8_A_VA07XzOtFuWbQ",
+      "summary": "台积电披露3DSRAM，更新CoWOS路线图",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:22.386735+00:00",
-      "pub_ts": 1797361882
+      "pub_date": "2026-12-16T11:31:22.331772+00:00",
+      "pub_ts": 1797420682
     },
     {
-      "id": "973687efc3",
-      "title": "巨头争抢一颗芯片！",
-      "url": "https://mp.weixin.qq.com/s/jDjgWO355qw02QajCZxiLw",
-      "summary": "巨头争抢一颗芯片！",
+      "id": "b78df342df",
+      "title": "美光，暴跌！",
+      "url": "https://mp.weixin.qq.com/s/_wVPzf13_MxGtr2b5iqRuA",
+      "summary": "美光，暴跌！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:22.386757+00:00",
-      "pub_ts": 1797361882
+      "pub_date": "2026-12-16T11:31:22.331794+00:00",
+      "pub_ts": 1797420682
     },
     {
-      "id": "fcdfa7324e",
-      "title": "曾被寄予厚望的HLS，还有戏吗？",
-      "url": "https://mp.weixin.qq.com/s/3np3i1z_AdalBMVrPvVxuw",
-      "summary": "曾被寄予厚望的HLS，还有戏吗？",
+      "id": "156cfb9b0c",
+      "title": "不让卖光刻机，荷兰人很愤怒！",
+      "url": "https://mp.weixin.qq.com/s/m0Yx4rKPZPCdhmDopfs7cw",
+      "summary": "不让卖光刻机，荷兰人很愤怒！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-15T19:11:22.386778+00:00",
-      "pub_ts": 1797361882
+      "pub_date": "2026-12-16T11:31:22.331815+00:00",
+      "pub_ts": 1797420682
+    },
+    {
+      "id": "76b6d53b4f",
+      "title": "Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash",
+      "url": "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/",
+      "summary": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost.\nThe post Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-16T08:01:28+00:00",
+      "pub_ts": 1797408088
+    },
+    {
+      "id": "5e82d88249",
+      "title": "Blog Review: Dec. 16",
+      "url": "https://semiengineering.com/blog-review-dec-16-3/",
+      "summary": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time.\nThe post Blog Review: Dec. 16 appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-16T08:01:20+00:00",
+      "pub_ts": 1797408080
     },
     {
       "id": "44a3ef07c6",
@@ -135,26 +155,6 @@
       "lang": "en",
       "pub_date": "2026-12-14T21:36:42+00:00",
       "pub_ts": 1797284202
-    },
-    {
-      "id": "e1d4805528",
-      "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
-      "url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
-      "summary": "Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon.” Abstract excerpt “Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN f…",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-14T21:11:08+00:00",
-      "pub_ts": 1797282668
-    },
-    {
-      "id": "bf2129d683",
-      "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
-      "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
-      "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together.\nThe post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering.",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-14T08:01:43+00:00",
-      "pub_ts": 1797235303
     }
   ],
   "source_success_count": 3,
