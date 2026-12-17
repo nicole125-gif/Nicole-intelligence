@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-16T11:31:51.325350+00:00",
+  "updated_at": "2026-12-17T05:25:59.439396+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "0aab469522",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "url": "https://mp.weixin.qq.com/s/gHzz57FFf-HSwnsXHMIfpQ",
-      "summary": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "id": "155a0140c8",
+      "title": "李连杰，已经在用Seedance2.6了！",
+      "url": "https://mp.weixin.qq.com/s/FZS_Dba51GyeldoV2oFctw",
+      "summary": "李连杰，已经在用Seedance2.6了！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-16T11:31:45.963557+00:00",
-      "pub_ts": 1797420705
+      "pub_date": "2026-12-17T05:25:54.951986+00:00",
+      "pub_ts": 1797485154
     },
     {
-      "id": "f36a6ddfbc",
-      "title": "国产超节点，“旗舰”来了！",
-      "url": "https://mp.weixin.qq.com/s/IAf3VotA_HREDGOp5JVawA",
-      "summary": "国产超节点，“旗舰”来了！",
+      "id": "807dbc0cf9",
+      "title": "算力资源极致利用、超节点驱动高效Token工厂、后训练嵌入场景，Al...",
+      "url": "https://mp.weixin.qq.com/s/iZB5iSRpk6yXqnxfeb1dfQ",
+      "summary": "算力资源极致利用、超节点驱动高效Token工厂、后训练嵌入场景，Al...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-16T11:31:45.963602+00:00",
-      "pub_ts": 1797420705
+      "pub_date": "2026-12-17T05:25:54.952026+00:00",
+      "pub_ts": 1797485154
     },
     {
-      "id": "e0ba0077fe",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "url": "https://mp.weixin.qq.com/s/j5ihGA-qMRvTN-osoUnNbA",
-      "summary": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "id": "387a8d78fd",
+      "title": "清华博士后单人论文刷屏！37页详解椭圆曲线密码学核心难题",
+      "url": "https://mp.weixin.qq.com/s/pQnRzvlCJbCraaM4-4pfSg",
+      "summary": "清华博士后单人论文刷屏！37页详解椭圆曲线密码学核心难题",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-16T11:31:45.963637+00:00",
-      "pub_ts": 1797420705
+      "pub_date": "2026-12-17T05:25:54.952057+00:00",
+      "pub_ts": 1797485154
     },
     {
-      "id": "0c77fa4661",
-      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深....",
-      "url": "https://mp.weixin.qq.com/s/3H8tdbCfV590R7r6xadd1Q",
-      "summary": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深....",
+      "id": "86794a3f46",
+      "title": "不用再给每个运行环境写一遍脚本！上交大开源工具把Agent采集、评...",
+      "url": "https://mp.weixin.qq.com/s/StA6Z7_testvzAP-ge21Cw",
+      "summary": "不用再给每个运行环境写一遍脚本！上交大开源工具把Agent采集、评...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-16T11:31:45.963657+00:00",
-      "pub_ts": 1797420705
+      "pub_date": "2026-12-17T05:25:54.952072+00:00",
+      "pub_ts": 1797485154
     },
     {
-      "id": "d5006577d7",
-      "title": "国产RISC-V大核「香山」喜迎1O00Fork里程碑，下一个目标：100...",
-      "url": "https://mp.weixin.qq.com/s/e3gEfpqeYnk0ckNEQHSLJA",
-      "summary": "国产RISC-V大核「香山」喜迎1O00Fork里程碑，下一个目标：100...",
+      "id": "722ae8af12",
+      "title": "花钱实测完谷歌NanoBanana3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://mp.weixin.qq.com/s/xIbihWw-MgeYmqzHK4JBOw",
+      "summary": "花钱实测完谷歌NanoBanana3拆图层：抱歉，这次还是国产更能打",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-16T11:31:45.963677+00:00",
-      "pub_ts": 1797420705
+      "pub_date": "2026-12-17T05:25:54.952086+00:00",
+      "pub_ts": 1797485154
     }
   ],
   "source_success_count": 1,

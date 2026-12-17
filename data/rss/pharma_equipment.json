@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-16T11:32:13.693667+00:00",
+  "updated_at": "2026-12-17T05:26:22.870875+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "035ed1712c",
-      "title": "NorthStar, Ironfist collaborate to advance solid tumour theranostics",
-      "url": "https://www.pharmaceutical-technology.com/news/northstar-ironfist-solid-tumour-theranostics/",
-      "summary": "NorthStar Medical Technologies and Ironfist Therapeutics have agreed a development and manufacturing collaboration to advance first-in-human development of Tamrada, an investigational theranostic radiopharmaceutical programme for solid tumours.",
+      "id": "1822effaca",
+      "title": "Bayer backs cardiovascular pipeline through €1bn Ribo deal",
+      "url": "https://www.pharmaceutical-technology.com/news/bayer-ribo-1bn-cardiovascular-partnership-sirna/",
+      "summary": "Bayer and Ribo's comes as data reveals the revival of the cardiovascular space is in full force, with dealmaking and trials on the rise.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-16T10:33:09+00:00",
-      "pub_ts": 1797417189
+      "pub_date": "2026-12-16T15:08:39+00:00",
+      "pub_ts": 1797433719
     },
     {
-      "id": "3a930d4724",
-      "title": "Blau signs Turkish supply deal for pembrolizumab biosimilar",
-      "url": "https://www.pharmaceutical-technology.com/news/blau-turkish-supply-pembrolizumab/",
-      "summary": "Blau Farmacêutica has signed an international out-licensing agreement with Ankara-based Pharminal to commercialise its pembrolizumab biosimilar in the Turkish region.",
+      "id": "3aefdaa563",
+      "title": "The capacity hiding between pharmaceutical batches",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/the-capacity-hiding-between-pharmaceutical-batches/",
+      "summary": "One of the fastest routes to more reliable output may be the rotating equipment already on the line.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-16T09:37:18+00:00",
-      "pub_ts": 1797413838
+      "pub_date": "2026-12-16T14:13:04+00:00",
+      "pub_ts": 1797430384
     },
     {
-      "id": "429322b3d1",
-      "title": "Pfizer leans on oncology, metabolic pipeline to offset $5bn+ revenue headwinds",
-      "url": "https://www.pharmaceutical-technology.com/news/pfizer-5bn-2027-revenue-headwinds-oncology-metabolic-pipeline/",
-      "summary": "Pfizer is continuing to home in on R&amp;D in 2027 as several patent expiries cast a shadow over the company’s revenue predictions.",
+      "id": "8a8c606ed8",
+      "title": "Novartis lands Sjögren’s first-to-market advantage on Khondaya approval",
+      "url": "https://www.pharmaceutical-technology.com/news/novartis-lands-sjogrens-first-to-market-advantage-on-khondaya-approval/",
+      "summary": "While Khondaya may hold the first-mover advantage, some analysts are concerned about its restriction to the severe Sjögren's population.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-15T17:32:03+00:00",
-      "pub_ts": 1797355923
+      "pub_date": "2026-12-16T12:21:33+00:00",
+      "pub_ts": 1797423693
     },
     {
-      "id": "5e55ab7ab9",
-      "title": "The Changing Face of Pharmaceutical Delivery: Is Packaging Keeping Pace?",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/the-changing-face-of-pharmaceutical-delivery-is-packaging-keeping-pace/",
-      "summary": "",
+      "id": "4a7ddde3b6",
+      "title": "Obesity trials: Balancing enrolment speed with long-term retention, an expert analysis",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/obesity-trials-balancing-enrolment-speed-with-long-term-retention-an-expert-analysis/",
+      "summary": "As obesity drug studies compete for participants, experts discuss how to accelerate enrolment while protecting data quality and retention.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-15T15:29:58+00:00",
-      "pub_ts": 1797348598
+      "pub_date": "2026-12-16T11:50:00+00:00",
+      "pub_ts": 1797421800
     },
     {
-      "id": "5b2eef814e",
-      "title": "AstraZeneca bolsters rare obesity portfolio with $11.2bn Rhythm acquisition",
-      "url": "https://www.pharmaceutical-technology.com/news/astrazeneca-bolsters-rare-obesity-portfolio-with-11-2bn-rhythm-acquisition/",
-      "summary": "In one of its largest ever deals, AstraZeneca will gain a marketed product and two clinical assets across a range of rare obesity diseases.",
+      "id": "50a67ae484",
+      "title": "Psychedelics on the brink of a new era as mainstream backing builds",
+      "url": "https://www.pharmaceutical-technology.com/features/psychedelics-on-the-brink-of-a-new-era-as-mainstream-backing-builds/",
+      "summary": "As psychedelics teeter on the edge of approval, affordability and political alignment remain major hurdles.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-15T11:41:37+00:00",
-      "pub_ts": 1797334897
+      "pub_date": "2026-12-16T11:45:19+00:00",
+      "pub_ts": 1797421519
     }
   ],
   "source_success_count": 1,

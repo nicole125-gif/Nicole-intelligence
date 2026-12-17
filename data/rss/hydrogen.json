@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-16T11:32:01.365135+00:00",
+  "updated_at": "2026-12-17T05:26:10.323564+00:00",
   "item_count": 7,
   "items": [
     {
-      "id": "94e7e87c6b",
-      "title": "Germany’s Electrolyser Capacity Expansion Accelerates in 2026, Says Federal Energy Ministry",
-      "url": "https://fuelcellsworks.com/2026/12/15/electrolyzer/germany-s-electrolyser-capacity-expansion-accelerates-in-2026-says-federal-energy-ministry",
+      "id": "9269ac476a",
+      "title": "British Innovator Snowfox Discovery Secures First-of-a-Kind Licence to Locate Naturally Occurring Hydrogen in Canada",
+      "url": "https://fuelcellsworks.com/2026/12/16/green-hydrogen/british-innovator-snowfox-discovery-secures-first-of-a-kind-licence-to-locate-naturally-occurring-hydrogen-in-canada",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-15T17:45:21+00:00",
-      "pub_ts": 1797356721
+      "pub_date": "2026-12-16T19:00:10+00:00",
+      "pub_ts": 1797447610
     },
     {
-      "id": "36645aa0da",
-      "title": "Hydros Power and ProtiumTech Join Forces for On-Demand Hydrogen Production & Compression",
-      "url": "https://fuelcellsworks.com/2026/12/15/electrolyzer/hydros-power-and-protiumtech-join-forces-for-on-demand-hydrogen-production-and-compression",
+      "id": "a7f359d9fa",
+      "title": "WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber",
+      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/watt-home-backup-power-now-available-to-pittsburgh-area-homeowners-through-1-tom-plumber",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-15T17:29:35+00:00",
-      "pub_ts": 1797355775
+      "pub_date": "2026-12-16T18:18:05+00:00",
+      "pub_ts": 1797445085
     },
     {
-      "id": "22b12f27b3",
-      "title": "Germany’s Heidekrautbahn Highlights Hydrogen Supply Challenges for Fuel-Cell Passenger Trains",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/germany-s-heidekrautbahn-highlights-hydrogen-supply-challenges-for-fuel-cell-passenger-trains",
+      "id": "f6fe825aaf",
+      "title": "GeoPura Doubles Apprentice Intake to Develop Clean Energy Skills",
+      "url": "https://fuelcellsworks.com/2026/12/16/h2/geopura-doubles-apprentice-intake-to-develop-clean-energy-skills",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-15T17:22:13+00:00",
-      "pub_ts": 1797355333
+      "pub_date": "2026-12-16T17:59:23+00:00",
+      "pub_ts": 1797443963
     },
     {
-      "id": "422c7ba378",
-      "title": "Malaysia’s Kuching Moves Closer to Trial Operations of Hydrogen-Powered Urban Transit System",
-      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/malaysia-s-kuching-moves-closer-to-trial-operations-of-hydrogen-powered-urban-transit-system",
+      "id": "97c58b0bf8",
+      "title": "Next Hydrogen and Integrated Energy & Power Solutions Sign MOU to Co-Develop Green Hydrogen Projects in Alberta",
+      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/next-hydrogen-and-integrated-energy-and-power-solutions-sign-mou-to-co-develop-green-hydrogen-projects-in-alberta",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-15T17:16:32+00:00",
-      "pub_ts": 1797354992
+      "pub_date": "2026-12-16T17:04:53+00:00",
+      "pub_ts": 1797440693
     },
     {
-      "id": "3b1cde13b7",
-      "title": "Drilling Begins Beneath Dutch Canal for Hydrogen Pipeline Linking HyPlanet to Delfzijl Refuelling Station",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/drilling-begins-beneath-dutch-canal-for-hydrogen-pipeline-linking-hyplanet-to-delfzijl-refuelling-station",
+      "id": "590a962a73",
+      "title": "Hydrogen Truck Hauls Freight 1,046Km Across Canadian Rockies",
+      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/hydrogen-powered-semi-truck-hauls-freight-1-046km-across-canadian-rockies-in-alberta-backed-trial",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-15T16:46:58+00:00",
-      "pub_ts": 1797353218
+      "pub_date": "2026-12-16T16:44:53+00:00",
+      "pub_ts": 1797439493
     },
     {
       "id": "cd5a92dbae",
