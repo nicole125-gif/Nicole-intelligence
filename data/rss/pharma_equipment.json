@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-17T05:26:22.870875+00:00",
+  "updated_at": "2026-12-18T04:52:15.505368+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "1822effaca",
-      "title": "Bayer backs cardiovascular pipeline through €1bn Ribo deal",
-      "url": "https://www.pharmaceutical-technology.com/news/bayer-ribo-1bn-cardiovascular-partnership-sirna/",
-      "summary": "Bayer and Ribo's comes as data reveals the revival of the cardiovascular space is in full force, with dealmaking and trials on the rise.",
+      "id": "e51a12474a",
+      "title": "Lilly’s Foundayo secures EC approval in weight management, T2D",
+      "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d/",
+      "summary": "Foundayo's regulatory blessing comes as Lilly and cardiometabolic rival Novo battle it out in the oral GLP-1RA arena.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-16T15:08:39+00:00",
-      "pub_ts": 1797433719
+      "pub_date": "2026-12-17T15:59:10+00:00",
+      "pub_ts": 1797523150
     },
     {
-      "id": "3aefdaa563",
-      "title": "The capacity hiding between pharmaceutical batches",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/the-capacity-hiding-between-pharmaceutical-batches/",
-      "summary": "One of the fastest routes to more reliable output may be the rotating equipment already on the line.",
+      "id": "bb8a5448a2",
+      "title": "First-in-human trials: Managing complexity in 2026",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/first-in-human-trials-managing-complexity-in-2026/",
+      "summary": "As the scientific and commercial significance of early-phase studies grows, sponsors must reconsider their approaches to protocol design, data governance, and study location.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-16T14:13:04+00:00",
-      "pub_ts": 1797430384
+      "pub_date": "2026-12-17T15:50:16+00:00",
+      "pub_ts": 1797522616
     },
     {
-      "id": "8a8c606ed8",
-      "title": "Novartis lands Sjögren’s first-to-market advantage on Khondaya approval",
-      "url": "https://www.pharmaceutical-technology.com/news/novartis-lands-sjogrens-first-to-market-advantage-on-khondaya-approval/",
-      "summary": "While Khondaya may hold the first-mover advantage, some analysts are concerned about its restriction to the severe Sjögren's population.",
+      "id": "8e22b4c906",
+      "title": "New FDA commissioner Brenner could spell vaccine politicisation return",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-commissioner-sara-brenner-vaccine-politicisation-return/",
+      "summary": "MAHA ally Brenner has held several roles across the White House the FDA and the HHS, and was previously involved in delaying the approval of Novavax’s Covid-19 vaccine.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-16T12:21:33+00:00",
-      "pub_ts": 1797423693
+      "pub_date": "2026-12-17T13:45:50+00:00",
+      "pub_ts": 1797515150
     },
     {
-      "id": "4a7ddde3b6",
-      "title": "Obesity trials: Balancing enrolment speed with long-term retention, an expert analysis",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/obesity-trials-balancing-enrolment-speed-with-long-term-retention-an-expert-analysis/",
-      "summary": "As obesity drug studies compete for participants, experts discuss how to accelerate enrolment while protecting data quality and retention.",
+      "id": "a053528787",
+      "title": "J&J-backed Airfield Bio launches with $285m to target COPD",
+      "url": "https://www.pharmaceutical-technology.com/news/jj-backed-airfield-bio-launches-with-285m-to-target-copd/",
+      "summary": "Airfield Bio, a “NewCo”, licensed its lead anti-inflammatory candidate from China.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-16T11:50:00+00:00",
-      "pub_ts": 1797421800
+      "pub_date": "2026-12-17T13:37:59+00:00",
+      "pub_ts": 1797514679
     },
     {
-      "id": "50a67ae484",
-      "title": "Psychedelics on the brink of a new era as mainstream backing builds",
-      "url": "https://www.pharmaceutical-technology.com/features/psychedelics-on-the-brink-of-a-new-era-as-mainstream-backing-builds/",
-      "summary": "As psychedelics teeter on the edge of approval, affordability and political alignment remain major hurdles.",
+      "id": "21fa3e84e7",
+      "title": "GSK breathes new life into respiratory legacy on $1.4bn Clement takeover",
+      "url": "https://www.pharmaceutical-technology.com/news/gsk-respiratory-deal-1-4bn-clement-therapeutics-takeover/",
+      "summary": "GSK buys Clement as it hopes to bolster its pipeline and legacy in the respiratory space as key patent expirations loom.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-16T11:45:19+00:00",
-      "pub_ts": 1797421519
+      "pub_date": "2026-12-17T11:56:02+00:00",
+      "pub_ts": 1797508562
     }
   ],
   "source_success_count": 1,

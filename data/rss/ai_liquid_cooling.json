@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-17T05:25:59.439396+00:00",
+  "updated_at": "2026-12-18T04:51:52.824974+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "155a0140c8",
-      "title": "李连杰，已经在用Seedance2.6了！",
-      "url": "https://mp.weixin.qq.com/s/FZS_Dba51GyeldoV2oFctw",
-      "summary": "李连杰，已经在用Seedance2.6了！",
+      "id": "142aa4a837",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产..",
+      "url": "https://mp.weixin.qq.com/s/jSq0j7xJoTi7yktp2mQdtw",
+      "summary": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产..",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-17T05:25:54.951986+00:00",
-      "pub_ts": 1797485154
+      "pub_date": "2026-12-18T04:51:48.273900+00:00",
+      "pub_ts": 1797569508
     },
     {
-      "id": "807dbc0cf9",
-      "title": "算力资源极致利用、超节点驱动高效Token工厂、后训练嵌入场景，Al...",
-      "url": "https://mp.weixin.qq.com/s/iZB5iSRpk6yXqnxfeb1dfQ",
-      "summary": "算力资源极致利用、超节点驱动高效Token工厂、后训练嵌入场景，Al...",
+      "id": "4b524da899",
+      "title": "小扎新视频模型反超Seedance2.5！真就北美字节呗",
+      "url": "https://mp.weixin.qq.com/s/LwAwig4e_tTAgGrMWa2eCA",
+      "summary": "小扎新视频模型反超Seedance2.5！真就北美字节呗",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-17T05:25:54.952026+00:00",
-      "pub_ts": 1797485154
+      "pub_date": "2026-12-18T04:51:48.273944+00:00",
+      "pub_ts": 1797569508
     },
     {
-      "id": "387a8d78fd",
-      "title": "清华博士后单人论文刷屏！37页详解椭圆曲线密码学核心难题",
-      "url": "https://mp.weixin.qq.com/s/pQnRzvlCJbCraaM4-4pfSg",
-      "summary": "清华博士后单人论文刷屏！37页详解椭圆曲线密码学核心难题",
+      "id": "9dd48db17e",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://mp.weixin.qq.com/s/Xx0mL-5yklJ8AOaV1Dyigg",
+      "summary": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-17T05:25:54.952057+00:00",
-      "pub_ts": 1797485154
+      "pub_date": "2026-12-18T04:51:48.273967+00:00",
+      "pub_ts": 1797569508
     },
     {
-      "id": "86794a3f46",
-      "title": "不用再给每个运行环境写一遍脚本！上交大开源工具把Agent采集、评...",
-      "url": "https://mp.weixin.qq.com/s/StA6Z7_testvzAP-ge21Cw",
-      "summary": "不用再给每个运行环境写一遍脚本！上交大开源工具把Agent采集、评...",
+      "id": "bafa8c6976",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://mp.weixin.qq.com/s/ngQ0ZJpOSnvhACWAB8HizQ",
+      "summary": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-17T05:25:54.952072+00:00",
-      "pub_ts": 1797485154
+      "pub_date": "2026-12-18T04:51:48.273994+00:00",
+      "pub_ts": 1797569508
     },
     {
-      "id": "722ae8af12",
-      "title": "花钱实测完谷歌NanoBanana3拆图层：抱歉，这次还是国产更能打",
-      "url": "https://mp.weixin.qq.com/s/xIbihWw-MgeYmqzHK4JBOw",
-      "summary": "花钱实测完谷歌NanoBanana3拆图层：抱歉，这次还是国产更能打",
+      "id": "74f9df1ff4",
+      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+      "url": "https://mp.weixin.qq.com/s/KFrwxrmEtdmX0K-J-qFS5w",
+      "summary": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-17T05:25:54.952086+00:00",
-      "pub_ts": 1797485154
+      "pub_date": "2026-12-18T04:51:48.274029+00:00",
+      "pub_ts": 1797569508
     }
   ],
   "source_success_count": 1,

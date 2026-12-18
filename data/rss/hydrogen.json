@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-17T05:26:10.323564+00:00",
+  "updated_at": "2026-12-18T04:52:03.138931+00:00",
   "item_count": 7,
   "items": [
     {
-      "id": "9269ac476a",
-      "title": "British Innovator Snowfox Discovery Secures First-of-a-Kind Licence to Locate Naturally Occurring Hydrogen in Canada",
-      "url": "https://fuelcellsworks.com/2026/12/16/green-hydrogen/british-innovator-snowfox-discovery-secures-first-of-a-kind-licence-to-locate-naturally-occurring-hydrogen-in-canada",
+      "id": "241203d277",
+      "title": "Nippon Express Introduces the First Mass-Produced Fuel Cell Heavy-Duty Truck in Japan",
+      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/nippon-express-introduces-the-first-mass-produced-fuel-cell-heavy-duty-truck-in-japan",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-16T19:00:10+00:00",
-      "pub_ts": 1797447610
+      "pub_date": "2026-12-17T19:05:46+00:00",
+      "pub_ts": 1797534346
     },
     {
-      "id": "a7f359d9fa",
-      "title": "WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber",
-      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/watt-home-backup-power-now-available-to-pittsburgh-area-homeowners-through-1-tom-plumber",
+      "id": "f525d8b12d",
+      "title": "Idemitsu Fuels Toyota Racing Karts With 100% Hydrogen-Based E-Fuel",
+      "url": "https://fuelcellsworks.com/2026/12/14/h2/japan-s-idemitsu-supplies-hydrogen-based-synthetic-gasoline-to-entire-toyota-kart-racing-field-in-national-first",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-16T18:18:05+00:00",
-      "pub_ts": 1797445085
+      "pub_date": "2026-12-17T18:32:24+00:00",
+      "pub_ts": 1797532344
     },
     {
-      "id": "f6fe825aaf",
-      "title": "GeoPura Doubles Apprentice Intake to Develop Clean Energy Skills",
-      "url": "https://fuelcellsworks.com/2026/12/16/h2/geopura-doubles-apprentice-intake-to-develop-clean-energy-skills",
+      "id": "5e98f506aa",
+      "title": "FuelCell Energy Delivers First 8.75MW of Data Centre Fuel Cells as Annual Operating Loss Widens to $202M",
+      "url": "https://fuelcellsworks.com/2026/12/17/electrolyzer/fuelcell-energy-delivers-first-8-75mw-of-data-centre-fuel-cells-as-annual-operating-loss-widens-to-202m",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-16T17:59:23+00:00",
-      "pub_ts": 1797443963
+      "pub_date": "2026-12-17T18:16:56+00:00",
+      "pub_ts": 1797531416
     },
     {
-      "id": "97c58b0bf8",
-      "title": "Next Hydrogen and Integrated Energy & Power Solutions Sign MOU to Co-Develop Green Hydrogen Projects in Alberta",
-      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/next-hydrogen-and-integrated-energy-and-power-solutions-sign-mou-to-co-develop-green-hydrogen-projects-in-alberta",
+      "id": "077c422432",
+      "title": "Horizon Unveils C-20k Lightweight Fuel Cell System, Boosting Heavy-Lift UAV Endurance",
+      "url": "https://fuelcellsworks.com/2026/12/17/fuel-cells/horizon-unveils-c-20k-lightweight-fuel-cell-system-boosting-heavy-lift-uav-endurance",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-16T17:04:53+00:00",
-      "pub_ts": 1797440693
+      "pub_date": "2026-12-17T18:15:06+00:00",
+      "pub_ts": 1797531306
     },
     {
-      "id": "590a962a73",
-      "title": "Hydrogen Truck Hauls Freight 1,046Km Across Canadian Rockies",
-      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/hydrogen-powered-semi-truck-hauls-freight-1-046km-across-canadian-rockies-in-alberta-backed-trial",
+      "id": "eb5a367ae0",
+      "title": "Shanghai Refire Group Says Unit To Sell Four Hydrogen Fuel Cell Trucks For EUR 1.84 Million",
+      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/shanghai-refire-group-says-unit-to-sell-four-hydrogen-fuel-cell-trucks-for-eur-1-84-million",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-16T16:44:53+00:00",
-      "pub_ts": 1797439493
+      "pub_date": "2026-12-17T17:04:37+00:00",
+      "pub_ts": 1797527077
     },
     {
       "id": "cd5a92dbae",
