@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-18T04:52:03.138931+00:00",
+  "updated_at": "2026-12-19T04:43:07.187951+00:00",
   "item_count": 7,
   "items": [
     {
-      "id": "241203d277",
-      "title": "Nippon Express Introduces the First Mass-Produced Fuel Cell Heavy-Duty Truck in Japan",
-      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/nippon-express-introduces-the-first-mass-produced-fuel-cell-heavy-duty-truck-in-japan",
+      "id": "a0ad3815c0",
+      "title": "Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks",
+      "url": "https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-17T19:05:46+00:00",
-      "pub_ts": 1797534346
+      "pub_date": "2026-12-18T17:01:56+00:00",
+      "pub_ts": 1797613316
     },
     {
-      "id": "f525d8b12d",
-      "title": "Idemitsu Fuels Toyota Racing Karts With 100% Hydrogen-Based E-Fuel",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/japan-s-idemitsu-supplies-hydrogen-based-synthetic-gasoline-to-entire-toyota-kart-racing-field-in-national-first",
+      "id": "1c4d720a5e",
+      "title": "HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating",
+      "url": "https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-17T18:32:24+00:00",
-      "pub_ts": 1797532344
+      "pub_date": "2026-12-18T16:45:21+00:00",
+      "pub_ts": 1797612321
     },
     {
-      "id": "5e98f506aa",
-      "title": "FuelCell Energy Delivers First 8.75MW of Data Centre Fuel Cells as Annual Operating Loss Widens to $202M",
-      "url": "https://fuelcellsworks.com/2026/12/17/electrolyzer/fuelcell-energy-delivers-first-8-75mw-of-data-centre-fuel-cells-as-annual-operating-loss-widens-to-202m",
+      "id": "1122a4f27d",
+      "title": "Cell Impact Secures SEK 6 Million in Bridge Financing",
+      "url": "https://fuelcellsworks.com/2026/12/18/fuel-cells/cell-impact-secures-sek-6-million-in-bridge-financing",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-17T18:16:56+00:00",
-      "pub_ts": 1797531416
+      "pub_date": "2026-12-18T16:36:27+00:00",
+      "pub_ts": 1797611787
     },
     {
-      "id": "077c422432",
-      "title": "Horizon Unveils C-20k Lightweight Fuel Cell System, Boosting Heavy-Lift UAV Endurance",
-      "url": "https://fuelcellsworks.com/2026/12/17/fuel-cells/horizon-unveils-c-20k-lightweight-fuel-cell-system-boosting-heavy-lift-uav-endurance",
+      "id": "3331768c1d",
+      "title": "Germany’s Netze BW Targets 2027 Opening of €11M Gas Station Designed for Future Hydrogen Conversion",
+      "url": "https://fuelcellsworks.com/2026/12/14/h2/germany-s-netze-bw-targets-2027-opening-of-11m-gas-station-designed-for-future-hydrogen-conversion",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-17T18:15:06+00:00",
-      "pub_ts": 1797531306
+      "pub_date": "2026-12-18T16:30:50+00:00",
+      "pub_ts": 1797611450
     },
     {
-      "id": "eb5a367ae0",
-      "title": "Shanghai Refire Group Says Unit To Sell Four Hydrogen Fuel Cell Trucks For EUR 1.84 Million",
-      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/shanghai-refire-group-says-unit-to-sell-four-hydrogen-fuel-cell-trucks-for-eur-1-84-million",
+      "id": "dcf03afcd6",
+      "title": "Is Hydrogen the Answer to Renewable Power in Nunavut?",
+      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/is-hydrogen-the-answer-to-renewable-power-in-nunavut",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-17T17:04:37+00:00",
-      "pub_ts": 1797527077
+      "pub_date": "2026-12-18T16:26:55+00:00",
+      "pub_ts": 1797611215
     },
     {
       "id": "cd5a92dbae",

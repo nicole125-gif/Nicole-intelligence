@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:52:44.304451+00:00",
+  "generated_at": "2026-12-19T04:43:49.408940+00:00",
   "verticals": {
     "macro": {
       "name": "宏观经济",
@@ -8,23 +8,23 @@
     },
     "semiconductor": {
       "name": "半导体",
-      "item_count": 15,
-      "updated_at": "2026-12-18T04:51:38.885331+00:00"
+      "item_count": 14,
+      "updated_at": "2026-12-19T04:42:42.261036+00:00"
     },
     "ai_liquid_cooling": {
       "name": "AI液冷",
       "item_count": 5,
-      "updated_at": "2026-12-18T04:51:52.824974+00:00"
+      "updated_at": "2026-12-19T04:42:56.393522+00:00"
     },
     "hydrogen": {
       "name": "氢能",
       "item_count": 7,
-      "updated_at": "2026-12-18T04:52:03.138931+00:00"
+      "updated_at": "2026-12-19T04:43:07.187951+00:00"
     },
     "pharma_equipment": {
       "name": "医药设备",
       "item_count": 5,
-      "updated_at": "2026-12-18T04:52:15.505368+00:00"
+      "updated_at": "2026-12-19T04:43:19.705819+00:00"
     },
     "food_beverage": {
       "name": "食品饮料",

@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-18T04:52:15.505368+00:00",
+  "updated_at": "2026-12-19T04:43:19.705819+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "e51a12474a",
-      "title": "Lilly’s Foundayo secures EC approval in weight management, T2D",
-      "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d/",
-      "summary": "Foundayo's regulatory blessing comes as Lilly and cardiometabolic rival Novo battle it out in the oral GLP-1RA arena.",
+      "id": "91ba135e93",
+      "title": "Eisai opts for father-son succession route in new CEO appointment",
+      "url": "https://www.pharmaceutical-technology.com/news/eisai-opts-for-father-son-succession-route-in-new-ceo-appointment/",
+      "summary": "With a 23-year captaincy, Haruo Naito is one of the longest-serving CEOs in pharma today.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-17T15:59:10+00:00",
-      "pub_ts": 1797523150
+      "pub_date": "2026-12-18T15:33:03+00:00",
+      "pub_ts": 1797607983
     },
     {
-      "id": "bb8a5448a2",
-      "title": "First-in-human trials: Managing complexity in 2026",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/first-in-human-trials-managing-complexity-in-2026/",
-      "summary": "As the scientific and commercial significance of early-phase studies grows, sponsors must reconsider their approaches to protocol design, data governance, and study location.",
+      "id": "3bde5f92ed",
+      "title": "China NRDL expansion for high-cost therapies opens door to CAR-T in 2026",
+      "url": "https://www.pharmaceutical-technology.com/analyst-comment/china-nrdl-expansion/",
+      "summary": "China’s NHSA has accelerated its national reimbursement review timeframe under this year’s new guideline, issuing the 2026 NRDL and the second version of the Commercial Insurance Innovative Drug List.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-17T15:50:16+00:00",
-      "pub_ts": 1797522616
+      "pub_date": "2026-12-18T10:08:11+00:00",
+      "pub_ts": 1797588491
     },
     {
-      "id": "8e22b4c906",
-      "title": "New FDA commissioner Brenner could spell vaccine politicisation return",
-      "url": "https://www.pharmaceutical-technology.com/news/fda-commissioner-sara-brenner-vaccine-politicisation-return/",
-      "summary": "MAHA ally Brenner has held several roles across the White House the FDA and the HHS, and was previously involved in delaying the approval of Novavax’s Covid-19 vaccine.",
+      "id": "2436a868ab",
+      "title": "FDA grants breakthrough status to Dompé’s AKC therapy candidate",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-breakthrough-status-dompes/",
+      "summary": "The US FDA has granted BTD to Dompé farmaceutici’s investigational therapy, isociclosporin HCl (DFL24498 ophthalmic solution), for AKC.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-17T13:45:50+00:00",
-      "pub_ts": 1797515150
+      "pub_date": "2026-12-18T09:59:49+00:00",
+      "pub_ts": 1797587989
     },
     {
-      "id": "a053528787",
-      "title": "J&J-backed Airfield Bio launches with $285m to target COPD",
-      "url": "https://www.pharmaceutical-technology.com/news/jj-backed-airfield-bio-launches-with-285m-to-target-copd/",
-      "summary": "Airfield Bio, a “NewCo”, licensed its lead anti-inflammatory candidate from China.",
+      "id": "07efeb9fd1",
+      "title": "Novo’s next-gen obesity drug Glemway gains FDA approval",
+      "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management/",
+      "summary": "The US Food and Drug Administration (FDA) has approved Novo Nordisk's Glemway injection 2.4mg/2.4mg for chronic weight management in adults.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-17T13:37:59+00:00",
-      "pub_ts": 1797514679
+      "pub_date": "2026-12-18T09:30:18+00:00",
+      "pub_ts": 1797586218
     },
     {
-      "id": "21fa3e84e7",
-      "title": "GSK breathes new life into respiratory legacy on $1.4bn Clement takeover",
-      "url": "https://www.pharmaceutical-technology.com/news/gsk-respiratory-deal-1-4bn-clement-therapeutics-takeover/",
-      "summary": "GSK buys Clement as it hopes to bolster its pipeline and legacy in the respiratory space as key patent expirations loom.",
+      "id": "8e64236131",
+      "title": "Pharma M&A approaches record levels amid shifting market conditions",
+      "url": "https://www.pharmaceutical-technology.com/features/pharma-ma-approaches-record-levels-amid-shifting-market-conditions/",
+      "summary": "Eli Lilly’s acquisition spree and Sanofi’s megadeal fuelled pharma M&amp;A dealmaking to lofty heights in 2026.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-17T11:56:02+00:00",
-      "pub_ts": 1797508562
+      "pub_date": "2026-12-18T08:00:00+00:00",
+      "pub_ts": 1797580800
     }
   ],
   "source_success_count": 1,

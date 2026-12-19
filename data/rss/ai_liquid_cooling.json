@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-18T04:51:52.824974+00:00",
+  "updated_at": "2026-12-19T04:42:56.393522+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "142aa4a837",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产..",
-      "url": "https://mp.weixin.qq.com/s/jSq0j7xJoTi7yktp2mQdtw",
-      "summary": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产..",
+      "id": "4eddceca92",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://mp.weixin.qq.com/s/uhz9wHPvT2eS6eZm8JNabw",
+      "summary": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-18T04:51:48.273900+00:00",
-      "pub_ts": 1797569508
+      "pub_date": "2026-12-19T04:42:51.763309+00:00",
+      "pub_ts": 1797655371
     },
     {
-      "id": "4b524da899",
-      "title": "小扎新视频模型反超Seedance2.5！真就北美字节呗",
-      "url": "https://mp.weixin.qq.com/s/LwAwig4e_tTAgGrMWa2eCA",
-      "summary": "小扎新视频模型反超Seedance2.5！真就北美字节呗",
+      "id": "108f836c13",
+      "title": "AI正在推动生物工程走向可编程时代分子之心张德强@MEET2027",
+      "url": "https://mp.weixin.qq.com/s/4M0ksJ3_tqCTKSD64O3WAg",
+      "summary": "AI正在推动生物工程走向可编程时代分子之心张德强@MEET2027",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-18T04:51:48.273944+00:00",
-      "pub_ts": 1797569508
+      "pub_date": "2026-12-19T04:42:51.763356+00:00",
+      "pub_ts": 1797655371
     },
     {
-      "id": "9dd48db17e",
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "url": "https://mp.weixin.qq.com/s/Xx0mL-5yklJ8AOaV1Dyigg",
-      "summary": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "id": "6eec48df35",
+      "title": "Agent",
+      "url": "https://mp.weixin.qq.com/s/5UOUxdDSvhoMS6FBnyrC4A",
+      "summary": "Agent",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-18T04:51:48.273967+00:00",
-      "pub_ts": 1797569508
+      "pub_date": "2026-12-19T04:42:51.763379+00:00",
+      "pub_ts": 1797655371
     },
     {
-      "id": "bafa8c6976",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "url": "https://mp.weixin.qq.com/s/ngQ0ZJpOSnvhACWAB8HizQ",
-      "summary": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "id": "949b22a2f9",
+      "title": "O°C超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
+      "url": "https://mp.weixin.qq.com/s/_cRfO5G4VoaJvilUiS8NFA",
+      "summary": "O°C超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-18T04:51:48.273994+00:00",
-      "pub_ts": 1797569508
+      "pub_date": "2026-12-19T04:42:51.763399+00:00",
+      "pub_ts": 1797655371
     },
     {
-      "id": "74f9df1ff4",
-      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-      "url": "https://mp.weixin.qq.com/s/KFrwxrmEtdmX0K-J-qFS5w",
-      "summary": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+      "id": "005329737f",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "url": "https://mp.weixin.qq.com/s/2wuBaas_GmHIcbQCGfO6Pw",
+      "summary": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-18T04:51:48.274029+00:00",
-      "pub_ts": 1797569508
+      "pub_date": "2026-12-19T04:42:51.763419+00:00",
+      "pub_ts": 1797655371
     }
   ],
   "source_success_count": 1,
