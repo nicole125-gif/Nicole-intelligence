@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-19T04:42:56.393522+00:00",
+  "updated_at": "2026-12-20T04:31:29.525680+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "4eddceca92",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "url": "https://mp.weixin.qq.com/s/uhz9wHPvT2eS6eZm8JNabw",
-      "summary": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "id": "151b893ed0",
+      "title": "绷，GPT-6.3Astra学会汽修了，听声就能修。。。",
+      "url": "https://mp.weixin.qq.com/s/ZGzxcEp8DZh9-sYR-uKsBQ",
+      "summary": "绷，GPT-6.3Astra学会汽修了，听声就能修。。。",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-19T04:42:51.763309+00:00",
-      "pub_ts": 1797655371
+      "pub_date": "2026-12-20T04:31:25.399855+00:00",
+      "pub_ts": 1797741085
     },
     {
-      "id": "108f836c13",
-      "title": "AI正在推动生物工程走向可编程时代分子之心张德强@MEET2027",
-      "url": "https://mp.weixin.qq.com/s/4M0ksJ3_tqCTKSD64O3WAg",
-      "summary": "AI正在推动生物工程走向可编程时代分子之心张德强@MEET2027",
+      "id": "5261cf34a7",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "url": "https://mp.weixin.qq.com/s/XKfCFb06mhYwTIeXacFxGA",
+      "summary": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-19T04:42:51.763356+00:00",
-      "pub_ts": 1797655371
+      "pub_date": "2026-12-20T04:31:25.399896+00:00",
+      "pub_ts": 1797741085
     },
     {
-      "id": "6eec48df35",
-      "title": "Agent",
-      "url": "https://mp.weixin.qq.com/s/5UOUxdDSvhoMS6FBnyrC4A",
-      "summary": "Agent",
+      "id": "32ad3559a8",
+      "title": "万万没想到，剪映是GPT-6.3Astra的最大受益应用啊",
+      "url": "https://mp.weixin.qq.com/s/dtDEuz9iA3FvuIt8KwxlIA",
+      "summary": "万万没想到，剪映是GPT-6.3Astra的最大受益应用啊",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-19T04:42:51.763379+00:00",
-      "pub_ts": 1797655371
+      "pub_date": "2026-12-20T04:31:25.399918+00:00",
+      "pub_ts": 1797741085
     },
     {
-      "id": "949b22a2f9",
-      "title": "O°C超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
-      "url": "https://mp.weixin.qq.com/s/_cRfO5G4VoaJvilUiS8NFA",
-      "summary": "O°C超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
+      "id": "b48e41e2a1",
+      "title": "Grok“土豆姐”神级提示词，狂省40%Token",
+      "url": "https://mp.weixin.qq.com/s/h0-XPLAUGUiEe_dBbwYqZQ",
+      "summary": "Grok“土豆姐”神级提示词，狂省40%Token",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-19T04:42:51.763399+00:00",
-      "pub_ts": 1797655371
+      "pub_date": "2026-12-20T04:31:25.399939+00:00",
+      "pub_ts": 1797741085
     },
     {
-      "id": "005329737f",
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "url": "https://mp.weixin.qq.com/s/2wuBaas_GmHIcbQCGfO6Pw",
-      "summary": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "id": "fa08231abe",
+      "title": "终于，Anthropic对编程语言下手了：Rattle，为Al Coding 而生",
+      "url": "https://mp.weixin.qq.com/s/be5Lq5CZegZViIRxTwpWAA",
+      "summary": "终于，Anthropic对编程语言下手了：Rattle，为Al Coding 而生",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-19T04:42:51.763419+00:00",
-      "pub_ts": 1797655371
+      "pub_date": "2026-12-20T04:31:25.399959+00:00",
+      "pub_ts": 1797741085
     }
   ],
   "source_success_count": 1,
