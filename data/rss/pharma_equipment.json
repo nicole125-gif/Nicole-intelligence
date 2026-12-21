@@ -3,9 +3,19 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-20T04:31:53.435204+00:00",
+  "updated_at": "2026-12-21T04:58:15.743818+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "f4f84542eb",
+      "title": "Shine banks $300m to power fusion tech for isotope production",
+      "url": "https://www.pharmaceutical-technology.com/news/shine-300m-series-f-fusion-isotope-facility-build/",
+      "summary": "Shine secures this financial backing as therapeutic radiopharmaceuticals go nuclear in the oncology space.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-18T17:05:43+00:00",
+      "pub_ts": 1797613543
+    },
     {
       "id": "91ba135e93",
       "title": "Eisai opts for father-son succession route in new CEO appointment",
@@ -45,16 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-18T09:30:18+00:00",
       "pub_ts": 1797586218
-    },
-    {
-      "id": "8e64236131",
-      "title": "Pharma M&A approaches record levels amid shifting market conditions",
-      "url": "https://www.pharmaceutical-technology.com/features/pharma-ma-approaches-record-levels-amid-shifting-market-conditions/",
-      "summary": "Eli Lilly’s acquisition spree and Sanofi’s megadeal fuelled pharma M&amp;A dealmaking to lofty heights in 2026.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-18T08:00:00+00:00",
-      "pub_ts": 1797580800
     }
   ],
   "source_success_count": 1,
