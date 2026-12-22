@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-21T04:58:15.743818+00:00",
+  "updated_at": "2026-12-22T06:15:57.200048+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "f4f84542eb",
-      "title": "Shine banks $300m to power fusion tech for isotope production",
-      "url": "https://www.pharmaceutical-technology.com/news/shine-300m-series-f-fusion-isotope-facility-build/",
-      "summary": "Shine secures this financial backing as therapeutic radiopharmaceuticals go nuclear in the oncology space.",
+      "id": "b2d89ee9fa",
+      "title": "AbbVie licenses China’s Raynovent obesity assets in $2.2bn deal",
+      "url": "https://www.pharmaceutical-technology.com/news/abbvie-licenses-chinas-raynovent-obesity-assets-in-2-2bn-deal/",
+      "summary": "The deal includes a dual GLP-1/GIP receptor agonist, which is dosed once every two weeks.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-18T17:05:43+00:00",
-      "pub_ts": 1797613543
+      "pub_date": "2026-12-21T16:47:34+00:00",
+      "pub_ts": 1797871654
     },
     {
-      "id": "91ba135e93",
-      "title": "Eisai opts for father-son succession route in new CEO appointment",
-      "url": "https://www.pharmaceutical-technology.com/news/eisai-opts-for-father-son-succession-route-in-new-ceo-appointment/",
-      "summary": "With a 23-year captaincy, Haruo Naito is one of the longest-serving CEOs in pharma today.",
+      "id": "0a453a777d",
+      "title": "2027 trends shaping life science logistics",
+      "url": "https://www.pharmaceutical-technology.com/features/2027-trends-shaping-life-science-logistics/",
+      "summary": "In this contributed article, Sarah Goschy, Senior Director of North American Sales at Biocair, examines the key life sciences logistics trends expected to shape the sector in 2027.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-18T15:33:03+00:00",
-      "pub_ts": 1797607983
+      "pub_date": "2026-12-21T15:30:00+00:00",
+      "pub_ts": 1797867000
     },
     {
-      "id": "3bde5f92ed",
-      "title": "China NRDL expansion for high-cost therapies opens door to CAR-T in 2026",
-      "url": "https://www.pharmaceutical-technology.com/analyst-comment/china-nrdl-expansion/",
-      "summary": "China’s NHSA has accelerated its national reimbursement review timeframe under this year’s new guideline, issuing the 2026 NRDL and the second version of the Commercial Insurance Innovative Drug List.",
+      "id": "2ca155e28f",
+      "title": "Ipsen doubles down on ADCs through $880m Corellia deal",
+      "url": "https://www.pharmaceutical-technology.com/news/ipsen-880m-corellia-adc-deal/",
+      "summary": "Ipsen has fortified its pipeline with both oncology and rare disease assets this year, as it looks to expand its market presence.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-18T10:08:11+00:00",
-      "pub_ts": 1797588491
+      "pub_date": "2026-12-21T11:30:27+00:00",
+      "pub_ts": 1797852627
     },
     {
-      "id": "2436a868ab",
-      "title": "FDA grants breakthrough status to Dompé’s AKC therapy candidate",
-      "url": "https://www.pharmaceutical-technology.com/news/fda-breakthrough-status-dompes/",
-      "summary": "The US FDA has granted BTD to Dompé farmaceutici’s investigational therapy, isociclosporin HCl (DFL24498 ophthalmic solution), for AKC.",
+      "id": "f3e2bfb13e",
+      "title": "Oncology sector set for bumper data- and dealmaking-fuelled 2027",
+      "url": "https://www.pharmaceutical-technology.com/features/oncology-sector-set-for-bumper-data-and-dealmaking-fuelled-2027/",
+      "summary": "Oncology experts reflect on 2026, share their predictions for 2027 and outline key catalysts for the segment as another year approaches.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-18T09:59:49+00:00",
-      "pub_ts": 1797587989
+      "pub_date": "2026-12-21T11:29:05+00:00",
+      "pub_ts": 1797852545
     },
     {
-      "id": "07efeb9fd1",
-      "title": "Novo’s next-gen obesity drug Glemway gains FDA approval",
-      "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management/",
-      "summary": "The US Food and Drug Administration (FDA) has approved Novo Nordisk's Glemway injection 2.4mg/2.4mg for chronic weight management in adults.",
+      "id": "19455e82ec",
+      "title": "Beyond geographic coverage: What sponsors should evaluate in a cross-border clinical trial partner",
+      "url": "https://www.pharmaceutical-technology.com/sponsored/beyond-geographic-coverage-what-sponsors-should-evaluate-in-a-cross-border-clinical-trial-partner/",
+      "summary": "A successful cross-border outsourcing strategy takes an integrated partner with the expertise, judgement and operating model to translate global clinical development objectives into effective local delivery.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-18T09:30:18+00:00",
-      "pub_ts": 1797586218
+      "pub_date": "2026-12-21T10:42:51+00:00",
+      "pub_ts": 1797849771
     }
   ],
   "source_success_count": 1,

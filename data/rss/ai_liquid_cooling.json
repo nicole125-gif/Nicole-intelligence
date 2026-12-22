@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-21T04:57:52.754488+00:00",
+  "updated_at": "2026-12-22T06:15:34.622593+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "a9b3609b6a",
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "url": "https://mp.weixin.qq.com/s/SHsbHV6G4oANMY2-hP71Hw",
-      "summary": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "id": "4762cb766e",
+      "title": "AI圈爆火的CodingVideo，LibTV100积分一条无限玩",
+      "url": "https://mp.weixin.qq.com/s/wh1cKAV7ZNO8KMUOTAqPmA",
+      "summary": "AI圈爆火的CodingVideo，LibTV100积分一条无限玩",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-21T04:57:48.345305+00:00",
-      "pub_ts": 1797829068
+      "pub_date": "2026-12-22T06:15:30.530000+00:00",
+      "pub_ts": 1797920130
     },
     {
-      "id": "b673532759",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践IMEET2027",
-      "url": "https://mp.weixin.qq.com/s/wYDguJpHRBrKZXcGKMInBw",
-      "summary": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践IMEET2027",
+      "id": "1c3a1da13b",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型D...",
+      "url": "https://mp.weixin.qq.com/s/C3TvTY1rfhOGRyIEFuTzKQ",
+      "summary": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型D...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-21T04:57:48.345344+00:00",
-      "pub_ts": 1797829068
+      "pub_date": "2026-12-22T06:15:30.530037+00:00",
+      "pub_ts": 1797920130
     },
     {
-      "id": "b771b7a572",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "url": "https://mp.weixin.qq.com/s/adXl4SJOc9vB859eglbsXg",
-      "summary": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "id": "3e6ec6322a",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "url": "https://mp.weixin.qq.com/s/84zo6zSi-7wKJto2d-6YCQ",
+      "summary": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-21T04:57:48.345356+00:00",
-      "pub_ts": 1797829068
+      "pub_date": "2026-12-22T06:15:30.530050+00:00",
+      "pub_ts": 1797920130
     },
     {
-      "id": "3c7f7b5008",
-      "title": "端侧AI撞线前夜”已至|面壁姚远@MEET2027",
-      "url": "https://mp.weixin.qq.com/s/vk5pk9S2viQt3a9LwYx9iw",
-      "summary": "端侧AI撞线前夜”已至|面壁姚远@MEET2027",
+      "id": "7fbb3c8744",
+      "title": "「大睡理论」火到数学界！OpenAl896页攻克BSD猜想",
+      "url": "https://mp.weixin.qq.com/s/HojSsSfF2g9nJBHoBgomoA",
+      "summary": "「大睡理论」火到数学界！OpenAl896页攻克BSD猜想",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-21T04:57:48.345367+00:00",
-      "pub_ts": 1797829068
+      "pub_date": "2026-12-22T06:15:30.530062+00:00",
+      "pub_ts": 1797920130
     },
     {
-      "id": "ff01083021",
-      "title": "给灵巧手装上“触觉”，抓球、转物稳定执行！五种几何形状成功率从1....",
-      "url": "https://mp.weixin.qq.com/s/D1ir3zEj--tAPlAZkx4RDA",
-      "summary": "给灵巧手装上“触觉”，抓球、转物稳定执行！五种几何形状成功率从1....",
+      "id": "07913da1d6",
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存...",
+      "url": "https://mp.weixin.qq.com/s/Ko8gI2APGeKOVMo9OfVXDQ",
+      "summary": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-21T04:57:48.345378+00:00",
-      "pub_ts": 1797829068
+      "pub_date": "2026-12-22T06:15:30.530074+00:00",
+      "pub_ts": 1797920130
     }
   ],
   "source_success_count": 1,

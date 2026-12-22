@@ -3,81 +3,61 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-21T04:58:03.381189+00:00",
-  "item_count": 7,
+  "updated_at": "2026-12-22T06:15:44.840330+00:00",
+  "item_count": 5,
   "items": [
     {
-      "id": "a0ad3815c0",
-      "title": "Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks",
-      "url": "https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks",
+      "id": "6377fb5fa8",
+      "title": "Portland Road-Tests a Hydrogen Semi as City Weighs Fuel Cells for Its Fleet",
+      "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/portland-road-tests-a-hydrogen-semi-as-city-weighs-fuel-cells-for-its-fleet",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-18T17:01:56+00:00",
-      "pub_ts": 1797613316
+      "pub_date": "2026-12-21T17:32:45+00:00",
+      "pub_ts": 1797874365
     },
     {
-      "id": "1c4d720a5e",
-      "title": "HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating",
-      "url": "https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating",
+      "id": "f0ef8788ee",
+      "title": "Hamburg’s New Port Power Hydrogen Ready Plant Sends First District Heat Into the City Grid",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/hamburg-s-new-port-power-hydrogen-ready-plant-sends-first-district-heat-into-the-city-grid",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-18T16:45:21+00:00",
-      "pub_ts": 1797612321
+      "pub_date": "2026-12-21T17:29:23+00:00",
+      "pub_ts": 1797874163
     },
     {
-      "id": "1122a4f27d",
-      "title": "Cell Impact Secures SEK 6 Million in Bridge Financing",
-      "url": "https://fuelcellsworks.com/2026/12/18/fuel-cells/cell-impact-secures-sek-6-million-in-bridge-financing",
+      "id": "aacfedeeaf",
+      "title": "Toyota Explores Expandable Hydrogen Storage Technology in New Patent",
+      "url": "https://fuelcellsworks.com/2026/12/14/h2/toyota-explores-expandable-hydrogen-storage-technology-in-new-patent",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-18T16:36:27+00:00",
-      "pub_ts": 1797611787
+      "pub_date": "2026-12-21T17:23:43+00:00",
+      "pub_ts": 1797873823
     },
     {
-      "id": "3331768c1d",
-      "title": "Germany’s Netze BW Targets 2027 Opening of €11M Gas Station Designed for Future Hydrogen Conversion",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/germany-s-netze-bw-targets-2027-opening-of-11m-gas-station-designed-for-future-hydrogen-conversion",
+      "id": "cd235d5d72",
+      "title": "Solar Foods Secures 50MW Grid Deal for Hydrogen-Based Protein Plant",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-18T16:30:50+00:00",
-      "pub_ts": 1797611450
+      "pub_date": "2026-12-21T17:07:43+00:00",
+      "pub_ts": 1797872863
     },
     {
-      "id": "dcf03afcd6",
-      "title": "Is Hydrogen the Answer to Renewable Power in Nunavut?",
-      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/is-hydrogen-the-answer-to-renewable-power-in-nunavut",
+      "id": "6a146eab19",
+      "title": "Fuel Cell and Hydrogen News Highlights From China: Dec. 14-Dec. 18, 2026",
+      "url": "https://fuelcellsworks.com/2026/12/19/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-14-dec-18-2026",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-18T16:26:55+00:00",
-      "pub_ts": 1797611215
-    },
-    {
-      "id": "cd5a92dbae",
-      "title": "Government sets out new clear vision for UK’s hydrogen industry",
-      "url": "https://hydrogen-central.com/government-sets-out-new-clear-vision-for-uks-hydrogen-industry/",
-      "summary": "Government sets out new clear vision for UK&#8217;s hydrogen industry Britain’s industrial heartlands are set to benefit from a new, clear vision for the UK’s hydrogen industry, aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities. The government has today (15…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-12-15T15:48:18+00:00",
-      "pub_ts": 1797349698
-    },
-    {
-      "id": "fa8c884bbd",
-      "title": "Hydros Power and ProtiumTech join forces for on-demand hydrogen production & compression",
-      "url": "https://hydrogen-central.com/hydros-power-and-protiumtech-join-forces-for-on-demand-hydrogen-production-compression/",
-      "summary": "Hydros Power and ProtiumTech join forces for on-demand hydrogen production &#38; compression The project is supported by PowerUp NetZero, co-funded by the European Union, and includes a six-month testing phase at the facilities of a leading Baltic energy company. Alicante, 15 December 2026. Hydros P…",
-      "source": "Hydrogen Central",
-      "lang": "en",
-      "pub_date": "2026-12-15T14:06:33+00:00",
-      "pub_ts": 1797343593
+      "pub_date": "2026-12-21T16:45:52+00:00",
+      "pub_ts": 1797871552
     }
   ],
-  "source_success_count": 2,
+  "source_success_count": 1,
   "source_total_count": 5,
   "fetch_status": "fresh"
 }
