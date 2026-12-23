@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-22T06:15:44.840330+00:00",
+  "updated_at": "2026-12-23T05:37:38.605673+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "6377fb5fa8",
-      "title": "Portland Road-Tests a Hydrogen Semi as City Weighs Fuel Cells for Its Fleet",
-      "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/portland-road-tests-a-hydrogen-semi-as-city-weighs-fuel-cells-for-its-fleet",
+      "id": "5bbf2f0225",
+      "title": "CRRC Sifang’s Hydrogen Train Clears 59 Tests, Hits 176 Km/H With 825 Passengers",
+      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/crrc-sifang-s-hydrogen-train-clears-59-tests-hits-176-km-h-with-825-passengers",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-21T17:32:45+00:00",
-      "pub_ts": 1797874365
+      "pub_date": "2026-12-22T17:55:15+00:00",
+      "pub_ts": 1797962115
     },
     {
-      "id": "f0ef8788ee",
-      "title": "Hamburg’s New Port Power Hydrogen Ready Plant Sends First District Heat Into the City Grid",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/hamburg-s-new-port-power-hydrogen-ready-plant-sends-first-district-heat-into-the-city-grid",
+      "id": "23b2351f8a",
+      "title": "EU Drafts Rules to Count Natural Hydrogen, Ease Nuclear-Powered Hydrogen and Rework Blue and Turquoise Rules",
+      "url": "https://fuelcellsworks.com/2026/12/22/h2/eu-drafts-rules-to-count-natural-hydrogen-ease-nuclear-powered-hydrogen-and-rework-blue-and-turquoise-rules",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-21T17:29:23+00:00",
-      "pub_ts": 1797874163
+      "pub_date": "2026-12-22T17:06:22+00:00",
+      "pub_ts": 1797959182
     },
     {
-      "id": "aacfedeeaf",
-      "title": "Toyota Explores Expandable Hydrogen Storage Technology in New Patent",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/toyota-explores-expandable-hydrogen-storage-technology-in-new-patent",
+      "id": "ba1f99b998",
+      "title": "Hyundai Launches 1,130Km Elec City Low-Floor Hydrogen Regional Bus in South Korea",
+      "url": "https://fuelcellsworks.com/2026/12/22/fuel-cells/hyundai-launches-1-130km-elec-city-low-floor-hydrogen-regional-bus-in-south-korea",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-21T17:23:43+00:00",
-      "pub_ts": 1797873823
+      "pub_date": "2026-12-22T16:52:12+00:00",
+      "pub_ts": 1797958332
     },
     {
-      "id": "cd235d5d72",
-      "title": "Solar Foods Secures 50MW Grid Deal for Hydrogen-Based Protein Plant",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant",
+      "id": "0ca469e593",
+      "title": "Dutch Farm Hydrogen Pilot Targets 50 Installations After Five-Site Trial",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/dutch-farmers-launch-five-site-hydrogen-storage-trial-with-conditional-plan-to-scale-to-50",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-21T17:07:43+00:00",
-      "pub_ts": 1797872863
+      "pub_date": "2026-12-22T16:46:35+00:00",
+      "pub_ts": 1797957995
     },
     {
-      "id": "6a146eab19",
-      "title": "Fuel Cell and Hydrogen News Highlights From China: Dec. 14-Dec. 18, 2026",
-      "url": "https://fuelcellsworks.com/2026/12/19/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-14-dec-18-2026",
+      "id": "9110ce148c",
+      "title": "Hydrogen Pioneers Choose Washington for New R&D Facility",
+      "url": "https://fuelcellsworks.com/2026/12/22/electrolyzer/hydrogen-pioneers-choose-washington-for-new-r-and-d-facility",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-21T16:45:52+00:00",
-      "pub_ts": 1797871552
+      "pub_date": "2026-12-22T16:36:52+00:00",
+      "pub_ts": 1797957412
     }
   ],
   "source_success_count": 1,

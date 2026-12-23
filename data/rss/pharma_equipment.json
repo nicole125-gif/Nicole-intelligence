@@ -3,9 +3,39 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-22T06:15:57.200048+00:00",
+  "updated_at": "2026-12-23T05:37:51.027689+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "81032c8dc6",
+      "title": "AstraZeneca licenses RNA asset for up to $440m amid pipeline volatility",
+      "url": "https://www.pharmaceutical-technology.com/news/astrazeneca-licenses-rna-asset-for-up-to-440m-amid-pipeline-volatility/",
+      "summary": "Shortly before announcing its deal with SpliSense, AstraZeneca disclosed the discontinuation of an oncology programme and a Phase III lupus win.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-22T14:22:46+00:00",
+      "pub_ts": 1797949366
+    },
+    {
+      "id": "4c9887941a",
+      "title": "Salubris and cAMPfield sign $825m licence deal for oral IBD therapy",
+      "url": "https://www.pharmaceutical-technology.com/news/salubris-campfield-825m-ibd-therapy/",
+      "summary": "Salubris has granted cAMPfield an exclusive, global licence to develop and commercialise the investigational oral α4β7 integrin inhibitor, SAL0117, in a transaction valued at up to $825m.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-22T10:32:19+00:00",
+      "pub_ts": 1797935539
+    },
+    {
+      "id": "a56e6d0695",
+      "title": "Amgen partners with Soufflé in $7.1bn siRNA medicines discovery deal",
+      "url": "https://www.pharmaceutical-technology.com/news/amgen-souffle-sirna-medicines-discovery/",
+      "summary": "Amgen and Soufflé Therapeutics have entered into a multiyear research partnership and licensing agreement valued at up to $7.1bn for discovering and developing siRNA therapies across several disease targets and cell types.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-22T09:42:32+00:00",
+      "pub_ts": 1797932552
+    },
     {
       "id": "b2d89ee9fa",
       "title": "AbbVie licenses China’s Raynovent obesity assets in $2.2bn deal",
@@ -25,36 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-21T15:30:00+00:00",
       "pub_ts": 1797867000
-    },
-    {
-      "id": "2ca155e28f",
-      "title": "Ipsen doubles down on ADCs through $880m Corellia deal",
-      "url": "https://www.pharmaceutical-technology.com/news/ipsen-880m-corellia-adc-deal/",
-      "summary": "Ipsen has fortified its pipeline with both oncology and rare disease assets this year, as it looks to expand its market presence.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-21T11:30:27+00:00",
-      "pub_ts": 1797852627
-    },
-    {
-      "id": "f3e2bfb13e",
-      "title": "Oncology sector set for bumper data- and dealmaking-fuelled 2027",
-      "url": "https://www.pharmaceutical-technology.com/features/oncology-sector-set-for-bumper-data-and-dealmaking-fuelled-2027/",
-      "summary": "Oncology experts reflect on 2026, share their predictions for 2027 and outline key catalysts for the segment as another year approaches.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-21T11:29:05+00:00",
-      "pub_ts": 1797852545
-    },
-    {
-      "id": "19455e82ec",
-      "title": "Beyond geographic coverage: What sponsors should evaluate in a cross-border clinical trial partner",
-      "url": "https://www.pharmaceutical-technology.com/sponsored/beyond-geographic-coverage-what-sponsors-should-evaluate-in-a-cross-border-clinical-trial-partner/",
-      "summary": "A successful cross-border outsourcing strategy takes an integrated partner with the expertise, judgement and operating model to translate global clinical development objectives into effective local delivery.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-21T10:42:51+00:00",
-      "pub_ts": 1797849771
     }
   ],
   "source_success_count": 1,
