@@ -3,58 +3,58 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-23T05:37:51.027689+00:00",
+  "updated_at": "2026-12-24T05:40:58.409447+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "81032c8dc6",
-      "title": "AstraZeneca licenses RNA asset for up to $440m amid pipeline volatility",
-      "url": "https://www.pharmaceutical-technology.com/news/astrazeneca-licenses-rna-asset-for-up-to-440m-amid-pipeline-volatility/",
-      "summary": "Shortly before announcing its deal with SpliSense, AstraZeneca disclosed the discontinuation of an oncology programme and a Phase III lupus win.",
+      "id": "9dc5fdad0b",
+      "title": "UK’s rollercoaster VPAG clawback rate swoops unexpectedly to welcome 0% for 2027",
+      "url": "https://www.pharmaceutical-technology.com/analyst-comment/uk-rollercoaster-vpag-clawback-rate/",
+      "summary": "Under the current five-year VPAG plan, member pharma companies are required to pay clawback tax at government-set annual rates on NHS sales of eligible branded prescription medicines.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-22T14:22:46+00:00",
-      "pub_ts": 1797949366
+      "pub_date": "2026-12-23T15:23:24+00:00",
+      "pub_ts": 1798039404
     },
     {
-      "id": "4c9887941a",
-      "title": "Salubris and cAMPfield sign $825m licence deal for oral IBD therapy",
-      "url": "https://www.pharmaceutical-technology.com/news/salubris-campfield-825m-ibd-therapy/",
-      "summary": "Salubris has granted cAMPfield an exclusive, global licence to develop and commercialise the investigational oral α4β7 integrin inhibitor, SAL0117, in a transaction valued at up to $825m.",
+      "id": "ad0440817b",
+      "title": "Priority review countdown begins for Moderna and MSD’s personalised cancer vaccine",
+      "url": "https://www.pharmaceutical-technology.com/news/priority-review-countdown-begins-for-moderna-and-msds-personalised-cancer-vaccine/",
+      "summary": "Moderna and MSD’s intismeran, a highly anticipated therapy in the oncology space, has a PDUFA date of 28 June 2027.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-22T10:32:19+00:00",
-      "pub_ts": 1797935539
+      "pub_date": "2026-12-23T11:40:55+00:00",
+      "pub_ts": 1798026055
     },
     {
-      "id": "a56e6d0695",
-      "title": "Amgen partners with Soufflé in $7.1bn siRNA medicines discovery deal",
-      "url": "https://www.pharmaceutical-technology.com/news/amgen-souffle-sirna-medicines-discovery/",
-      "summary": "Amgen and Soufflé Therapeutics have entered into a multiyear research partnership and licensing agreement valued at up to $7.1bn for discovering and developing siRNA therapies across several disease targets and cell types.",
+      "id": "bebf9d487b",
+      "title": "Formation Bio signs $397.5m licensing agreement with Medivir",
+      "url": "https://www.pharmaceutical-technology.com/news/formation-bio-licensing-agreement-medivir/",
+      "summary": "Formation Bio has secured exclusive worldwide rights to develop, manufacture, and commercialise Medivir’s cathepsin K inhibitor, MIV-711, in an agreement valued at up to $397.5m.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-22T09:42:32+00:00",
-      "pub_ts": 1797932552
+      "pub_date": "2026-12-23T10:00:14+00:00",
+      "pub_ts": 1798020014
     },
     {
-      "id": "b2d89ee9fa",
-      "title": "AbbVie licenses China’s Raynovent obesity assets in $2.2bn deal",
-      "url": "https://www.pharmaceutical-technology.com/news/abbvie-licenses-chinas-raynovent-obesity-assets-in-2-2bn-deal/",
-      "summary": "The deal includes a dual GLP-1/GIP receptor agonist, which is dosed once every two weeks.",
+      "id": "dad4e63678",
+      "title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer",
+      "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/",
+      "summary": "The US FDA has granted accelerated approval to Gilead Sciences and its subsidiary Kite for Zenddmya, a CAR T-cell therapy for adults with RRMM.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-21T16:47:34+00:00",
-      "pub_ts": 1797871654
+      "pub_date": "2026-12-23T09:52:34+00:00",
+      "pub_ts": 1798019554
     },
     {
-      "id": "0a453a777d",
-      "title": "2027 trends shaping life science logistics",
-      "url": "https://www.pharmaceutical-technology.com/features/2027-trends-shaping-life-science-logistics/",
-      "summary": "In this contributed article, Sarah Goschy, Senior Director of North American Sales at Biocair, examines the key life sciences logistics trends expected to shape the sector in 2027.",
+      "id": "32d4da15b8",
+      "title": "The parallel clinical and consumer markets for GLP-1RAs",
+      "url": "https://www.pharmaceutical-technology.com/features/the-parallel-clinical-and-consumer-markets-for-glp-1ras/",
+      "summary": "Massive consumer interest in GLP-1RAs is leading drug developers to explore a consumer-oriented approach.",
       "source": "Pharmaceutical Technology",
       "lang": "en",
-      "pub_date": "2026-12-21T15:30:00+00:00",
-      "pub_ts": 1797867000
+      "pub_date": "2026-12-23T08:30:00+00:00",
+      "pub_ts": 1798014600
     }
   ],
   "source_success_count": 1,

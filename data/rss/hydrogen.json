@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-23T05:37:38.605673+00:00",
+  "updated_at": "2026-12-24T05:40:46.034417+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "5bbf2f0225",
-      "title": "CRRC Sifang’s Hydrogen Train Clears 59 Tests, Hits 176 Km/H With 825 Passengers",
-      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/crrc-sifang-s-hydrogen-train-clears-59-tests-hits-176-km-h-with-825-passengers",
+      "id": "f22eb7f297",
+      "title": "Hyundai Motor's Fuel Cell Vehicle \"Nexo\" To Be Introduced by Nihon Kotsu, Taxi Service",
+      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/nihon-kotsu-introduces-five-hydrogen-vehicles-nexo-with-zero-co-emissions-while-driving-as-taxi-vehicle",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-22T17:55:15+00:00",
-      "pub_ts": 1797962115
+      "pub_date": "2026-12-23T16:45:10+00:00",
+      "pub_ts": 1798044310
     },
     {
-      "id": "23b2351f8a",
-      "title": "EU Drafts Rules to Count Natural Hydrogen, Ease Nuclear-Powered Hydrogen and Rework Blue and Turquoise Rules",
-      "url": "https://fuelcellsworks.com/2026/12/22/h2/eu-drafts-rules-to-count-natural-hydrogen-ease-nuclear-powered-hydrogen-and-rework-blue-and-turquoise-rules",
+      "id": "1ad8cbce69",
+      "title": "Hydrogen Afloat Consortium Secures £703,000 [US$900,000] UK Grant for Hydrogen Canal Boat",
+      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/hydrogen-afloat-consortium-secures-703-000-us-900-000-uk-grant-for-hydrogen-canal-boat",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-22T17:06:22+00:00",
-      "pub_ts": 1797959182
+      "pub_date": "2026-12-23T16:21:30+00:00",
+      "pub_ts": 1798042890
     },
     {
-      "id": "ba1f99b998",
-      "title": "Hyundai Launches 1,130Km Elec City Low-Floor Hydrogen Regional Bus in South Korea",
-      "url": "https://fuelcellsworks.com/2026/12/22/fuel-cells/hyundai-launches-1-130km-elec-city-low-floor-hydrogen-regional-bus-in-south-korea",
+      "id": "8a66178246",
+      "title": "Germany Backs India’s Pudimadaka Green Ammonia Plant With a €29.97 Million Grant",
+      "url": "https://fuelcellsworks.com/2026/12/23/h2/germany-backs-india-s-pudimadaka-green-ammonia-plant-with-a-29-97-million-grant",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-22T16:52:12+00:00",
-      "pub_ts": 1797958332
+      "pub_date": "2026-12-23T16:17:55+00:00",
+      "pub_ts": 1798042675
     },
     {
-      "id": "0ca469e593",
-      "title": "Dutch Farm Hydrogen Pilot Targets 50 Installations After Five-Site Trial",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/dutch-farmers-launch-five-site-hydrogen-storage-trial-with-conditional-plan-to-scale-to-50",
+      "id": "fc63d2bb6a",
+      "title": "Uniper Successfully Completes the Sale of Its 20 Percent Stake in the OPAL Gas Pipeline to Hy24",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/uniper-successfully-completes-the-sale-of-its-20-percent-stake-in-the-opal-gas-pipeline-to-hy24",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-22T16:46:35+00:00",
-      "pub_ts": 1797957995
+      "pub_date": "2026-12-23T16:17:03+00:00",
+      "pub_ts": 1798042623
     },
     {
-      "id": "9110ce148c",
-      "title": "Hydrogen Pioneers Choose Washington for New R&D Facility",
-      "url": "https://fuelcellsworks.com/2026/12/22/electrolyzer/hydrogen-pioneers-choose-washington-for-new-r-and-d-facility",
+      "id": "e153cb2ad8",
+      "title": "FRV Pecém Green Ammonia Plant Gets Brazil Export Zone Status",
+      "url": "https://fuelcellsworks.com/2026/12/23/h2/frv-pecem-green-ammonia-plant-gets-brazil-export-zone-status",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-22T16:36:52+00:00",
-      "pub_ts": 1797957412
+      "pub_date": "2026-12-23T16:00:57+00:00",
+      "pub_ts": 1798041657
     }
   ],
   "source_success_count": 1,

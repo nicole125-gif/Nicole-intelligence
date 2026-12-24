@@ -3,68 +3,148 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2026-12-23T05:37:13.571130+00:00",
-  "item_count": 11,
+  "updated_at": "2026-12-24T05:40:21.947905+00:00",
+  "item_count": 15,
   "items": [
     {
-      "id": "c1fe335456",
-      "title": "中半协发布声明：全力支持政府采取一切必要措施",
-      "url": "https://mp.weixin.qq.com/s/GxP0PTNmtXZt0Iq4PcY6dw",
-      "summary": "中半协发布声明：全力支持政府采取一切必要措施",
+      "id": "8afded0318",
+      "title": "Q3全球晶圆代工：水涨船高，各渡其河",
+      "url": "https://mp.weixin.qq.com/s/YvvlsnwClTfM3cM0BNYV_A",
+      "summary": "Q3全球晶圆代工：水涨船高，各渡其河",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-23T05:37:09.406190+00:00",
-      "pub_ts": 1798004229
+      "pub_date": "2026-12-24T05:40:17.827509+00:00",
+      "pub_ts": 1798090817
     },
     {
-      "id": "7309509fad",
-      "title": "下行周期，手机芯片的日子如何？",
-      "url": "https://mp.weixin.qq.com/s/PLB3hr8nSgdeIW0jzCM9rQ",
-      "summary": "下行周期，手机芯片的日子如何？",
+      "id": "5ffbb64363",
+      "title": "MRAM领域，跑出一笔超10亿元C轮",
+      "url": "https://mp.weixin.qq.com/s/uUZ7JJyDJvs_3m-4TcjsWw",
+      "summary": "MRAM领域，跑出一笔超10亿元C轮",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-23T05:37:09.406231+00:00",
-      "pub_ts": 1798004229
+      "pub_date": "2026-12-24T05:40:17.827554+00:00",
+      "pub_ts": 1798090817
     },
     {
-      "id": "2bf67c079e",
-      "title": "关于MATCH法案，ASML刚刚回应",
-      "url": "https://mp.weixin.qq.com/s/pl88FtmFRozsNleR9l5A0A",
-      "summary": "关于MATCH法案，ASML刚刚回应",
+      "id": "497918c74c",
+      "title": "事关稀土，工信部印发重要通知",
+      "url": "https://mp.weixin.qq.com/s/VuvPg0OXFmUZOf4cRM-KJw",
+      "summary": "事关稀土，工信部印发重要通知",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-23T05:37:09.406248+00:00",
-      "pub_ts": 1798004229
+      "pub_date": "2026-12-24T05:40:17.827570+00:00",
+      "pub_ts": 1798090817
     },
     {
-      "id": "d98627a6d0",
-      "title": "英伟达、高通、地平线、小鹏等，4款车载ADAS芯片拆解",
-      "url": "https://mp.weixin.qq.com/s/r4ureje2wR8Bb12IdGsvbg",
-      "summary": "英伟达、高通、地平线、小鹏等，4款车载ADAS芯片拆解",
+      "id": "a46152b844",
+      "title": "全球AI服务器，2027年出货预期下调至28%",
+      "url": "https://mp.weixin.qq.com/s/IwuZQItHHReSWLQqGJFOkQ",
+      "summary": "全球AI服务器，2027年出货预期下调至28%",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-23T05:37:09.406263+00:00",
-      "pub_ts": 1798004229
+      "pub_date": "2026-12-24T05:40:17.827584+00:00",
+      "pub_ts": 1798090817
     },
     {
-      "id": "592ecaa41c",
-      "title": "探针卡零部件告急，交期拉到20周",
-      "url": "https://mp.weixin.qq.com/s/xP-ls3c8T0yUpI3-yAnE-Q",
-      "summary": "探针卡零部件告急，交期拉到20周",
+      "id": "31b58bcee0",
+      "title": "谷歌抢HBM，份额直追英伟达",
+      "url": "https://mp.weixin.qq.com/s/LlEsmKY5TJu046qyqdVsRg",
+      "summary": "谷歌抢HBM，份额直追英伟达",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-23T05:37:09.406278+00:00",
-      "pub_ts": 1798004229
+      "pub_date": "2026-12-24T05:40:17.827597+00:00",
+      "pub_ts": 1798090817
     },
     {
-      "id": "4b7aa29783",
-      "title": "产业化突围之路",
-      "url": "https://mp.weixin.qq.com/s/Wk_0E2-NY9UrDYYOpdsKuA",
-      "summary": "产业化突围之路",
+      "id": "0aa51f3308",
+      "title": "马斯克，斥资1.7万亿，抢购英伟达GPU?",
+      "url": "https://mp.weixin.qq.com/s/445UW_UB4XBYG8hCMiG-iQ",
+      "summary": "马斯克，斥资1.7万亿，抢购英伟达GPU?",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-23T05:36:58.660312+00:00",
-      "pub_ts": 1798004218
+      "pub_date": "2026-12-24T05:40:06.510940+00:00",
+      "pub_ts": 1798090806
+    },
+    {
+      "id": "6f09982b97",
+      "title": "行业首款LPDIMM，江波龙发布！",
+      "url": "https://mp.weixin.qq.com/s/ap23OmoizbMLPbsKkPDz1w",
+      "summary": "行业首款LPDIMM，江波龙发布！",
+      "source": "半导体行业观察",
+      "lang": "zh",
+      "pub_date": "2026-12-24T05:40:06.511002+00:00",
+      "pub_ts": 1798090806
+    },
+    {
+      "id": "2acf2c460e",
+      "title": "英伟达，跌落神坛?",
+      "url": "https://mp.weixin.qq.com/s/dQaIeXEnepbi8z9IREB0oA",
+      "summary": "英伟达，跌落神坛?",
+      "source": "半导体行业观察",
+      "lang": "zh",
+      "pub_date": "2026-12-24T05:40:06.511016+00:00",
+      "pub_ts": 1798090806
+    },
+    {
+      "id": "a9e4d38f19",
+      "title": "矽加重磅推出面向8&12寸碳化硅应用的三轴减薄机",
+      "url": "https://mp.weixin.qq.com/s/0BjQH8FExAt9xlt3lH4yWQ",
+      "summary": "矽加重磅推出面向8&12寸碳化硅应用的三轴减薄机",
+      "source": "半导体行业观察",
+      "lang": "zh",
+      "pub_date": "2026-12-24T05:40:06.511028+00:00",
+      "pub_ts": 1798090806
+    },
+    {
+      "id": "c003f8cbbf",
+      "title": "三星联手博通，押注方形面板封装！",
+      "url": "https://mp.weixin.qq.com/s/sAo3OWTYAQmoMohH6hlxeQ",
+      "summary": "三星联手博通，押注方形面板封装！",
+      "source": "半导体行业观察",
+      "lang": "zh",
+      "pub_date": "2026-12-24T05:40:06.511040+00:00",
+      "pub_ts": 1798090806
+    },
+    {
+      "id": "cf7143c1c8",
+      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+      "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
+      "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides.\nThe post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-23T16:04:32+00:00",
+      "pub_ts": 1798041872
+    },
+    {
+      "id": "6dbd0f3904",
+      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+      "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes.\nThe post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-23T08:01:51+00:00",
+      "pub_ts": 1798012911
+    },
+    {
+      "id": "91e2aaa7a7",
+      "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection.\nThe post Chip Industry Technical Paper Roundup…",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-23T08:01:46+00:00",
+      "pub_ts": 1798012906
+    },
+    {
+      "id": "42485ec22d",
+      "title": "Blog Review: Dec. 23",
+      "url": "https://semiengineering.com/blog-review-dec-23-2/",
+      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.\nThe post Blog Review: Dec. 23 appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-23T08:01:00+00:00",
+      "pub_ts": 1798012860
     },
     {
       "id": "814291c5a5",
@@ -75,46 +155,6 @@
       "lang": "en",
       "pub_date": "2026-12-22T08:08:11+00:00",
       "pub_ts": 1797926891
-    },
-    {
-      "id": "2aed2139fb",
-      "title": "2026 In Review: Faster Design, Harder To Trust",
-      "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-      "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. \nThe post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering.",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-22T08:05:24+00:00",
-      "pub_ts": 1797926724
-    },
-    {
-      "id": "235823abe2",
-      "title": "A Link Is Not Architecture",
-      "url": "https://semiengineering.com/a-link-is-not-architecture/",
-      "summary": "Why multi-die systems need more than die-to-die connectivity.\nThe post A Link Is Not Architecture appeared first on Semiconductor Engineering.",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-22T08:05:01+00:00",
-      "pub_ts": 1797926701
-    },
-    {
-      "id": "6b36e146d4",
-      "title": "Can AI Capture Chip Design Expertise?",
-      "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
-      "summary": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts?\nThe post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering.",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-22T08:03:10+00:00",
-      "pub_ts": 1797926590
-    },
-    {
-      "id": "4e9ad1b9f7",
-      "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
-      "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
-      "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements.\nThe post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering.",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-22T08:02:23+00:00",
-      "pub_ts": 1797926543
     }
   ],
   "source_success_count": 3,
