@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-24T05:40:35.849127+00:00",
+  "updated_at": "2026-12-25T05:29:39.531965+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "ef038797ae",
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "url": "https://mp.weixin.qq.com/s/rqbq6rpMMURfgSdUj6dY1A",
-      "summary": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "id": "cae0f66abb",
+      "title": "Transformer核心贡献者离开OpenAl，曾领导研发o1",
+      "url": "https://mp.weixin.qq.com/s/yfcGspLyiocWZRnOtQdMrA",
+      "summary": "Transformer核心贡献者离开OpenAl，曾领导研发o1",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-24T05:40:31.668538+00:00",
-      "pub_ts": 1798090831
+      "pub_date": "2026-12-25T05:29:33.400984+00:00",
+      "pub_ts": 1798176573
     },
     {
-      "id": "bdd05d682d",
-      "title": "Claude一夜开源222篇密码学研究：全独自署名，不接PR，密码学大..",
-      "url": "https://mp.weixin.qq.com/s/N1U_V4hhcr9huOqQNs_Y1g",
-      "summary": "Claude一夜开源222篇密码学研究：全独自署名，不接PR，密码学大..",
+      "id": "70e64889a2",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "url": "https://mp.weixin.qq.com/s/eOi2v7ohJzS3P2U_YO3iRg",
+      "summary": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-24T05:40:31.668580+00:00",
-      "pub_ts": 1798090831
+      "pub_date": "2026-12-25T05:29:33.401024+00:00",
+      "pub_ts": 1798176573
     },
     {
-      "id": "335d8625ee",
-      "title": "OpenAl自曝：万级Agent训练停摆6周了",
-      "url": "https://mp.weixin.qq.com/s/SSzHtxX6-GRZqHC9zHhxlQ",
-      "summary": "OpenAl自曝：万级Agent训练停摆6周了",
+      "id": "480549a707",
+      "title": "OpenAl算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "url": "https://mp.weixin.qq.com/s/lAqIDP1UrH6V4F5At9BWkQ",
+      "summary": "OpenAl算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-24T05:40:31.668594+00:00",
-      "pub_ts": 1798090831
+      "pub_date": "2026-12-25T05:29:33.401041+00:00",
+      "pub_ts": 1798176573
     },
     {
-      "id": "c72a6ba80c",
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "url": "https://mp.weixin.qq.com/s/GjPtyYKNNz9-fSj-J4fFhQ",
-      "summary": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "id": "8257aff573",
+      "title": "GPT-Ada再现Sora时刻，这不纯纯世界模型吗？？？",
+      "url": "https://mp.weixin.qq.com/s/UnlNw539nUju3u1NRklazA",
+      "summary": "GPT-Ada再现Sora时刻，这不纯纯世界模型吗？？？",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-24T05:40:31.668605+00:00",
-      "pub_ts": 1798090831
+      "pub_date": "2026-12-25T05:29:33.401056+00:00",
+      "pub_ts": 1798176573
     },
     {
-      "id": "5d81075539",
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "url": "https://mp.weixin.qq.com/s/EENXX4wGZ8PVavz6LXNEEw",
-      "summary": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "id": "1fc0a182d3",
+      "title": "患难真情：马斯克真金白银支持老黄！2500亿美元锁定英伟达1/3营收",
+      "url": "https://mp.weixin.qq.com/s/qgb8Ts1pT5Qbt0FlBvJBFw",
+      "summary": "患难真情：马斯克真金白银支持老黄！2500亿美元锁定英伟达1/3营收",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-24T05:40:31.668617+00:00",
-      "pub_ts": 1798090831
+      "pub_date": "2026-12-25T05:29:33.401070+00:00",
+      "pub_ts": 1798176573
     }
   ],
   "source_success_count": 1,

@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-24T05:40:46.034417+00:00",
+  "updated_at": "2026-12-25T05:29:50.773068+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "f22eb7f297",
-      "title": "Hyundai Motor's Fuel Cell Vehicle \"Nexo\" To Be Introduced by Nihon Kotsu, Taxi Service",
-      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/nihon-kotsu-introduces-five-hydrogen-vehicles-nexo-with-zero-co-emissions-while-driving-as-taxi-vehicle",
+      "id": "39737b7a65",
+      "title": "Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/korean-researchers-develop-titanium-nitride-coating-that-speeds-up-hydrogen-absorption-from-impure-gas-by-nearly-100-fold",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-23T16:45:10+00:00",
-      "pub_ts": 1798044310
+      "pub_date": "2026-12-24T17:37:37+00:00",
+      "pub_ts": 1798133857
     },
     {
-      "id": "1ad8cbce69",
-      "title": "Hydrogen Afloat Consortium Secures £703,000 [US$900,000] UK Grant for Hydrogen Canal Boat",
-      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/hydrogen-afloat-consortium-secures-703-000-us-900-000-uk-grant-for-hydrogen-canal-boat",
+      "id": "b8cf5c8ab0",
+      "title": "5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein",
+      "url": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-23T16:21:30+00:00",
-      "pub_ts": 1798042890
+      "pub_date": "2026-12-24T17:31:07+00:00",
+      "pub_ts": 1798133467
     },
     {
-      "id": "8a66178246",
-      "title": "Germany Backs India’s Pudimadaka Green Ammonia Plant With a €29.97 Million Grant",
-      "url": "https://fuelcellsworks.com/2026/12/23/h2/germany-backs-india-s-pudimadaka-green-ammonia-plant-with-a-29-97-million-grant",
+      "id": "bb5e1f63fb",
+      "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility",
+      "url": "https://fuelcellsworks.com/2026/12/09/electrolyzer/pulsenics-completes-stack-quality-rollout-at-europe-s-largest-soec-manufacturing-facility",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-23T16:17:55+00:00",
-      "pub_ts": 1798042675
+      "pub_date": "2026-12-24T17:16:01+00:00",
+      "pub_ts": 1798132561
     },
     {
-      "id": "fc63d2bb6a",
-      "title": "Uniper Successfully Completes the Sale of Its 20 Percent Stake in the OPAL Gas Pipeline to Hy24",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/uniper-successfully-completes-the-sale-of-its-20-percent-stake-in-the-opal-gas-pipeline-to-hy24",
+      "id": "fc4157bb4b",
+      "title": "Hydrogen Train Christened \"Burghausen\"",
+      "url": "https://fuelcellsworks.com/2026/12/23/fuel-cells/hydrogen-train-christened-burghausen",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-23T16:17:03+00:00",
-      "pub_ts": 1798042623
+      "pub_date": "2026-12-24T16:28:12+00:00",
+      "pub_ts": 1798129692
     },
     {
-      "id": "e153cb2ad8",
-      "title": "FRV Pecém Green Ammonia Plant Gets Brazil Export Zone Status",
-      "url": "https://fuelcellsworks.com/2026/12/23/h2/frv-pecem-green-ammonia-plant-gets-brazil-export-zone-status",
+      "id": "44d242baa7",
+      "title": "Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery",
+      "url": "https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-23T16:00:57+00:00",
-      "pub_ts": 1798041657
+      "pub_date": "2026-12-24T16:10:41+00:00",
+      "pub_ts": 1798128641
     }
   ],
   "source_success_count": 1,

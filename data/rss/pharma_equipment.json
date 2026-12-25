@@ -3,9 +3,19 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-24T05:40:58.409447+00:00",
+  "updated_at": "2026-12-25T05:30:03.196165+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "56066d58b0",
+      "title": "Foresee Pharmaceuticals grants Mitovera global ALDH2 rights in $478m deal",
+      "url": "https://www.pharmaceutical-technology.com/news/foresee-mitovera-aldh2-rights/",
+      "summary": "Foresee Pharmaceuticals has signed an exclusive agreement with Mitovera Therapeutics covering its ALDH2 activator programmes, including mirivadelgat, also known as FP-045, in a $478m deal.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-24T06:58:16+00:00",
+      "pub_ts": 1798095496
+    },
     {
       "id": "9dc5fdad0b",
       "title": "UK’s rollercoaster VPAG clawback rate swoops unexpectedly to welcome 0% for 2027",
@@ -45,16 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-23T09:52:34+00:00",
       "pub_ts": 1798019554
-    },
-    {
-      "id": "32d4da15b8",
-      "title": "The parallel clinical and consumer markets for GLP-1RAs",
-      "url": "https://www.pharmaceutical-technology.com/features/the-parallel-clinical-and-consumer-markets-for-glp-1ras/",
-      "summary": "Massive consumer interest in GLP-1RAs is leading drug developers to explore a consumer-oriented approach.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-23T08:30:00+00:00",
-      "pub_ts": 1798014600
     }
   ],
   "source_success_count": 1,
