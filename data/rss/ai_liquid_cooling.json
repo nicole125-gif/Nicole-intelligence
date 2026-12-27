@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-26T05:26:00.691780+00:00",
+  "updated_at": "2026-12-27T05:13:00.228894+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "39cda54941",
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "url": "https://mp.weixin.qq.com/s/f5-vZDfW2SSylrNzUQuD5Q",
-      "summary": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "id": "77a830f5f1",
+      "title": "现在，硅谷最火职业是「女巫」",
+      "url": "https://mp.weixin.qq.com/s/rRvn-SqsidT7w3XEZWgCjw",
+      "summary": "现在，硅谷最火职业是「女巫」",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-26T05:25:56.234382+00:00",
-      "pub_ts": 1798262756
+      "pub_date": "2026-12-27T05:12:53.517309+00:00",
+      "pub_ts": 1798348373
     },
     {
-      "id": "a18daebeab",
-      "title": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小...",
-      "url": "https://mp.weixin.qq.com/s/Q_Caq0bbICiHQtjwpXuBcA",
-      "summary": "Figure首次公开全球最大真机强化学习基地！400台人形机器人24小...",
+      "id": "30b4f5431c",
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "url": "https://mp.weixin.qq.com/s/KxxNw4_LLu75C9IisggYDg",
+      "summary": "旧时代密码告危，量子计算创业投资已经抢起来了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-26T05:25:56.234425+00:00",
-      "pub_ts": 1798262756
+      "pub_date": "2026-12-27T05:12:53.517350+00:00",
+      "pub_ts": 1798348373
     },
     {
-      "id": "483c5921e9",
-      "title": "推理快23%，Token还省38.7%！华为×清华给搜索Agent的上下文瘦身",
-      "url": "https://mp.weixin.qq.com/s/yf-u28qSVAredfcp9shMsA",
-      "summary": "推理快23%，Token还省38.7%！华为×清华给搜索Agent的上下文瘦身",
+      "id": "380c2358cd",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://mp.weixin.qq.com/s/DxAVQAopMAxmV1e1c0q1cA",
+      "summary": "千次才5元！DeepSeek开放图片搜索API",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-26T05:25:56.234443+00:00",
-      "pub_ts": 1798262756
+      "pub_date": "2026-12-27T05:12:53.517373+00:00",
+      "pub_ts": 1798348373
     },
     {
-      "id": "335bb366a2",
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "url": "https://mp.weixin.qq.com/s/nEEfINW203XRBOMSgOqVSA",
-      "summary": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "id": "d50deee822",
+      "title": "“2027年Al+芯会像VibeCoding一样爆发”|对话北坡",
+      "url": "https://mp.weixin.qq.com/s/-WKkOnxTkuTWn6UW3fpG5w",
+      "summary": "“2027年Al+芯会像VibeCoding一样爆发”|对话北坡",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-26T05:25:56.234459+00:00",
-      "pub_ts": 1798262756
+      "pub_date": "2026-12-27T05:12:53.517393+00:00",
+      "pub_ts": 1798348373
     },
     {
-      "id": "0bbfcc3e34",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放A...",
-      "url": "https://mp.weixin.qq.com/s/1p_et57OqT6CEP2BB9Msfw",
-      "summary": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放A...",
+      "id": "da5596dc45",
+      "title": "下一代Agent想要打开世界的大门?得需要这把钥匙！",
+      "url": "https://mp.weixin.qq.com/s/9I_5c0ueziF_OuVfR7CYyA",
+      "summary": "下一代Agent想要打开世界的大门?得需要这把钥匙！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-26T05:25:56.234475+00:00",
-      "pub_ts": 1798262756
+      "pub_date": "2026-12-27T05:12:53.517415+00:00",
+      "pub_ts": 1798348373
     }
   ],
   "source_success_count": 1,
