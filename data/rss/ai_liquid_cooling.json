@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-27T05:13:00.228894+00:00",
+  "updated_at": "2026-12-28T05:44:00.708750+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "77a830f5f1",
-      "title": "现在，硅谷最火职业是「女巫」",
-      "url": "https://mp.weixin.qq.com/s/rRvn-SqsidT7w3XEZWgCjw",
-      "summary": "现在，硅谷最火职业是「女巫」",
+      "id": "5b8973d641",
+      "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全...",
+      "url": "https://mp.weixin.qq.com/s/EMMcJwT-J40kh_ANN2nfqA",
+      "summary": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-27T05:12:53.517309+00:00",
-      "pub_ts": 1798348373
+      "pub_date": "2026-12-28T05:43:55.580696+00:00",
+      "pub_ts": 1798436635
     },
     {
-      "id": "30b4f5431c",
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "url": "https://mp.weixin.qq.com/s/KxxNw4_LLu75C9IisggYDg",
-      "summary": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "id": "c1164f5cb3",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "url": "https://mp.weixin.qq.com/s/kwQd7Wz_zSPe0W8Dm9-f9g",
+      "summary": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-27T05:12:53.517350+00:00",
-      "pub_ts": 1798348373
+      "pub_date": "2026-12-28T05:43:55.580733+00:00",
+      "pub_ts": 1798436635
     },
     {
-      "id": "380c2358cd",
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "url": "https://mp.weixin.qq.com/s/DxAVQAopMAxmV1e1c0q1cA",
-      "summary": "千次才5元！DeepSeek开放图片搜索API",
+      "id": "d9d0794af9",
+      "title": "无需训练，DeepSeek解题得分飙至90.94%！首个专为解物理题设计...",
+      "url": "https://mp.weixin.qq.com/s/E9d30tXlvgcHN4sUmN0yyQ",
+      "summary": "无需训练，DeepSeek解题得分飙至90.94%！首个专为解物理题设计...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-27T05:12:53.517373+00:00",
-      "pub_ts": 1798348373
+      "pub_date": "2026-12-28T05:43:55.580750+00:00",
+      "pub_ts": 1798436635
     },
     {
-      "id": "d50deee822",
-      "title": "“2027年Al+芯会像VibeCoding一样爆发”|对话北坡",
-      "url": "https://mp.weixin.qq.com/s/-WKkOnxTkuTWn6UW3fpG5w",
-      "summary": "“2027年Al+芯会像VibeCoding一样爆发”|对话北坡",
+      "id": "6de58cbe6d",
+      "title": "刚刚，AI解决马桶水溅屁股难题",
+      "url": "https://mp.weixin.qq.com/s/-AwByDPQaltaATOxJaj-Xw",
+      "summary": "刚刚，AI解决马桶水溅屁股难题",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-27T05:12:53.517393+00:00",
-      "pub_ts": 1798348373
+      "pub_date": "2026-12-28T05:43:55.580764+00:00",
+      "pub_ts": 1798436635
     },
     {
-      "id": "da5596dc45",
-      "title": "下一代Agent想要打开世界的大门?得需要这把钥匙！",
-      "url": "https://mp.weixin.qq.com/s/9I_5c0ueziF_OuVfR7CYyA",
-      "summary": "下一代Agent想要打开世界的大门?得需要这把钥匙！",
+      "id": "dbe6be6c09",
+      "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+      "url": "https://mp.weixin.qq.com/s/7oZ8mCKqmdE7TS3upSOP9g",
+      "summary": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-27T05:12:53.517415+00:00",
-      "pub_ts": 1798348373
+      "pub_date": "2026-12-28T05:43:55.580778+00:00",
+      "pub_ts": 1798436635
     }
   ],
   "source_success_count": 1,
