@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-28T05:44:11.875797+00:00",
+  "updated_at": "2026-12-29T06:44:08.065907+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "39737b7a65",
-      "title": "Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/korean-researchers-develop-titanium-nitride-coating-that-speeds-up-hydrogen-absorption-from-impure-gas-by-nearly-100-fold",
+      "id": "af9ed3d4f7",
+      "title": "China Hydrogen and Fuel Cell News | Weekly Roundup, 20–26 December 2026",
+      "url": "https://fuelcellsworks.com/2026/12/27/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-20-dec-26-2026",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-24T17:37:37+00:00",
-      "pub_ts": 1798133857
+      "pub_date": "2026-12-28T16:40:52+00:00",
+      "pub_ts": 1798476052
     },
     {
-      "id": "b8cf5c8ab0",
-      "title": "5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein",
-      "url": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein",
+      "id": "57a4915da4",
+      "title": "Finding the 'Right Note' To Store More Hydrogen",
+      "url": "https://fuelcellsworks.com/2026/12/28/h2/finding-the-right-note-to-store-more-hydrogen",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-24T17:31:07+00:00",
-      "pub_ts": 1798133467
+      "pub_date": "2026-12-28T16:24:27+00:00",
+      "pub_ts": 1798475067
     },
     {
-      "id": "bb5e1f63fb",
-      "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility",
-      "url": "https://fuelcellsworks.com/2026/12/09/electrolyzer/pulsenics-completes-stack-quality-rollout-at-europe-s-largest-soec-manufacturing-facility",
+      "id": "38372b26a5",
+      "title": "Northern, SEFE, GASCADE and Copenhagen Energy Islands Form the Bornholm Hydrogen Alliance to Explore a Hydrogen Value Chain From Bornholm to Germany",
+      "url": "https://fuelcellsworks.com/2026/12/26/h2/northern-sefe-gascade-and-copenhagen-energy-islands-form-the-bornholm-hydrogen-alliance-to-explore-a-hydrogen-value-chain-from-bornholm-to-germany",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-24T17:16:01+00:00",
-      "pub_ts": 1798132561
+      "pub_date": "2026-12-28T16:07:08+00:00",
+      "pub_ts": 1798474028
     },
     {
-      "id": "fc4157bb4b",
-      "title": "Hydrogen Train Christened \"Burghausen\"",
-      "url": "https://fuelcellsworks.com/2026/12/23/fuel-cells/hydrogen-train-christened-burghausen",
+      "id": "53223c5e65",
+      "title": "China Energy Establishes $52M Hydrogen Subsidiary in Inner Mongolia",
+      "url": "https://fuelcellsworks.com/2026/12/28/h2/china-energy-establishes-52m-hydrogen-subsidiary-in-inner-mongolia",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-24T16:28:12+00:00",
-      "pub_ts": 1798129692
+      "pub_date": "2026-12-28T15:55:59+00:00",
+      "pub_ts": 1798473359
     },
     {
-      "id": "44d242baa7",
-      "title": "Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery",
-      "url": "https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery",
+      "id": "ff7a2a206c",
+      "title": "Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination",
+      "url": "https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-24T16:10:41+00:00",
-      "pub_ts": 1798128641
+      "pub_date": "2026-12-28T15:39:00+00:00",
+      "pub_ts": 1798472340
     }
   ],
   "source_success_count": 1,

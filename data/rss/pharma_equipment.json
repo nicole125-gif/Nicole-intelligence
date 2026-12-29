@@ -3,9 +3,19 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-28T05:44:24.375721+00:00",
+  "updated_at": "2026-12-29T06:44:20.862033+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "5ac31fbbe6",
+      "title": "Incyte Japan wins approval for axatilimab in chronic GVHD",
+      "url": "https://www.pharmaceutical-technology.com/news/incyte-japan-approval-axatilimab-chronic-gvhd/",
+      "summary": "Japan’s Ministry of Health, Labour and Welfare has approved Incyte Biosciences Japan’s Niktimvo intravenous infusion, known generically as axatilimab, for chronic GVHD in patients who have not responded adequately to corticosteroids.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-28T07:32:11+00:00",
+      "pub_ts": 1798443131
+    },
     {
       "id": "56066d58b0",
       "title": "Foresee Pharmaceuticals grants Mitovera global ALDH2 rights in $478m deal",
@@ -45,16 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-23T10:00:14+00:00",
       "pub_ts": 1798020014
-    },
-    {
-      "id": "dad4e63678",
-      "title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer",
-      "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/",
-      "summary": "The US FDA has granted accelerated approval to Gilead Sciences and its subsidiary Kite for Zenddmya, a CAR T-cell therapy for adults with RRMM.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-23T09:52:34+00:00",
-      "pub_ts": 1798019554
     }
   ],
   "source_success_count": 1,
