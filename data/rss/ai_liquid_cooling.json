@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-29T06:43:57.137579+00:00",
+  "updated_at": "2026-12-30T05:48:36.064099+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "8791014d55",
-      "title": "刚刚，中国第一家年销百万的新势力诞生了",
-      "url": "https://mp.weixin.qq.com/s/nzCbgKYEZhYmTC_wvOCFSw",
-      "summary": "刚刚，中国第一家年销百万的新势力诞生了",
+      "id": "2b274c3b75",
+      "title": "软件已死！20年老程序员破防：明年敲下最后一行代码，手写已成寂寞",
+      "url": "https://mp.weixin.qq.com/s/3fBoHGpuYEXzwy9eUxzxxA",
+      "summary": "软件已死！20年老程序员破防：明年敲下最后一行代码，手写已成寂寞",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:52.487497+00:00",
-      "pub_ts": 1798526632
+      "pub_date": "2026-12-30T05:48:31.437909+00:00",
+      "pub_ts": 1798609711
     },
     {
-      "id": "9a063a6eb8",
-      "title": "OpenAl初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替...",
-      "url": "https://mp.weixin.qq.com/s/hRTEdK7p9bNb5u9OESRbMw",
-      "summary": "OpenAl初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替...",
+      "id": "93cb3bddd7",
+      "title": "腾讯混元VibeCoding杀向具身智能！单次成本0.5美元，2个月干..",
+      "url": "https://mp.weixin.qq.com/s/rOYm_1Bui7xz4RgJhaMUVA",
+      "summary": "腾讯混元VibeCoding杀向具身智能！单次成本0.5美元，2个月干..",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:52.487552+00:00",
-      "pub_ts": 1798526632
+      "pub_date": "2026-12-30T05:48:31.437945+00:00",
+      "pub_ts": 1798609711
     },
     {
-      "id": "e28288e586",
-      "title": "Skydive为何不用Astra？一个5B开源模型，揭开了具身智能的真正战场",
-      "url": "https://mp.weixin.qq.com/s/KnOnftOdO4KJMn938jR7sw",
-      "summary": "Skydive为何不用Astra？一个5B开源模型，揭开了具身智能的真正战场",
+      "id": "aabfd286d4",
+      "title": "大模型答题前先挑材料，答案完整度比喂全文高37%！360 找到了RA...",
+      "url": "https://mp.weixin.qq.com/s/24SErQa9sQZv7v4qoxtYPg",
+      "summary": "大模型答题前先挑材料，答案完整度比喂全文高37%！360 找到了RA...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:52.487570+00:00",
-      "pub_ts": 1798526632
+      "pub_date": "2026-12-30T05:48:31.437973+00:00",
+      "pub_ts": 1798609711
     },
     {
-      "id": "037c6ca182",
-      "title": "不是，MiniMax这么快就把Skydive搓出来了？？",
-      "url": "https://mp.weixin.qq.com/s/VX5-qcSzW6EPo0WEKXXJjA",
-      "summary": "不是，MiniMax这么快就把Skydive搓出来了？？",
+      "id": "fbc0f48d0a",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://mp.weixin.qq.com/s/NTUtZ6BSYVQG6xCdWBGe7Q",
+      "summary": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:52.487584+00:00",
-      "pub_ts": 1798526632
+      "pub_date": "2026-12-30T05:48:31.437995+00:00",
+      "pub_ts": 1798609711
     },
     {
-      "id": "8a61553edf",
-      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制...",
-      "url": "https://mp.weixin.qq.com/s/pkTlZ1ev8AVLogNI2DP_-Q",
-      "summary": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制...",
+      "id": "91ba7bdc1e",
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2 作者还质疑 Clau...",
+      "url": "https://mp.weixin.qq.com/s/3_wqPf10xLFEdKJJ6m4J1Q",
+      "summary": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2 作者还质疑 Clau...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:52.487599+00:00",
-      "pub_ts": 1798526632
+      "pub_date": "2026-12-30T05:48:31.438008+00:00",
+      "pub_ts": 1798609711
     }
   ],
   "source_success_count": 1,

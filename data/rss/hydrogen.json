@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-29T06:44:08.065907+00:00",
+  "updated_at": "2026-12-30T05:48:45.887224+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "af9ed3d4f7",
-      "title": "China Hydrogen and Fuel Cell News | Weekly Roundup, 20–26 December 2026",
-      "url": "https://fuelcellsworks.com/2026/12/27/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-20-dec-26-2026",
+      "id": "ea5971cea1",
+      "title": "Holthausen Doubles to 3.5 MW — Small Numbers, Real Hydrogen, Actual Customers",
+      "url": "https://fuelcellsworks.com/2026/12/29/electrolyzer/holthausen-doubles-to-3-5-mw-small-numbers-real-hydrogen-actual-customers",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-28T16:40:52+00:00",
-      "pub_ts": 1798476052
+      "pub_date": "2026-12-29T17:01:35+00:00",
+      "pub_ts": 1798563695
     },
     {
-      "id": "57a4915da4",
-      "title": "Finding the 'Right Note' To Store More Hydrogen",
-      "url": "https://fuelcellsworks.com/2026/12/28/h2/finding-the-right-note-to-store-more-hydrogen",
+      "id": "6f08829036",
+      "title": "Germany’s €75M HydroNet Hydrogen Project Faces Uncertainty as Funding Reportedly Expires at End of 2026",
+      "url": "https://fuelcellsworks.com/2026/12/28/h2/germany-s-75m-hydronet-hydrogen-project-faces-uncertainty-as-funding-reportedly-expires-at-end-of-2026",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-28T16:24:27+00:00",
-      "pub_ts": 1798475067
+      "pub_date": "2026-12-29T15:57:19+00:00",
+      "pub_ts": 1798559839
     },
     {
-      "id": "38372b26a5",
-      "title": "Northern, SEFE, GASCADE and Copenhagen Energy Islands Form the Bornholm Hydrogen Alliance to Explore a Hydrogen Value Chain From Bornholm to Germany",
-      "url": "https://fuelcellsworks.com/2026/12/26/h2/northern-sefe-gascade-and-copenhagen-energy-islands-form-the-bornholm-hydrogen-alliance-to-explore-a-hydrogen-value-chain-from-bornholm-to-germany",
+      "id": "df627f0419",
+      "title": "China Ships First Green Hydrogen-Based Methanol to Europe From World’s Largest Plant",
+      "url": "https://fuelcellsworks.com/2026/12/29/clean-energy/1-china-ships-first-green-methanol-to-europe-from-world-s-largest-plant",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-28T16:07:08+00:00",
-      "pub_ts": 1798474028
+      "pub_date": "2026-12-29T15:50:12+00:00",
+      "pub_ts": 1798559412
     },
     {
-      "id": "53223c5e65",
-      "title": "China Energy Establishes $52M Hydrogen Subsidiary in Inner Mongolia",
-      "url": "https://fuelcellsworks.com/2026/12/28/h2/china-energy-establishes-52m-hydrogen-subsidiary-in-inner-mongolia",
+      "id": "8151ef9bbe",
+      "title": "Salzgitter Receives Final Electrolyser Stack for 100 MW Green Hydrogen Plant",
+      "url": "https://fuelcellsworks.com/2026/12/29/electrolyzer/salzgitter-receives-final-electrolyser-stack-for-100-mw-green-hydrogen-plant",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-28T15:55:59+00:00",
-      "pub_ts": 1798473359
+      "pub_date": "2026-12-29T15:12:06+00:00",
+      "pub_ts": 1798557126
     },
     {
-      "id": "ff7a2a206c",
-      "title": "Japan’s AIST Develops Hydrogen Storage Alloy Resistant to CO₂ Contamination",
-      "url": "https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination",
+      "id": "1d4403499a",
+      "title": "First Atlas Reports Signs Contract with Maritime Drilling Ltd Nova Scotia Hydrogen Project",
+      "url": "https://fuelcellsworks.com/2026/12/29/h2/first-atlas-reports-signs-contract-with-maritime-drilling-ltd-nova-scotia-hydrogen-project",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-28T15:39:00+00:00",
-      "pub_ts": 1798472340
+      "pub_date": "2026-12-29T15:00:46+00:00",
+      "pub_ts": 1798556446
     }
   ],
   "source_success_count": 1,

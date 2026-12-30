@@ -3,108 +3,118 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2026-12-29T06:43:42.827453+00:00",
+  "updated_at": "2026-12-30T05:48:22.051745+00:00",
   "item_count": 15,
   "items": [
     {
-      "id": "490a20d5c1",
-      "title": "DRAM的时代翻页，NAND的时代开场",
-      "url": "https://mp.weixin.qq.com/s/4ElQ_E80JGweWIkLrMjcfw",
-      "summary": "DRAM的时代翻页，NAND的时代开场",
+      "id": "8fd5333799",
+      "title": "全球芯片设计企业TOP10，风起云涌",
+      "url": "https://mp.weixin.qq.com/s/vCAPDXto6EKCB1TY2fEgkw",
+      "summary": "全球芯片设计企业TOP10，风起云涌",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:38.570988+00:00",
-      "pub_ts": 1798526618
+      "pub_date": "2026-12-30T05:48:17.734527+00:00",
+      "pub_ts": 1798609697
     },
     {
-      "id": "de02ee672d",
-      "title": "从Hi3322到HiSpark，上海海思补齐轻智能终端开发链条",
-      "url": "https://mp.weixin.qq.com/s/PIBru-irR_lq906O5NF35w",
-      "summary": "从Hi3322到HiSpark，上海海思补齐轻智能终端开发链条",
+      "id": "886b93a4c7",
+      "title": "一路生光：汉骅九年，领路异质异构3D混合集成",
+      "url": "https://mp.weixin.qq.com/s/eYVcLes0bO1g2Y2gAh5GrQ",
+      "summary": "一路生光：汉骅九年，领路异质异构3D混合集成",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:38.571028+00:00",
-      "pub_ts": 1798526618
+      "pub_date": "2026-12-30T05:48:17.734566+00:00",
+      "pub_ts": 1798609697
     },
     {
-      "id": "36ddb9b0ac",
-      "title": "台积电，2027年涨价方案或已敲定",
-      "url": "https://mp.weixin.qq.com/s/8x3qgezdX4IU4UOH0L7ppA",
-      "summary": "台积电，2027年涨价方案或已敲定",
+      "id": "c39e5d7c17",
+      "title": "半导体产业大衰退，会在2028-2029年吗？",
+      "url": "https://mp.weixin.qq.com/s/sUgqzRsdv7aTYA1cOrjveQ",
+      "summary": "半导体产业大衰退，会在2028-2029年吗？",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:38.571048+00:00",
-      "pub_ts": 1798526618
+      "pub_date": "2026-12-30T05:48:17.734583+00:00",
+      "pub_ts": 1798609697
     },
     {
-      "id": "847b2fa222",
-      "title": "华硕、宏碁、微星，PC三巨头库存大增约140%",
-      "url": "https://mp.weixin.qq.com/s/xQy0mVY1o7mE5mBKCJGMkg",
-      "summary": "华硕、宏碁、微星，PC三巨头库存大增约140%",
+      "id": "c661ca54d6",
+      "title": "英特尔、三星，狂买High-NAEUV光刻机",
+      "url": "https://mp.weixin.qq.com/s/5IKdhwk31Y3i_V9f5Ot4Hg",
+      "summary": "英特尔、三星，狂买High-NAEUV光刻机",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:38.571077+00:00",
-      "pub_ts": 1798526618
+      "pub_date": "2026-12-30T05:48:17.734597+00:00",
+      "pub_ts": 1798609697
     },
     {
-      "id": "1f7ea88884",
-      "title": "2026年全球半导体设备厂商，营收预测排名Top10",
-      "url": "https://mp.weixin.qq.com/s/bjkH3GclSKuJj857CRruig",
-      "summary": "2026年全球半导体设备厂商，营收预测排名Top10",
+      "id": "1e0e24530b",
+      "title": "2027年ABF载板缺口或扩至25%",
+      "url": "https://mp.weixin.qq.com/s/DUqwe5gEzEDsKrVA3j4Wqw",
+      "summary": "2027年ABF载板缺口或扩至25%",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:38.571093+00:00",
-      "pub_ts": 1798526618
+      "pub_date": "2026-12-30T05:48:17.734609+00:00",
+      "pub_ts": 1798609697
     },
     {
-      "id": "2ecd4f9786",
-      "title": "台积电，再传涨价！",
-      "url": "https://mp.weixin.qq.com/s/440V-YVcJ3WH8PsGmOufhw",
-      "summary": "台积电，再传涨价！",
+      "id": "dfaf343f98",
+      "title": "又一巨头，豪赌3D DRAM!",
+      "url": "https://mp.weixin.qq.com/s/v2bFONtZELYjU903uoTpsQ",
+      "summary": "又一巨头，豪赌3D DRAM!",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:26.739879+00:00",
-      "pub_ts": 1798526606
+      "pub_date": "2026-12-30T05:48:09.880217+00:00",
+      "pub_ts": 1798609689
     },
     {
-      "id": "d8d17445b7",
-      "title": "替代铜互连，台积电看上新材料",
-      "url": "https://mp.weixin.qq.com/s/aoUykKk9E50ivxzGQXauMA",
-      "summary": "替代铜互连，台积电看上新材料",
+      "id": "306ae25b67",
+      "title": "闷声发大财的芯片巨头",
+      "url": "https://mp.weixin.qq.com/s/zZwMKdm3IdpAraAtWz2OXw",
+      "summary": "闷声发大财的芯片巨头",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:26.739925+00:00",
-      "pub_ts": 1798526606
+      "pub_date": "2026-12-30T05:48:09.880266+00:00",
+      "pub_ts": 1798609689
     },
     {
-      "id": "5d81858d1a",
-      "title": "DRAM市场，冲上1万亿美元！",
-      "url": "https://mp.weixin.qq.com/s/V_2k370iZ-XJ6WOs1gzrSQ",
-      "summary": "DRAM市场，冲上1万亿美元！",
+      "id": "f72e51079c",
+      "title": "1.6T光模块，捧出一家芯片巨头！",
+      "url": "https://mp.weixin.qq.com/s/JsJpq6rju5f_w-UvNspc8A",
+      "summary": "1.6T光模块，捧出一家芯片巨头！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:26.739944+00:00",
-      "pub_ts": 1798526606
+      "pub_date": "2026-12-30T05:48:09.880282+00:00",
+      "pub_ts": 1798609689
     },
     {
-      "id": "b739e6dd5d",
-      "title": "AI设计芯片，又一巨头入局",
-      "url": "https://mp.weixin.qq.com/s/9CnCXMldVqshAc4qjqQohw",
-      "summary": "AI设计芯片，又一巨头入局",
+      "id": "1adf34780e",
+      "title": "成熟制程代工涨价，高达20%！",
+      "url": "https://mp.weixin.qq.com/s/fWhwZ76b1w_oyPL2GCDcxQ",
+      "summary": "成熟制程代工涨价，高达20%！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:26.739960+00:00",
-      "pub_ts": 1798526606
+      "pub_date": "2026-12-30T05:48:09.880295+00:00",
+      "pub_ts": 1798609689
     },
     {
-      "id": "4a050e9a61",
-      "title": "GPU太耗电，模拟芯片要翻身?",
-      "url": "https://mp.weixin.qq.com/s/M-4_x-MEBct5IWih2pUXvw",
-      "summary": "GPU太耗电，模拟芯片要翻身?",
+      "id": "44a0490b22",
+      "title": "台积电资本支出，直逼900亿美元！",
+      "url": "https://mp.weixin.qq.com/s/Y0bD_vznY1P0AfQpMs5HGg",
+      "summary": "台积电资本支出，直逼900亿美元！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-29T06:43:26.739976+00:00",
-      "pub_ts": 1798526606
+      "pub_date": "2026-12-30T05:48:09.880307+00:00",
+      "pub_ts": 1798609689
+    },
+    {
+      "id": "5fe2132391",
+      "title": "Semiconductor Engineering’s Top Tech Videos",
+      "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+      "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test.\nThe post Semiconductor Engineering&#8217;s Top Tech Videos appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-29T08:01:00+00:00",
+      "pub_ts": 1798531260
     },
     {
       "id": "e9f8085100",
@@ -145,16 +155,6 @@
       "lang": "en",
       "pub_date": "2026-12-28T22:16:42+00:00",
       "pub_ts": 1798496202
-    },
-    {
-      "id": "216d326b16",
-      "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
-      "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
-      "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under con…",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-28T22:08:54+00:00",
-      "pub_ts": 1798495734
     }
   ],
   "source_success_count": 3,

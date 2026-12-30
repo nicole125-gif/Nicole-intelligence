@@ -3,9 +3,19 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-29T06:44:20.862033+00:00",
+  "updated_at": "2026-12-30T05:48:58.277585+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "82c44add65",
+      "title": "Eisai and Biogen roll out Leqembi in China",
+      "url": "https://www.pharmaceutical-technology.com/news/eisai-biogen-leqembi-china/",
+      "summary": "Eisai and Biogen have launched a subcutaneous autoinjector version of Leqembi in China as an initial therapy for early Alzheimer’s disease.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-29T06:45:01+00:00",
+      "pub_ts": 1798526701
+    },
     {
       "id": "5ac31fbbe6",
       "title": "Incyte Japan wins approval for axatilimab in chronic GVHD",
@@ -45,16 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-23T11:40:55+00:00",
       "pub_ts": 1798026055
-    },
-    {
-      "id": "bebf9d487b",
-      "title": "Formation Bio signs $397.5m licensing agreement with Medivir",
-      "url": "https://www.pharmaceutical-technology.com/news/formation-bio-licensing-agreement-medivir/",
-      "summary": "Formation Bio has secured exclusive worldwide rights to develop, manufacture, and commercialise Medivir’s cathepsin K inhibitor, MIV-711, in an agreement valued at up to $397.5m.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-23T10:00:14+00:00",
-      "pub_ts": 1798020014
     }
   ],
   "source_success_count": 1,
