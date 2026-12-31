@@ -3,9 +3,29 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-30T05:48:58.277585+00:00",
+  "updated_at": "2026-12-31T05:50:50.789813+00:00",
   "item_count": 5,
   "items": [
+    {
+      "id": "cab2b5f40e",
+      "title": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
+      "url": "https://www.pharmaceutical-technology.com/news/moderna-secures-1-3bn-reprieve-in-covid-vaccine-patent-dispute/",
+      "summary": "Arbutus and Genevant alleged in their lawsuit against Moderna that numerous patents related to LNP technology were infringed upon.",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-30T15:18:19+00:00",
+      "pub_ts": 1798643899
+    },
+    {
+      "id": "253163bcea",
+      "title": "FDA accepts Samsung Bioepis’ SB27 BLA for review",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-samsung-bioepis-sb27-bla/",
+      "summary": "The US FDA has accepted a BLA from Samsung Bioepis for SB27, an investigational biosimilar candidate referencing Keytruda (pembrolizumab).",
+      "source": "Pharmaceutical Technology",
+      "lang": "en",
+      "pub_date": "2026-12-30T08:23:25+00:00",
+      "pub_ts": 1798619005
+    },
     {
       "id": "82c44add65",
       "title": "Eisai and Biogen roll out Leqembi in China",
@@ -35,26 +55,6 @@
       "lang": "en",
       "pub_date": "2026-12-24T06:58:16+00:00",
       "pub_ts": 1798095496
-    },
-    {
-      "id": "9dc5fdad0b",
-      "title": "UK’s rollercoaster VPAG clawback rate swoops unexpectedly to welcome 0% for 2027",
-      "url": "https://www.pharmaceutical-technology.com/analyst-comment/uk-rollercoaster-vpag-clawback-rate/",
-      "summary": "Under the current five-year VPAG plan, member pharma companies are required to pay clawback tax at government-set annual rates on NHS sales of eligible branded prescription medicines.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-23T15:23:24+00:00",
-      "pub_ts": 1798039404
-    },
-    {
-      "id": "ad0440817b",
-      "title": "Priority review countdown begins for Moderna and MSD’s personalised cancer vaccine",
-      "url": "https://www.pharmaceutical-technology.com/news/priority-review-countdown-begins-for-moderna-and-msds-personalised-cancer-vaccine/",
-      "summary": "Moderna and MSD’s intismeran, a highly anticipated therapy in the oncology space, has a PDUFA date of 28 June 2027.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-23T11:40:55+00:00",
-      "pub_ts": 1798026055
     }
   ],
   "source_success_count": 1,

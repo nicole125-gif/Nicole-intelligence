@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-30T05:48:45.887224+00:00",
+  "updated_at": "2026-12-31T05:50:38.236438+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "ea5971cea1",
-      "title": "Holthausen Doubles to 3.5 MW — Small Numbers, Real Hydrogen, Actual Customers",
-      "url": "https://fuelcellsworks.com/2026/12/29/electrolyzer/holthausen-doubles-to-3-5-mw-small-numbers-real-hydrogen-actual-customers",
+      "id": "4c83db89cb",
+      "title": "China’s Baoding Takes Delivery of 120 Hydrogen Fuel Cell Sanitation Vehicles",
+      "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/china-s-baoding-takes-delivery-of-120-hydrogen-fuel-cell-sanitation-vehicles",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-29T17:01:35+00:00",
-      "pub_ts": 1798563695
+      "pub_date": "2026-12-30T18:02:43+00:00",
+      "pub_ts": 1798653763
     },
     {
-      "id": "6f08829036",
-      "title": "Germany’s €75M HydroNet Hydrogen Project Faces Uncertainty as Funding Reportedly Expires at End of 2026",
-      "url": "https://fuelcellsworks.com/2026/12/28/h2/germany-s-75m-hydronet-hydrogen-project-faces-uncertainty-as-funding-reportedly-expires-at-end-of-2026",
+      "id": "8373d48f58",
+      "title": "Omterra to Sell Hydrogen and Steam Turbine Businesses as a Single Unit",
+      "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/omterra-to-sell-hydrogen-and-steam-turbine-businesses-as-a-single-unit",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-29T15:57:19+00:00",
-      "pub_ts": 1798559839
+      "pub_date": "2026-12-30T17:41:41+00:00",
+      "pub_ts": 1798652501
     },
     {
-      "id": "df627f0419",
-      "title": "China Ships First Green Hydrogen-Based Methanol to Europe From World’s Largest Plant",
-      "url": "https://fuelcellsworks.com/2026/12/29/clean-energy/1-china-ships-first-green-methanol-to-europe-from-world-s-largest-plant",
+      "id": "73d1300bf7",
+      "title": "Germany Funds Its Offshore Hydrogen Pilot at €37.8 Million — and Quietly Shrinks It by Two-Thirds",
+      "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/germany-funds-its-offshore-hydrogen-pilot-at-37-8-million-and-quietly-shrinks-it-by-two-thirds",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-29T15:50:12+00:00",
-      "pub_ts": 1798559412
+      "pub_date": "2026-12-30T17:28:49+00:00",
+      "pub_ts": 1798651729
     },
     {
-      "id": "8151ef9bbe",
-      "title": "Salzgitter Receives Final Electrolyser Stack for 100 MW Green Hydrogen Plant",
-      "url": "https://fuelcellsworks.com/2026/12/29/electrolyzer/salzgitter-receives-final-electrolyser-stack-for-100-mw-green-hydrogen-plant",
+      "id": "f8d92f2a93",
+      "title": "FAW Jiefang Rolls Out Its First Heavy-Duty Truck with Solid-State Hydrogen Storage",
+      "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/faw-jiefang-rolls-out-its-first-heavy-duty-truck-with-solid-state-hydrogen-storage",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-29T15:12:06+00:00",
-      "pub_ts": 1798557126
+      "pub_date": "2026-12-30T16:55:15+00:00",
+      "pub_ts": 1798649715
     },
     {
-      "id": "1d4403499a",
-      "title": "First Atlas Reports Signs Contract with Maritime Drilling Ltd Nova Scotia Hydrogen Project",
-      "url": "https://fuelcellsworks.com/2026/12/29/h2/first-atlas-reports-signs-contract-with-maritime-drilling-ltd-nova-scotia-hydrogen-project",
+      "id": "46709d0080",
+      "title": "Italy’s 104-Mirror Solar Dish Uses Hydrogen-Filled Engine to Generate Electricity and Heat",
+      "url": "https://fuelcellsworks.com/2026/12/26/h2/italy-s-104-mirror-solar-dish-uses-hydrogen-filled-engine-to-generate-electricity-and-heat",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-29T15:00:46+00:00",
-      "pub_ts": 1798556446
+      "pub_date": "2026-12-30T16:40:11+00:00",
+      "pub_ts": 1798648811
     }
   ],
   "source_success_count": 1,

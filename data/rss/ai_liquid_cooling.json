@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-30T05:48:36.064099+00:00",
+  "updated_at": "2026-12-31T05:50:27.495002+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "2b274c3b75",
-      "title": "软件已死！20年老程序员破防：明年敲下最后一行代码，手写已成寂寞",
-      "url": "https://mp.weixin.qq.com/s/3fBoHGpuYEXzwy9eUxzxxA",
-      "summary": "软件已死！20年老程序员破防：明年敲下最后一行代码，手写已成寂寞",
+      "id": "b724f473ac",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "url": "https://mp.weixin.qq.com/s/xEZdQBoqNGwCAwQjfv9gsA",
+      "summary": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:31.437909+00:00",
-      "pub_ts": 1798609711
+      "pub_date": "2026-12-31T05:50:22.582284+00:00",
+      "pub_ts": 1798696222
     },
     {
-      "id": "93cb3bddd7",
-      "title": "腾讯混元VibeCoding杀向具身智能！单次成本0.5美元，2个月干..",
-      "url": "https://mp.weixin.qq.com/s/rOYm_1Bui7xz4RgJhaMUVA",
-      "summary": "腾讯混元VibeCoding杀向具身智能！单次成本0.5美元，2个月干..",
+      "id": "1f52691844",
+      "title": "中国版Skydive来了！飞机」正式发布",
+      "url": "https://mp.weixin.qq.com/s/SJ0Jy-XGEFe-LMZGwAX1GA",
+      "summary": "中国版Skydive来了！飞机」正式发布",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:31.437945+00:00",
-      "pub_ts": 1798609711
+      "pub_date": "2026-12-31T05:50:22.582314+00:00",
+      "pub_ts": 1798696222
     },
     {
-      "id": "aabfd286d4",
-      "title": "大模型答题前先挑材料，答案完整度比喂全文高37%！360 找到了RA...",
-      "url": "https://mp.weixin.qq.com/s/24SErQa9sQZv7v4qoxtYPg",
-      "summary": "大模型答题前先挑材料，答案完整度比喂全文高37%！360 找到了RA...",
+      "id": "511b9f3944",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://mp.weixin.qq.com/s/FlmU4fYcWfD1BPtc5935ig",
+      "summary": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:31.437973+00:00",
-      "pub_ts": 1798609711
+      "pub_date": "2026-12-31T05:50:22.582326+00:00",
+      "pub_ts": 1798696222
     },
     {
-      "id": "fbc0f48d0a",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "url": "https://mp.weixin.qq.com/s/NTUtZ6BSYVQG6xCdWBGe7Q",
-      "summary": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "id": "5507a3a1d2",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "url": "https://mp.weixin.qq.com/s/GNegNftLG_tE4i-7w7BEcw",
+      "summary": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:31.437995+00:00",
-      "pub_ts": 1798609711
+      "pub_date": "2026-12-31T05:50:22.582338+00:00",
+      "pub_ts": 1798696222
     },
     {
-      "id": "91ba7bdc1e",
-      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2 作者还质疑 Clau...",
-      "url": "https://mp.weixin.qq.com/s/3_wqPf10xLFEdKJJ6m4J1Q",
-      "summary": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2 作者还质疑 Clau...",
+      "id": "ed273eef48",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "url": "https://mp.weixin.qq.com/s/M5MVxLbNuls8IPRC_q9SUA",
+      "summary": "国产GPU高光时刻：这片晶圆，纯国产的！",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:31.438008+00:00",
-      "pub_ts": 1798609711
+      "pub_date": "2026-12-31T05:50:22.582358+00:00",
+      "pub_ts": 1798696222
     }
   ],
   "source_success_count": 1,

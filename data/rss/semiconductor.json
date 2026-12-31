@@ -3,108 +3,118 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2026-12-30T05:48:22.051745+00:00",
+  "updated_at": "2026-12-31T05:50:12.742957+00:00",
   "item_count": 15,
   "items": [
     {
-      "id": "8fd5333799",
-      "title": "全球芯片设计企业TOP10，风起云涌",
-      "url": "https://mp.weixin.qq.com/s/vCAPDXto6EKCB1TY2fEgkw",
-      "summary": "全球芯片设计企业TOP10，风起云涌",
+      "id": "e43de44849",
+      "title": "SK海力士计划70亿美元采购阿斯麦光刻设备",
+      "url": "https://mp.weixin.qq.com/s/VNMGLEa2ZoilGTWrazIF5g",
+      "summary": "SK海力士计划70亿美元采购阿斯麦光刻设备",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:17.734527+00:00",
-      "pub_ts": 1798609697
+      "pub_date": "2026-12-31T05:50:08.641000+00:00",
+      "pub_ts": 1798696208
     },
     {
-      "id": "886b93a4c7",
-      "title": "一路生光：汉骅九年，领路异质异构3D混合集成",
-      "url": "https://mp.weixin.qq.com/s/eYVcLes0bO1g2Y2gAh5GrQ",
-      "summary": "一路生光：汉骅九年，领路异质异构3D混合集成",
+      "id": "ef6e1a7351",
+      "title": "摩尔线程，翻过“庐山”",
+      "url": "https://mp.weixin.qq.com/s/w8T4w1posBvJu-mvksn1zg",
+      "summary": "摩尔线程，翻过“庐山”",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:17.734566+00:00",
-      "pub_ts": 1798609697
+      "pub_date": "2026-12-31T05:50:08.641033+00:00",
+      "pub_ts": 1798696208
     },
     {
-      "id": "c39e5d7c17",
-      "title": "半导体产业大衰退，会在2028-2029年吗？",
-      "url": "https://mp.weixin.qq.com/s/sUgqzRsdv7aTYA1cOrjveQ",
-      "summary": "半导体产业大衰退，会在2028-2029年吗？",
+      "id": "6928c979f8",
+      "title": "不用TSV，DRAM立起来堆：新型内存对标HBM4E",
+      "url": "https://mp.weixin.qq.com/s/qX_q3YJSOKhrlhuDUc76SQ",
+      "summary": "不用TSV，DRAM立起来堆：新型内存对标HBM4E",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:17.734583+00:00",
-      "pub_ts": 1798609697
+      "pub_date": "2026-12-31T05:50:08.641048+00:00",
+      "pub_ts": 1798696208
     },
     {
-      "id": "c661ca54d6",
-      "title": "英特尔、三星，狂买High-NAEUV光刻机",
-      "url": "https://mp.weixin.qq.com/s/5IKdhwk31Y3i_V9f5Ot4Hg",
-      "summary": "英特尔、三星，狂买High-NAEUV光刻机",
+      "id": "8bba6122f4",
+      "title": "中科蓝讯：明年将推出双核RISC-V高算力芯片",
+      "url": "https://mp.weixin.qq.com/s/1MYMDi6ZoKoqAxXSVis99g",
+      "summary": "中科蓝讯：明年将推出双核RISC-V高算力芯片",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:17.734597+00:00",
-      "pub_ts": 1798609697
+      "pub_date": "2026-12-31T05:50:08.641062+00:00",
+      "pub_ts": 1798696208
     },
     {
-      "id": "1e0e24530b",
-      "title": "2027年ABF载板缺口或扩至25%",
-      "url": "https://mp.weixin.qq.com/s/DUqwe5gEzEDsKrVA3j4Wqw",
-      "summary": "2027年ABF载板缺口或扩至25%",
+      "id": "a4a77a9147",
+      "title": "High-NA EUV制备，18nm钉互连完成电学验证",
+      "url": "https://mp.weixin.qq.com/s/CVCA87xOAq3bfVkjvxlmAg",
+      "summary": "High-NA EUV制备，18nm钉互连完成电学验证",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:17.734609+00:00",
-      "pub_ts": 1798609697
+      "pub_date": "2026-12-31T05:50:08.641074+00:00",
+      "pub_ts": 1798696208
     },
     {
-      "id": "dfaf343f98",
-      "title": "又一巨头，豪赌3D DRAM!",
-      "url": "https://mp.weixin.qq.com/s/v2bFONtZELYjU903uoTpsQ",
-      "summary": "又一巨头，豪赌3D DRAM!",
+      "id": "b61bf55fb1",
+      "title": "巨头砸535亿，扫货DUV光刻机",
+      "url": "https://mp.weixin.qq.com/s/BmBFQQyKp4bSCGXddMXk_A",
+      "summary": "巨头砸535亿，扫货DUV光刻机",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:09.880217+00:00",
-      "pub_ts": 1798609689
+      "pub_date": "2026-12-31T05:49:57.418693+00:00",
+      "pub_ts": 1798696197
     },
     {
-      "id": "306ae25b67",
-      "title": "闷声发大财的芯片巨头",
-      "url": "https://mp.weixin.qq.com/s/zZwMKdm3IdpAraAtWz2OXw",
-      "summary": "闷声发大财的芯片巨头",
+      "id": "328db4148a",
+      "title": "国产端侧AI芯片细分冠军，上市！",
+      "url": "https://mp.weixin.qq.com/s/eP9flZA67M1aI_jpXNOQAg",
+      "summary": "国产端侧AI芯片细分冠军，上市！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:09.880266+00:00",
-      "pub_ts": 1798609689
+      "pub_date": "2026-12-31T05:49:57.418729+00:00",
+      "pub_ts": 1798696197
     },
     {
-      "id": "f72e51079c",
-      "title": "1.6T光模块，捧出一家芯片巨头！",
-      "url": "https://mp.weixin.qq.com/s/JsJpq6rju5f_w-UvNspc8A",
-      "summary": "1.6T光模块，捧出一家芯片巨头！",
+      "id": "15b9b6a597",
+      "title": "都盯上了光芯片！",
+      "url": "https://mp.weixin.qq.com/s/GDbkWPdLkjen_OxUZIZp2A",
+      "summary": "都盯上了光芯片！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:09.880282+00:00",
-      "pub_ts": 1798609689
+      "pub_date": "2026-12-31T05:49:57.418743+00:00",
+      "pub_ts": 1798696197
     },
     {
-      "id": "1adf34780e",
-      "title": "成熟制程代工涨价，高达20%！",
-      "url": "https://mp.weixin.qq.com/s/fWhwZ76b1w_oyPL2GCDcxQ",
-      "summary": "成熟制程代工涨价，高达20%！",
+      "id": "5bc985b7c3",
+      "title": "全球芯片巨头，疯狂建厂！",
+      "url": "https://mp.weixin.qq.com/s/X6y967-ec8yJ2AMtlDy1ag",
+      "summary": "全球芯片巨头，疯狂建厂！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:09.880295+00:00",
-      "pub_ts": 1798609689
+      "pub_date": "2026-12-31T05:49:57.418755+00:00",
+      "pub_ts": 1798696197
     },
     {
-      "id": "44a0490b22",
-      "title": "台积电资本支出，直逼900亿美元！",
-      "url": "https://mp.weixin.qq.com/s/Y0bD_vznY1P0AfQpMs5HGg",
-      "summary": "台积电资本支出，直逼900亿美元！",
+      "id": "133a62df09",
+      "title": "先进封装，被重塑",
+      "url": "https://mp.weixin.qq.com/s/3X7E95porS8uHne90SC77Q",
+      "summary": "先进封装，被重塑",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-30T05:48:09.880307+00:00",
-      "pub_ts": 1798609689
+      "pub_date": "2026-12-31T05:49:57.418765+00:00",
+      "pub_ts": 1798696197
+    },
+    {
+      "id": "42a2a4a122",
+      "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+      "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
+      "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027.\nThe post What This Year&#8217;s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-30T08:01:20+00:00",
+      "pub_ts": 1798617680
     },
     {
       "id": "5fe2132391",
@@ -145,16 +155,6 @@
       "lang": "en",
       "pub_date": "2026-12-28T22:22:59+00:00",
       "pub_ts": 1798496579
-    },
-    {
-      "id": "8cf3742fc2",
-      "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
-      "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
-      "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer syst…",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-28T22:16:42+00:00",
-      "pub_ts": 1798496202
     }
   ],
   "source_success_count": 3,
