@@ -3,108 +3,118 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2026-12-31T05:50:12.742957+00:00",
+  "updated_at": "2027-01-01T06:12:08.453945+00:00",
   "item_count": 15,
   "items": [
     {
-      "id": "e43de44849",
-      "title": "SK海力士计划70亿美元采购阿斯麦光刻设备",
-      "url": "https://mp.weixin.qq.com/s/VNMGLEa2ZoilGTWrazIF5g",
-      "summary": "SK海力士计划70亿美元采购阿斯麦光刻设备",
+      "id": "9b2d61d103",
+      "title": "2026年终盘点：存储度过了怎样史诗般的一年",
+      "url": "https://mp.weixin.qq.com/s/7vw5erfWEuQgtBxS94QBXw",
+      "summary": "2026年终盘点：存储度过了怎样史诗般的一年",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:08.641000+00:00",
-      "pub_ts": 1798696208
+      "pub_date": "2027-01-01T06:12:04.015907+00:00",
+      "pub_ts": 1798783924
     },
     {
-      "id": "ef6e1a7351",
-      "title": "摩尔线程，翻过“庐山”",
-      "url": "https://mp.weixin.qq.com/s/w8T4w1posBvJu-mvksn1zg",
-      "summary": "摩尔线程，翻过“庐山”",
+      "id": "48c46dd34e",
+      "title": "工信部：中国芯片设计收入大增23.2%",
+      "url": "https://mp.weixin.qq.com/s/Jl0yoL1Z1VSVH31vVRmb2g",
+      "summary": "工信部：中国芯片设计收入大增23.2%",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:08.641033+00:00",
-      "pub_ts": 1798696208
+      "pub_date": "2027-01-01T06:12:04.015953+00:00",
+      "pub_ts": 1798783924
     },
     {
-      "id": "6928c979f8",
-      "title": "不用TSV，DRAM立起来堆：新型内存对标HBM4E",
-      "url": "https://mp.weixin.qq.com/s/qX_q3YJSOKhrlhuDUc76SQ",
-      "summary": "不用TSV，DRAM立起来堆：新型内存对标HBM4E",
+      "id": "44a0aced8a",
+      "title": "AWS上调B200预订价，涨幅约10%",
+      "url": "https://mp.weixin.qq.com/s/7MhnLUwGDIesxNLQK3pLlw",
+      "summary": "AWS上调B200预订价，涨幅约10%",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:08.641048+00:00",
-      "pub_ts": 1798696208
+      "pub_date": "2027-01-01T06:12:04.015981+00:00",
+      "pub_ts": 1798783924
     },
     {
-      "id": "8bba6122f4",
-      "title": "中科蓝讯：明年将推出双核RISC-V高算力芯片",
-      "url": "https://mp.weixin.qq.com/s/1MYMDi6ZoKoqAxXSVis99g",
-      "summary": "中科蓝讯：明年将推出双核RISC-V高算力芯片",
+      "id": "cdd278f6ba",
+      "title": "1.6T光模块成本上升，下一代产品或涨价",
+      "url": "https://mp.weixin.qq.com/s/N_6xDe2kw7kOJbOtJy4ztA",
+      "summary": "1.6T光模块成本上升，下一代产品或涨价",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:08.641062+00:00",
-      "pub_ts": 1798696208
+      "pub_date": "2027-01-01T06:12:04.016005+00:00",
+      "pub_ts": 1798783924
     },
     {
-      "id": "a4a77a9147",
-      "title": "High-NA EUV制备，18nm钉互连完成电学验证",
-      "url": "https://mp.weixin.qq.com/s/CVCA87xOAq3bfVkjvxlmAg",
-      "summary": "High-NA EUV制备，18nm钉互连完成电学验证",
+      "id": "bfbabc4cd4",
+      "title": "DRAM流量降99.6%，GPNPU来了",
+      "url": "https://mp.weixin.qq.com/s/qZuLyYNCmsEdJD1dzOVCgw",
+      "summary": "DRAM流量降99.6%，GPNPU来了",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:08.641074+00:00",
-      "pub_ts": 1798696208
+      "pub_date": "2027-01-01T06:12:04.016028+00:00",
+      "pub_ts": 1798783924
     },
     {
-      "id": "b61bf55fb1",
-      "title": "巨头砸535亿，扫货DUV光刻机",
-      "url": "https://mp.weixin.qq.com/s/BmBFQQyKp4bSCGXddMXk_A",
-      "summary": "巨头砸535亿，扫货DUV光刻机",
+      "id": "a5bc62ecae",
+      "title": "集创北方，冲刺科创板，拟募资50亿元",
+      "url": "https://mp.weixin.qq.com/s/5y1TLROIlgk71l4RYuJOLg",
+      "summary": "集创北方，冲刺科创板，拟募资50亿元",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:49:57.418693+00:00",
-      "pub_ts": 1798696197
+      "pub_date": "2027-01-01T06:11:52.711872+00:00",
+      "pub_ts": 1798783912
     },
     {
-      "id": "328db4148a",
-      "title": "国产端侧AI芯片细分冠军，上市！",
-      "url": "https://mp.weixin.qq.com/s/eP9flZA67M1aI_jpXNOQAg",
-      "summary": "国产端侧AI芯片细分冠军，上市！",
+      "id": "a1e51fe7ce",
+      "title": "长江存储上市，最新进展！",
+      "url": "https://mp.weixin.qq.com/s/nbnoEmDtTg42l5eORBwZdA",
+      "summary": "长江存储上市，最新进展！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:49:57.418729+00:00",
-      "pub_ts": 1798696197
+      "pub_date": "2027-01-01T06:11:52.711932+00:00",
+      "pub_ts": 1798783912
     },
     {
-      "id": "15b9b6a597",
-      "title": "都盯上了光芯片！",
-      "url": "https://mp.weixin.qq.com/s/GDbkWPdLkjen_OxUZIZp2A",
-      "summary": "都盯上了光芯片！",
+      "id": "c9d12e9803",
+      "title": "存力焕新，共启新篇|佰维存储董事长、总经理孙成思2027年新年致辞",
+      "url": "https://mp.weixin.qq.com/s/rR4Zf9q6n0t-YxMmpHkqbQ",
+      "summary": "存力焕新，共启新篇|佰维存储董事长、总经理孙成思2027年新年致辞",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:49:57.418743+00:00",
-      "pub_ts": 1798696197
+      "pub_date": "2027-01-01T06:11:52.711959+00:00",
+      "pub_ts": 1798783912
     },
     {
-      "id": "5bc985b7c3",
-      "title": "全球芯片巨头，疯狂建厂！",
-      "url": "https://mp.weixin.qq.com/s/X6y967-ec8yJ2AMtlDy1ag",
-      "summary": "全球芯片巨头，疯狂建厂！",
+      "id": "961800f261",
+      "title": "28000MB/s！德明利PCle6.0 SSD即将亮相CES 2027!",
+      "url": "https://mp.weixin.qq.com/s/-f5KyUtLOam9xdkFN0ewAw",
+      "summary": "28000MB/s！德明利PCle6.0 SSD即将亮相CES 2027!",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:49:57.418755+00:00",
-      "pub_ts": 1798696197
+      "pub_date": "2027-01-01T06:11:52.711981+00:00",
+      "pub_ts": 1798783912
     },
     {
-      "id": "133a62df09",
-      "title": "先进封装，被重塑",
-      "url": "https://mp.weixin.qq.com/s/3X7E95porS8uHne90SC77Q",
-      "summary": "先进封装，被重塑",
+      "id": "63876b46ec",
+      "title": "OpenAl，不排除自建晶圆厂",
+      "url": "https://mp.weixin.qq.com/s/XbD2hD9UQ9VrcTnu3a3FbA",
+      "summary": "OpenAl，不排除自建晶圆厂",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:49:57.418765+00:00",
-      "pub_ts": 1798696197
+      "pub_date": "2027-01-01T06:11:52.712002+00:00",
+      "pub_ts": 1798783912
+    },
+    {
+      "id": "e41c5d837d",
+      "title": "Chip Industry Two Weeks In Review",
+      "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+      "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum.\nThe post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
+      "source": "Semiconductor Engineering",
+      "lang": "en",
+      "pub_date": "2026-12-31T08:01:40+00:00",
+      "pub_ts": 1798704100
     },
     {
       "id": "42a2a4a122",
@@ -145,16 +155,6 @@
       "lang": "en",
       "pub_date": "2026-12-28T22:32:18+00:00",
       "pub_ts": 1798497138
-    },
-    {
-      "id": "a46bd53b70",
-      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
-      "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
-      "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia…",
-      "source": "Semiconductor Engineering",
-      "lang": "en",
-      "pub_date": "2026-12-28T22:22:59+00:00",
-      "pub_ts": 1798496579
     }
   ],
   "source_success_count": 3,

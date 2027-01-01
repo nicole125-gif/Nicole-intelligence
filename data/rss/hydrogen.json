@@ -3,58 +3,58 @@
   "vertical_name": "氢能",
   "vertical_en": "Hydrogen Energy",
   "color": "#ffd700",
-  "updated_at": "2026-12-31T05:50:38.236438+00:00",
+  "updated_at": "2027-01-01T06:12:33.527701+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "4c83db89cb",
-      "title": "China’s Baoding Takes Delivery of 120 Hydrogen Fuel Cell Sanitation Vehicles",
-      "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/china-s-baoding-takes-delivery-of-120-hydrogen-fuel-cell-sanitation-vehicles",
+      "id": "53e8587164",
+      "title": "Stories that Defined Hydrogen in 2026",
+      "url": "https://fuelcellsworks.com/2026/12/28/clean-technology/stories-that-defined-hydrogen-in-2026",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-30T18:02:43+00:00",
-      "pub_ts": 1798653763
+      "pub_date": "2026-12-31T16:56:24+00:00",
+      "pub_ts": 1798736184
     },
     {
-      "id": "8373d48f58",
-      "title": "Omterra to Sell Hydrogen and Steam Turbine Businesses as a Single Unit",
-      "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/omterra-to-sell-hydrogen-and-steam-turbine-businesses-as-a-single-unit",
+      "id": "4f48a1cb1e",
+      "title": "Clean Planet to Expand and Relocate Its Quantum Hydrogen Energy  Development Facility to Shin-Yokohama",
+      "url": "https://fuelcellsworks.com/2026/12/31/electrolyzer/clean-planet-to-expand-and-relocate-its-quantum-hydrogen-energy-development-facility-to-shin-yokohama",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-30T17:41:41+00:00",
-      "pub_ts": 1798652501
+      "pub_date": "2026-12-31T16:47:53+00:00",
+      "pub_ts": 1798735673
     },
     {
-      "id": "73d1300bf7",
-      "title": "Germany Funds Its Offshore Hydrogen Pilot at €37.8 Million — and Quietly Shrinks It by Two-Thirds",
-      "url": "https://fuelcellsworks.com/2026/12/30/electrolyzer/germany-funds-its-offshore-hydrogen-pilot-at-37-8-million-and-quietly-shrinks-it-by-two-thirds",
+      "id": "c64a3f0bf8",
+      "title": "Seongnam Finishes Converting Its Official Bus Fleet to Hydrogen",
+      "url": "https://fuelcellsworks.com/2026/12/29/fuel-cells/seongnam-finishes-converting-its-official-bus-fleet-to-hydrogen",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-30T17:28:49+00:00",
-      "pub_ts": 1798651729
+      "pub_date": "2026-12-31T16:40:09+00:00",
+      "pub_ts": 1798735209
     },
     {
-      "id": "f8d92f2a93",
-      "title": "FAW Jiefang Rolls Out Its First Heavy-Duty Truck with Solid-State Hydrogen Storage",
-      "url": "https://fuelcellsworks.com/2026/12/30/fuel-cells/faw-jiefang-rolls-out-its-first-heavy-duty-truck-with-solid-state-hydrogen-storage",
+      "id": "92cee28939",
+      "title": "Coloured Ties Acquires Saskatchewan Hydrogen and Helium Permits and Announces Board Changes",
+      "url": "https://fuelcellsworks.com/2026/12/30/h2/coloured-ties-acquires-saskatchewan-hydrogen-and-helium-permits-and-announces-board-changes",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-30T16:55:15+00:00",
-      "pub_ts": 1798649715
+      "pub_date": "2026-12-31T16:14:28+00:00",
+      "pub_ts": 1798733668
     },
     {
-      "id": "46709d0080",
-      "title": "Italy’s 104-Mirror Solar Dish Uses Hydrogen-Filled Engine to Generate Electricity and Heat",
-      "url": "https://fuelcellsworks.com/2026/12/26/h2/italy-s-104-mirror-solar-dish-uses-hydrogen-filled-engine-to-generate-electricity-and-heat",
+      "id": "036307eb1a",
+      "title": "Vallée Sud Puts First of 27 Hydrogen Refuse Trucks Into Service South of Paris",
+      "url": "https://fuelcellsworks.com/2026/12/30/h2/vallee-sud-puts-first-of-27-hydrogen-refuse-trucks-into-service-south-of-paris",
       "summary": "",
       "source": "Fuel Cells Works",
       "lang": "en",
-      "pub_date": "2026-12-30T16:40:11+00:00",
-      "pub_ts": 1798648811
+      "pub_date": "2026-12-31T16:06:56+00:00",
+      "pub_ts": 1798733216
     }
   ],
   "source_success_count": 1,

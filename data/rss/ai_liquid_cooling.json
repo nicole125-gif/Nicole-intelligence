@@ -3,58 +3,58 @@
   "vertical_name": "AI液冷",
   "vertical_en": "AI Liquid Cooling",
   "color": "#00ff88",
-  "updated_at": "2026-12-31T05:50:27.495002+00:00",
+  "updated_at": "2027-01-01T06:12:22.905941+00:00",
   "item_count": 5,
   "items": [
     {
-      "id": "b724f473ac",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "url": "https://mp.weixin.qq.com/s/xEZdQBoqNGwCAwQjfv9gsA",
-      "summary": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "id": "2bf5f587ae",
+      "title": "这年头具身大模型的就业面，属实有点广了啊...",
+      "url": "https://mp.weixin.qq.com/s/xgZpS9MtK2LJb8Y4PjntGA",
+      "summary": "这年头具身大模型的就业面，属实有点广了啊...",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:22.582284+00:00",
-      "pub_ts": 1798696222
+      "pub_date": "2027-01-01T06:12:17.790606+00:00",
+      "pub_ts": 1798783937
     },
     {
-      "id": "1f52691844",
-      "title": "中国版Skydive来了！飞机」正式发布",
-      "url": "https://mp.weixin.qq.com/s/SJ0Jy-XGEFe-LMZGwAX1GA",
-      "summary": "中国版Skydive来了！飞机」正式发布",
+      "id": "d7053deb2d",
+      "title": "不愧是国模生图第一！实测阿里Qwen-lmage-3.5",
+      "url": "https://mp.weixin.qq.com/s/NVBeoWyCj93p1Ma25rXf2w",
+      "summary": "不愧是国模生图第一！实测阿里Qwen-lmage-3.5",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:22.582314+00:00",
-      "pub_ts": 1798696222
+      "pub_date": "2027-01-01T06:12:17.790651+00:00",
+      "pub_ts": 1798783937
     },
     {
-      "id": "511b9f3944",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "url": "https://mp.weixin.qq.com/s/FlmU4fYcWfD1BPtc5935ig",
-      "summary": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "id": "5d9f47ba52",
+      "title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师",
+      "url": "https://mp.weixin.qq.com/s/yL8PY2hH8RgAQWovgWNkvA",
+      "summary": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:22.582326+00:00",
-      "pub_ts": 1798696222
+      "pub_date": "2027-01-01T06:12:17.790674+00:00",
+      "pub_ts": 1798783937
     },
     {
-      "id": "5507a3a1d2",
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "url": "https://mp.weixin.qq.com/s/GNegNftLG_tE4i-7w7BEcw",
-      "summary": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "id": "c7b131ca82",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "url": "https://mp.weixin.qq.com/s/q2fjiWL6_ESVVLUycwL8BQ",
+      "summary": "清华三兄弟：Skydive还需要更本质的创新",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:22.582338+00:00",
-      "pub_ts": 1798696222
+      "pub_date": "2027-01-01T06:12:17.790695+00:00",
+      "pub_ts": 1798783937
     },
     {
-      "id": "ed273eef48",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "url": "https://mp.weixin.qq.com/s/M5MVxLbNuls8IPRC_q9SUA",
-      "summary": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "id": "e37a1b0353",
+      "title": "信誉全无！Anthropic承认手机端也植入了木马",
+      "url": "https://mp.weixin.qq.com/s/TvZx6HtTaDnyWSKnuXtMNg",
+      "summary": "信誉全无！Anthropic承认手机端也植入了木马",
       "source": "量子位-AI硬件",
       "lang": "zh",
-      "pub_date": "2026-12-31T05:50:22.582358+00:00",
-      "pub_ts": 1798696222
+      "pub_date": "2027-01-01T06:12:17.790716+00:00",
+      "pub_ts": 1798783937
     }
   ],
   "source_success_count": 1,

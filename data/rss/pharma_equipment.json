@@ -3,8 +3,8 @@
   "vertical_name": "医药设备",
   "vertical_en": "Pharma Equipment",
   "color": "#ff8c42",
-  "updated_at": "2026-12-31T05:50:50.789813+00:00",
-  "item_count": 5,
+  "updated_at": "2027-01-01T06:12:45.915333+00:00",
+  "item_count": 4,
   "items": [
     {
       "id": "cab2b5f40e",
@@ -45,16 +45,6 @@
       "lang": "en",
       "pub_date": "2026-12-28T07:32:11+00:00",
       "pub_ts": 1798443131
-    },
-    {
-      "id": "56066d58b0",
-      "title": "Foresee Pharmaceuticals grants Mitovera global ALDH2 rights in $478m deal",
-      "url": "https://www.pharmaceutical-technology.com/news/foresee-mitovera-aldh2-rights/",
-      "summary": "Foresee Pharmaceuticals has signed an exclusive agreement with Mitovera Therapeutics covering its ALDH2 activator programmes, including mirivadelgat, also known as FP-045, in a $478m deal.",
-      "source": "Pharmaceutical Technology",
-      "lang": "en",
-      "pub_date": "2026-12-24T06:58:16+00:00",
-      "pub_ts": 1798095496
     }
   ],
   "source_success_count": 1,
