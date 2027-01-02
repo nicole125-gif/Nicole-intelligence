@@ -3,108 +3,68 @@
   "vertical_name": "半导体",
   "vertical_en": "Semiconductor",
   "color": "#ff6b9d",
-  "updated_at": "2027-01-01T06:12:08.453945+00:00",
-  "item_count": 15,
+  "updated_at": "2027-01-02T05:40:10.414752+00:00",
+  "item_count": 11,
   "items": [
     {
-      "id": "9b2d61d103",
-      "title": "2026年终盘点：存储度过了怎样史诗般的一年",
-      "url": "https://mp.weixin.qq.com/s/7vw5erfWEuQgtBxS94QBXw",
-      "summary": "2026年终盘点：存储度过了怎样史诗般的一年",
+      "id": "8defee7560",
+      "title": "新年，致那些以纳米丈量远方的人",
+      "url": "https://mp.weixin.qq.com/s/qUGs5Xf-lpp6qJwv-2HAzQ",
+      "summary": "新年，致那些以纳米丈量远方的人",
       "source": "半导体产业纵横",
       "lang": "zh",
-      "pub_date": "2027-01-01T06:12:04.015907+00:00",
-      "pub_ts": 1798783924
+      "pub_date": "2027-01-02T05:40:06.280484+00:00",
+      "pub_ts": 1798868406
     },
     {
-      "id": "48c46dd34e",
-      "title": "工信部：中国芯片设计收入大增23.2%",
-      "url": "https://mp.weixin.qq.com/s/Jl0yoL1Z1VSVH31vVRmb2g",
-      "summary": "工信部：中国芯片设计收入大增23.2%",
-      "source": "半导体产业纵横",
-      "lang": "zh",
-      "pub_date": "2027-01-01T06:12:04.015953+00:00",
-      "pub_ts": 1798783924
-    },
-    {
-      "id": "44a0aced8a",
-      "title": "AWS上调B200预订价，涨幅约10%",
-      "url": "https://mp.weixin.qq.com/s/7MhnLUwGDIesxNLQK3pLlw",
-      "summary": "AWS上调B200预订价，涨幅约10%",
-      "source": "半导体产业纵横",
-      "lang": "zh",
-      "pub_date": "2027-01-01T06:12:04.015981+00:00",
-      "pub_ts": 1798783924
-    },
-    {
-      "id": "cdd278f6ba",
-      "title": "1.6T光模块成本上升，下一代产品或涨价",
-      "url": "https://mp.weixin.qq.com/s/N_6xDe2kw7kOJbOtJy4ztA",
-      "summary": "1.6T光模块成本上升，下一代产品或涨价",
-      "source": "半导体产业纵横",
-      "lang": "zh",
-      "pub_date": "2027-01-01T06:12:04.016005+00:00",
-      "pub_ts": 1798783924
-    },
-    {
-      "id": "bfbabc4cd4",
-      "title": "DRAM流量降99.6%，GPNPU来了",
-      "url": "https://mp.weixin.qq.com/s/qZuLyYNCmsEdJD1dzOVCgw",
-      "summary": "DRAM流量降99.6%，GPNPU来了",
-      "source": "半导体产业纵横",
-      "lang": "zh",
-      "pub_date": "2027-01-01T06:12:04.016028+00:00",
-      "pub_ts": 1798783924
-    },
-    {
-      "id": "a5bc62ecae",
-      "title": "集创北方，冲刺科创板，拟募资50亿元",
-      "url": "https://mp.weixin.qq.com/s/5y1TLROIlgk71l4RYuJOLg",
-      "summary": "集创北方，冲刺科创板，拟募资50亿元",
+      "id": "1e1e94d261",
+      "title": "HBM，新博弈",
+      "url": "https://mp.weixin.qq.com/s/QbQw0d2Dw2v8XBmh_ZaYtg",
+      "summary": "HBM，新博弈",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2027-01-01T06:11:52.711872+00:00",
-      "pub_ts": 1798783912
+      "pub_date": "2027-01-02T05:39:56.796213+00:00",
+      "pub_ts": 1798868396
     },
     {
-      "id": "a1e51fe7ce",
-      "title": "长江存储上市，最新进展！",
-      "url": "https://mp.weixin.qq.com/s/nbnoEmDtTg42l5eORBwZdA",
-      "summary": "长江存储上市，最新进展！",
+      "id": "bc611801ff",
+      "title": "【半导体行业观察】2027活动预告，欢迎垂询！",
+      "url": "https://mp.weixin.qq.com/s/TGHwe7DDfNE0fscrnNAbHA",
+      "summary": "【半导体行业观察】2027活动预告，欢迎垂询！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2027-01-01T06:11:52.711932+00:00",
-      "pub_ts": 1798783912
+      "pub_date": "2027-01-02T05:39:56.796263+00:00",
+      "pub_ts": 1798868396
     },
     {
-      "id": "c9d12e9803",
-      "title": "存力焕新，共启新篇|佰维存储董事长、总经理孙成思2027年新年致辞",
-      "url": "https://mp.weixin.qq.com/s/rR4Zf9q6n0t-YxMmpHkqbQ",
-      "summary": "存力焕新，共启新篇|佰维存储董事长、总经理孙成思2027年新年致辞",
+      "id": "bf05782d1d",
+      "title": "小米卢伟冰：内存涨价还没到头",
+      "url": "https://mp.weixin.qq.com/s/w3tAqr-9Q2G8Aof8RnnTeA",
+      "summary": "小米卢伟冰：内存涨价还没到头",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2027-01-01T06:11:52.711959+00:00",
-      "pub_ts": 1798783912
+      "pub_date": "2027-01-02T05:39:56.796281+00:00",
+      "pub_ts": 1798868396
     },
     {
-      "id": "961800f261",
-      "title": "28000MB/s！德明利PCle6.0 SSD即将亮相CES 2027!",
-      "url": "https://mp.weixin.qq.com/s/-f5KyUtLOam9xdkFN0ewAw",
-      "summary": "28000MB/s！德明利PCle6.0 SSD即将亮相CES 2027!",
+      "id": "4eb1c768e6",
+      "title": "华润微，拟出售GaN子公司股权",
+      "url": "https://mp.weixin.qq.com/s/Op7fmmsg1l-rEsHhUtSJ1Q",
+      "summary": "华润微，拟出售GaN子公司股权",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2027-01-01T06:11:52.711981+00:00",
-      "pub_ts": 1798783912
+      "pub_date": "2027-01-02T05:39:56.796309+00:00",
+      "pub_ts": 1798868396
     },
     {
-      "id": "63876b46ec",
-      "title": "OpenAl，不排除自建晶圆厂",
-      "url": "https://mp.weixin.qq.com/s/XbD2hD9UQ9VrcTnu3a3FbA",
-      "summary": "OpenAl，不排除自建晶圆厂",
+      "id": "eb90d1be5f",
+      "title": "DSP，太缺了！",
+      "url": "https://mp.weixin.qq.com/s/JOxm1TfGb58aGHNIzoOeEQ",
+      "summary": "DSP，太缺了！",
       "source": "半导体行业观察",
       "lang": "zh",
-      "pub_date": "2027-01-01T06:11:52.712002+00:00",
-      "pub_ts": 1798783912
+      "pub_date": "2027-01-02T05:39:56.796324+00:00",
+      "pub_ts": 1798868396
     },
     {
       "id": "e41c5d837d",
